@@ -1,0 +1,30 @@
+{
+ "id": "ctan-elegantpaper",
+ "title": "An Elegant LaTeX Template for Working Papers",
+ "package": "elegantpaper",
+ "classes": [
+  "elegantpaper"
+ ],
+ "main": "elegantpaper-cn.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/elegantpaper",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "doc-templ",
+  "chinese"
+ ],
+ "compiles": false,
+ "compileError": "luatexja-core.sty: ==> Fatal error occurred, no output PDF file produced!",
+ "vendored": [
+  "newtx",
+  "kastrup",
+  "ctex",
+  "cjk",
+  "cjkpunct",
+  "xecjk",
+  "zhnumber",
+  "luatexja"
+ ]
+}

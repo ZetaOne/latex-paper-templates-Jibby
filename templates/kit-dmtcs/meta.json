@@ -1,0 +1,11 @@
+{
+ "id": "kit-dmtcs",
+ "title": "Discrete Mathematics & Theoretical Computer Science",
+ "category": "Journal article (math / CS)",
+ "main": "sample-dmtcs-episciences.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compiles": true
+}

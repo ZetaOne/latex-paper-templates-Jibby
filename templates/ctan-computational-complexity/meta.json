@@ -1,0 +1,18 @@
+{
+ "id": "ctan-computational-complexity",
+ "title": "Class for the journal Computational Complexity",
+ "package": "computational-complexity",
+ "classes": [
+  "cc"
+ ],
+ "main": "cctemplate.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.2",
+ "source": "https://ctan.org/pkg/computational-complexity",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class"
+ ],
+ "compiles": true
+}

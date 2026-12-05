@@ -1,0 +1,15 @@
+{
+ "id": "sl-cvpr-workshop-camera-ready-template",
+ "title": "CVPR Workshop Camera-Ready Template",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/cvpr-workshop-camera-ready-template",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "newtx",
+  "kastrup"
+ ],
+ "compiles": true
+}

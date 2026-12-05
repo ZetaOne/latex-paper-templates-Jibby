@@ -1,0 +1,46 @@
+\documentclass{aiaa-tc}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official AIAA file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by AIAA or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+
+
+\begin{abstract}
+This paper presents a high-fidelity trajectory optimization framework for a
+solar electric propulsion (SEP) Mars cargo transfer vehicle targeting 2033
+opposition-class launch opportunities.  The trajectory problem is formulated
+as an optimal control problem and transcribed via Gauss–Lobatto collocation
+into a large-scale nonlinear program (NLP) solved with an interior-point
+method.  A 250-kW Hall-effect thruster system operating on xenon propellant
+is modeled with variable specific impulse as a function of solar distance.
+Trade studies over launch $C_3$ and trip time reveal a Pareto front with
+optimal solutions achieving Earth-departure $C_3 < 1.0~\text{km}^2/\text{s}^2$,
+transit times of 280–360 days, and propellant mass fractions below 42\%.
+Sensitivity analyses with respect to thruster degradation and solar array
+power loss demonstrate robust performance margins compatible with a 30-metric-ton
+payload delivery requirement.  The results provide trajectory design closure
+for Phase~A system-level studies of a reusable SEP cargo architecture.
+\end{abstract}
+
+%------------------------------------------------------------------
+
+\input{sections/01-introduction}
+\input{sections/02-problem-formulation}
+\input{sections/03-numerical-methods}
+\input{sections/04-results-and-discussion}
+\input{sections/05-conclusion}
+\end{document}

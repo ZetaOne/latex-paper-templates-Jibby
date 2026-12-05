@@ -1,0 +1,11 @@
+{
+ "id": "kit-springer-lncs",
+ "title": "Springer LNCS proceedings (llncs 2.24)",
+ "category": "Conference paper (official style)",
+ "main": "samplepaper.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compiles": true
+}

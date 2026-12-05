@@ -1,0 +1,19 @@
+{
+ "id": "ctan-amscls",
+ "title": "amscls",
+ "package": "amscls",
+ "classes": [
+  "amsart",
+  "amsbook",
+  "amsdtx",
+  "amsldoc",
+  "amsproc"
+ ],
+ "main": "amsart-template.tex",
+ "engine": "pdflatex",
+ "license": "?",
+ "source": "https://ctan.org/pkg/amscls",
+ "origin": "CTAN / TeX Live",
+ "topics": [],
+ "compiles": true
+}

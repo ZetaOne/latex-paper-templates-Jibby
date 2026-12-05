@@ -1,0 +1,22 @@
+{
+ "id": "ctan-aastex",
+ "title": "Macros for Manuscript Preparation for AAS Journals",
+ "package": "aastex",
+ "classes": [
+  "aastex701"
+ ],
+ "main": "aastex701-sample.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/aastex",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "astronomy",
+  "journalpub",
+  "class"
+ ],
+ "vendored": [
+  "epsf"
+ ],
+ "compiles": true
+}

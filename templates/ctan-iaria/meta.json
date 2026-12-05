@@ -1,0 +1,24 @@
+{
+ "id": "ctan-iaria",
+ "title": "Write documents for the IARIA publications",
+ "package": "iaria",
+ "classes": [
+  "iaria"
+ ],
+ "main": "iaria-example-ctan.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/iaria",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "doc-templ",
+  "publisher"
+ ],
+ "compiles": true,
+ "vendored": [
+  "ieeetran",
+  "biblatex-ieee",
+  "fontawesome"
+ ]
+}

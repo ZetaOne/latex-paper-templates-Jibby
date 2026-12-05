@@ -1,0 +1,11 @@
+{
+ "id": "sl-registered-report-stage-one",
+ "title": "Registered Report (Stage 1)",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/registered-report-stage-one",
+ "origin": "shahriar-labs (LetX), MIT",
+ "compiles": true
+}

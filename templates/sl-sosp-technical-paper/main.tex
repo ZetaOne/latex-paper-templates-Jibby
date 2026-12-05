@@ -1,0 +1,83 @@
+\documentclass[sigplan,screen,review,anonymous]{acmart}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\begin{abstract}
+Memory disaggregation lets a cluster replace stranded per-server capacity with
+a shared pool, but it also turns memory-management operations into distributed
+reconfigurations. A compute node may fail after publishing a mapping but before
+retiring its predecessor, while a memory appliance may reboot with data intact
+but ownership metadata only partially updated. Existing far-memory systems
+either rebuild the entire pool after such failures or place a replicated
+metadata transaction on every allocation and migration. The first choice makes
+recovery proportional to pool size; the second taxes the common path.
+
+We present \system, a disaggregated-memory control plane whose reconfigurations
+are failure-atomic without requiring consensus on memory accesses. \system
+separates a short-lived \emph{ownership token} from persistent extent metadata,
+uses monotonically increasing generations to fence stale compute nodes, and
+records only the boundary between prepared and visible mappings. This design
+keeps loads and stores on the hardware data path and makes recovery proportional
+to the number of interrupted reconfigurations rather than installed memory.
+Our prototype comprises a Linux kernel module, a user-space pool manager, and
+firmware support for an RDMA/CXL memory appliance. On a 32-node testbed, \system
+adds 2.1\% geometric-mean overhead to applications with working sets up to
+1.5~TB. It restores service after compute, manager, and appliance failures in
+184--691~ms, 18--64$\times$ faster than scanning the pool, while retaining
+91\% of ideal packing efficiency. These results show that strong ownership
+semantics can be moved off the memory-access path without surrendering bounded
+recovery.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+ <concept>
+  <concept_id>10011007.10010940.10010941.10010942</concept_id>
+  <concept_desc>Software and its engineering~Distributed systems organizing principles</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10011007.10011074.10011092</concept_id>
+  <concept_desc>Software and its engineering~Operating systems</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10002951.10003152.10003166</concept_id>
+  <concept_desc>Information systems~Storage management</concept_desc>
+  <concept_significance>300</concept_significance>
+ </concept>
+</ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Software and its engineering~Distributed systems organizing principles}
+\ccsdesc[500]{Software and its engineering~Operating systems}
+\ccsdesc[300]{Information systems~Storage management}
+
+\keywords{disaggregated memory, failure recovery, reconfiguration,
+ownership, RDMA, CXL}
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official SOSP file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by SOSP or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+\input{sections/01-introduction}
+\input{sections/02-background-and-motivation}
+\input{sections/03-design}
+\input{sections/04-implementation}
+\input{sections/05-evaluation}
+\input{sections/06-safety-argument}
+\input{sections/07-discussion-and-limitations}
+\input{sections/08-related-work}
+\input{sections/09-conclusion}
+\end{document}

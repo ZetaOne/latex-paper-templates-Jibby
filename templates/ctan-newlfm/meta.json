@@ -1,0 +1,19 @@
+{
+ "id": "ctan-newlfm",
+ "title": "Write letters, facsimiles, and memos",
+ "package": "newlfm",
+ "classes": [
+  "newlfm"
+ ],
+ "main": "demoa.tex",
+ "engine": "pdflatex",
+ "license": "gpl",
+ "source": "https://ctan.org/pkg/newlfm",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "letter"
+ ],
+ "compiles": false,
+ "compileError": "letrinfo.tex:51 LaTeX Error: File `palmb' not found. See the LaTeX manual or LaTeX Companion for explanation."
+}

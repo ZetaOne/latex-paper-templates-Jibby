@@ -1,0 +1,23 @@
+{
+ "id": "ctan-smflatex",
+ "title": "Classes for Societe mathematique de France publications",
+ "package": "smflatex",
+ "classes": [
+  "smfart",
+  "smfbook"
+ ],
+ "main": "smf-edoc.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/smflatex",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "french"
+ ],
+ "compiles": false,
+ "compileError": "smf-edoc.tex: Package babel Error: Unknown option 'francais'.",
+ "vendored": [
+  "babel-french"
+ ]
+}

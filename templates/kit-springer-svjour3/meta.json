@@ -1,0 +1,11 @@
+{
+ "id": "kit-springer-svjour3",
+ "title": "Springer journals (svjour3)",
+ "category": "Journal article (official class)",
+ "main": "template.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/ashcroftp/latexJournalTemplates",
+ "origin": "ashcroftp/latexJournalTemplates",
+ "compiles": true
+}

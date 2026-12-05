@@ -1,0 +1,18 @@
+{
+ "id": "ctan-elsarticle",
+ "title": "Class for articles for submission to Elsevier journals",
+ "package": "elsarticle",
+ "classes": [
+  "elsarticle"
+ ],
+ "main": "elsarticle-template-num.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/elsarticle",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class"
+ ],
+ "compiles": true
+}

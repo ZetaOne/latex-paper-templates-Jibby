@@ -1,0 +1,23 @@
+{
+ "id": "ctan-emulateapj",
+ "title": "Produce output similar to that of APJ",
+ "package": "emulateapj",
+ "classes": [
+  "emulateapj"
+ ],
+ "main": "sample.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/emulateapj",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "astronomy",
+  "class"
+ ],
+ "compiles": false,
+ "compileError": "emulateapj.cls:166 LaTeX Error: File `aps.rtx' not found. Type X to quit or <RETURN> to proceed,",
+ "vendored": [
+  "revtex4"
+ ]
+}

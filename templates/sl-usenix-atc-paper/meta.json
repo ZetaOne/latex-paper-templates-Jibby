@@ -1,0 +1,11 @@
+{
+ "id": "sl-usenix-atc-paper",
+ "title": "USENIX ATC Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/usenix-atc-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "compiles": true
+}

@@ -1,0 +1,20 @@
+{
+ "id": "ctan-llncs",
+ "title": "Document class and bibliography style for Lecture Notes in Computer Science (LNCS)",
+ "package": "llncs",
+ "classes": [
+  "llncs"
+ ],
+ "main": "llncsdoc.tex",
+ "engine": "pdflatex",
+ "license": "cc-by-4",
+ "source": "https://ctan.org/pkg/llncs",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class",
+  "tagged-pdf-incompatible"
+ ],
+ "compiles": false,
+ "compileError": "llncsdoc.tex:6 LaTeX Error: File `llncsdoc.sty' not found. Type X to quit or <RETURN> to proceed,"
+}

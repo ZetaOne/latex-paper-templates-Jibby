@@ -1,0 +1,14 @@
+{
+ "id": "sl-siggraph-poster-abstract-template",
+ "title": "SIGGRAPH Poster Abstract Template",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/siggraph-poster-abstract-template",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "acmart"
+ ],
+ "compiles": true
+}

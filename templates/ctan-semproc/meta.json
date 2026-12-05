@@ -1,0 +1,20 @@
+{
+ "id": "ctan-semproc",
+ "title": "Seminar proceedings",
+ "package": "semproc",
+ "classes": [
+  "semproc"
+ ],
+ "main": "example.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/semproc",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "semproc"
+ ],
+ "compiles": true,
+ "vendored": [
+  "babel-german"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "ctan-apa6",
+ "title": "Format documents in APA style (6th edition)",
+ "package": "apa6",
+ "classes": [
+  "apa6"
+ ],
+ "main": "shortsample.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/apa6",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "apa",
+  "psychology",
+  "journalpub"
+ ],
+ "vendored": [
+  "biblatex-apa6"
+ ],
+ "compiles": true
+}

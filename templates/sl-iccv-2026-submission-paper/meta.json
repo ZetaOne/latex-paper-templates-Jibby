@@ -1,0 +1,11 @@
+{
+ "id": "sl-iccv-2026-submission-paper",
+ "title": "ICCV 2026 Submission Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/iccv-2026-submission-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "compiles": true
+}

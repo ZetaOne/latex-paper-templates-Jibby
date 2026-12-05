@@ -1,0 +1,11 @@
+{
+ "id": "kit-plos",
+ "title": "PLOS journals (official template)",
+ "category": "Journal article (official class)",
+ "main": "plos_latex_template.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/ashcroftp/latexJournalTemplates",
+ "origin": "ashcroftp/latexJournalTemplates",
+ "compiles": true
+}

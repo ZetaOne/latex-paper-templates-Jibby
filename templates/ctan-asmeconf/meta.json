@@ -1,0 +1,27 @@
+{
+ "id": "ctan-asmeconf",
+ "title": "A LaTeX template for ASME conference papers",
+ "package": "asmeconf",
+ "classes": [
+  "asmeconf"
+ ],
+ "main": "asmeconf-template-widetext.tex",
+ "engine": "pdflatex",
+ "license": "mit",
+ "source": "https://ctan.org/pkg/asmeconf",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "bibtex-supp",
+  "class",
+  "confproc",
+  "engineering",
+  "scientific-docs",
+  "tagged-pdf"
+ ],
+ "vendored": [
+  "newtx",
+  "kastrup",
+  "inconsolata"
+ ],
+ "compiles": true
+}

@@ -1,0 +1,21 @@
+{
+ "id": "ctan-gaceta",
+ "title": "A class to typeset La Gaceta de la RSME",
+ "package": "gaceta",
+ "classes": [
+  "gaceta"
+ ],
+ "main": "plantilla-articulo-suelto.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/gaceta",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class"
+ ],
+ "compiles": true,
+ "vendored": [
+  "babel-spanish"
+ ]
+}

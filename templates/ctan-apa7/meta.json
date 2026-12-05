@@ -1,0 +1,24 @@
+{
+ "id": "ctan-apa7",
+ "title": "Format documents in APA style (7th edition)",
+ "package": "apa7",
+ "classes": [
+  "apa7"
+ ],
+ "main": "shortsample.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/apa7",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "apa",
+  "class",
+  "journalpub",
+  "psychology",
+  "std-conform"
+ ],
+ "vendored": [
+  "biblatex-apa"
+ ],
+ "compiles": true
+}

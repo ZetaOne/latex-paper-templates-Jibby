@@ -1,0 +1,59 @@
+%% This is file `DEMO-collection.tex' version  1.00 (2022/10/13),
+%% it is part of
+%% UniGrazPub – LaTeX Templates for Graz University Library Publishing
+%% ----------------------------------------------------------------------------
+%%
+%%  Copyright (C) 2022 by Marei Peischl <marei@peitex.de>
+%%
+%% ============================================================================
+%% This work may be distributed and/or modified under the
+%% conditions of the LaTeX Project Public License, either version 1.3c
+%% of this license or (at your option) any later version.
+%% The latest version of this license is in
+%% http://www.latex-project.org/lppl.txt
+%% and version 1.3c or later is part of all distributions of LaTeX
+%% version 2008/05/04 or later.
+%%
+%% This work has the LPPL maintenance status `maintained'.
+%%
+%% The Current Maintainers of this work are
+%%   Marei Peischl <unigrazpub@peitex.de>
+%%
+%% The development respository can be found at
+%% https://github.com/peiTeX/unigrazpub
+%% Please use the issue tracker for feedback!
+%%
+%% ============================================================================
+
+\documentclass[ngerman,collection=true]{unigrazpub}
+
+\usepackage[english,main=ngerman]{babel}
+\usepackage{microtype}
+
+
+%Literaturdatenbank einfügen
+\addbibresource{beitrag1.bib}%Literatureinträge für den ersten Beitrag und Autor:innendaten
+
+%Das folgende Paket ist nur für Demonstrationszwecke und kann für die eigentlichen Beiträge entfernt werdden
+\usepackage{blindtext}
+
+\title{Bandtitel}
+\author{Herausgeber}
+\date{2022}
+
+\begin{document}
+
+\input{impressum}
+
+\tableofcontents
+
+% Einbinden der einzelnen Beiträge
+\include{beitrag1}
+%\include{beitrag2}
+%\include{beitrag3}
+
+\appendix
+
+\listofauthors
+
+\end{document}

@@ -1,0 +1,15 @@
+{
+ "id": "sl-nsdi-technical-paper",
+ "title": "NSDI Technical Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/nsdi-technical-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "newtx",
+  "kastrup"
+ ],
+ "compiles": true
+}

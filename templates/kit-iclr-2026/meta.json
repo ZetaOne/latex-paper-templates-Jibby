@@ -1,0 +1,11 @@
+{
+ "id": "kit-iclr-2026",
+ "title": "ICLR 2026 conference paper",
+ "category": "Conference paper (official style)",
+ "main": "iclr2026_conference.tex",
+ "engine": "pdflatex",
+ "license": "see repository",
+ "source": "https://github.com/ICLR/Master-Template",
+ "origin": "ICLR/Master-Template",
+ "compiles": true
+}

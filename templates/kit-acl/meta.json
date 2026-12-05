@@ -1,0 +1,14 @@
+{
+ "id": "kit-acl",
+ "title": "ACL / *ACL conferences (official)",
+ "category": "Conference paper (official style)",
+ "main": "acl_latex.tex",
+ "engine": "pdflatex",
+ "license": "see repository",
+ "source": "https://github.com/acl-org/acl-style-files",
+ "origin": "acl-org/acl-style-files",
+ "vendored": [
+  "inconsolata"
+ ],
+ "compiles": true
+}

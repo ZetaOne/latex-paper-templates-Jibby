@@ -1,0 +1,17 @@
+{
+ "id": "ctan-sageep",
+ "title": "Format papers for the annual meeting of EEGS",
+ "package": "sageep",
+ "classes": [
+  "sageep"
+ ],
+ "main": "sample.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/sageep",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": true
+}

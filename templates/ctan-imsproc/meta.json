@@ -1,0 +1,22 @@
+{
+ "id": "ctan-imsproc",
+ "title": "Typeset IMS conference proceedings",
+ "package": "imsproc",
+ "classes": [
+  "imsproc"
+ ],
+ "main": "sample-imsproc.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/imsproc",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "confproc"
+ ],
+ "compiles": false,
+ "compileError": "xepersian.sty:62 Fatal Package xepersian Error: Oops! can not use luatex.",
+ "vendored": [
+  "xepersian",
+  "bidi"
+ ]
+}

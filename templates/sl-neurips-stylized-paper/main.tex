@@ -1,0 +1,92 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+% ── Full-width title block ───────────────────────────────────
+\twocolumn[{%
+\begin{@twocolumnfalse}
+
+  % Top accent bar
+  \noindent\color{headbg}\rule{\linewidth}{3pt}\par\vspace{4pt}
+
+  % Conference badge row
+  \noindent
+  \hfill\badge{NeurIPS 2024}\hspace{0.5em}\badge{Spotlight}\par
+  \vspace{8pt}
+
+  % Title
+  {\fontsize{17}{21}\selectfont\bfseries\color{headbg}%
+    ContextFlow: Dynamic Context Aggregation\\[2pt]
+    for Transformer-Based Sequence Modelling\par}
+
+  \vspace{10pt}
+
+  % Authors
+  \author[1]{Wei Chen}
+  \author[1,2]{Priya Raghavan}
+  \author[3]{Jonas M\"{u}ller}
+  \author[2]{Aisha Okonkwo}
+
+  \affil[1]{Department of Computer Science, MIT}
+  \affil[2]{Nexa DeepMind, London}
+  \affil[3]{ETH Z\"{u}rich, Department of Information Technology and Electrical Engineering}
+
+  \title{}
+\date{}
+  \maketitle
+
+% --- Unofficial-template notice (required: this is not an official NeurIPS file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by NeurIPS or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+
+  \thispagestyle{fancy}
+
+  \vspace{-8pt}
+  \noindent\color{rule}\rule{\linewidth}{0.8pt}
+
+  % Abstract
+  \vspace{8pt}
+  \begin{center}
+    {\small\bfseries\color{accent} Abstract}
+  \end{center}
+  \begin{small}
+  \noindent
+  Transformer architectures struggle to efficiently aggregate long-range context
+  because self-attention scales quadratically with sequence length. We introduce
+  \modelname{}, a lightweight module that learns a sparse, dynamic routing of
+  contextual information across arbitrary sequence lengths. \modelname{} inserts
+  a learnable \emph{context gateway} between every pair of encoder layers,
+  gating each token's receptive field via a differentiable top-$k$ selection
+  mechanism. On eight long-document benchmarks---including \textsc{ScrollS},
+  \textsc{QuALITY}, and \textsc{QASPER}---\modelname{} improves over the
+  baseline Longformer by \textbf{3.1 F\textsubscript{1}} points on average while
+  reducing FLOPs by 18\%. We release code and pretrained checkpoints at
+  \url{https://github.com/contextflow/contextflow}.
+  \end{small}
+
+  \vspace{10pt}
+  \noindent\color{rule}\rule{\linewidth}{0.8pt}
+  \vspace{12pt}
+
+\end{@twocolumnfalse}%
+}]
+
+% ============================================================
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-theoretical-analysis}
+\input{sections/05-experiments}
+\input{sections/06-conclusion}
+\end{document}

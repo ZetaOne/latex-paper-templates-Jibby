@@ -1,0 +1,14 @@
+{
+ "id": "sl-tcc-paper",
+ "title": "TCC (Theory of Cryptography Conference) Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/tcc-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "llncs"
+ ],
+ "compiles": true
+}

@@ -1,0 +1,55 @@
+\documentclass[fleqn,usenatbib]{mnras}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+% Lets TeX stretch interword space on a line it cannot otherwise break, instead of
+% running past the margin. Affects only lines that would overflow.
+\setlength{\emergencystretch}{3em}
+
+\begin{document}
+
+\maketitle
+
+%%====================================================================
+\begin{abstract}
+We present a spatially resolved stellar-population analysis of
+32 early-type galaxies (ETGs) at distances $10$--$50\,\mathrm{Mpc}$
+drawn from the SAMI Galaxy Survey.
+Using full-spectrum fitting with the \textsc{ppxf} code and
+MILES stellar-population models, we derive maps of light-weighted
+mean stellar age, metallicity $\fe$, and $\alpha$-element abundance
+ratio $\afe$ on scales of $0.1$--$2\,\re$.
+We find negative metallicity gradients
+$\nabla\fe = -0.18 \pm 0.04\,\mathrm{dex}\,\re^{-1}$ on average,
+consistent with dissipative collapse, and mildly positive age
+gradients ($+0.06 \pm 0.03\,\mathrm{dex}\,\re^{-1}$) that strengthen
+with stellar mass above $\log(M_{\star}/\Msun) = 10.8$.
+The $\afe$ profiles are remarkably flat ($\nabla\afe \approx 0$),
+implying uniformly short star-formation time-scales across the
+galaxy body.
+Taken together, these gradients are consistent with an inside-out
+quenching scenario in which the central regions exhaust their gas
+earliest while the outer envelope continues low-level star formation
+for an additional $1$--$2\,\mathrm{Gyr}$.
+\end{abstract}
+
+\begin{keywords}
+galaxies: elliptical and lenticular, cD ---
+galaxies: stellar content ---
+galaxies: evolution ---
+galaxies: formation ---
+galaxies: structure
+\end{keywords}
+
+%%====================================================================
+
+\input{sections/01-introduction}
+\input{sections/02-data-and-sample}
+\input{sections/03-methods}
+\input{sections/04-results}
+\input{sections/05-discussion}
+\input{sections/06-conclusions}
+\input{sections/07-acknowledgements}
+\end{document}

@@ -1,0 +1,11 @@
+{
+ "id": "sl-frontiers-in-neuroscience-template",
+ "title": "Frontiers in Neuroscience Template",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/frontiers-in-neuroscience-template",
+ "origin": "shahriar-labs (LetX), MIT",
+ "compiles": true
+}

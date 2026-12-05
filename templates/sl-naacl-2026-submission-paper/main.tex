@@ -1,0 +1,81 @@
+\documentclass[11pt,a4paper,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+% -----------------------------------------------------------------------------
+% Title, status notice, and abstract
+% -----------------------------------------------------------------------------
+\twocolumn[
+\begin{center}
+  \fcolorbox{naaclred!85!black}{naaclred!4}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{%
+      \centering\small
+      \textcolor{naaclred}{\textbf{UNOFFICIAL EXAMPLE MANUSCRIPT.}}
+      This independently produced file is not affiliated with or endorsed by
+      NAACL or the Association for Computational Linguistics. Its experiments,
+      data, authorship, and numerical results are illustrative. Replace the
+      content and use the official style files and current call for papers
+      before submitting.
+    }%
+  }
+  \vspace{1.2em}
+
+  {\fontsize{15}{18}\selectfont\bfseries\color{naaclblue}
+   BridgeMatch: Uncertainty-Guided Retrieval for\
+   Low-Resource Dialect Normalization\par}
+  \vspace{0.9em}
+
+  {\fontsize{12}{14}\selectfont\bfseries Anonymous NAACL 2026 Submission\par}
+  \vspace{0.25em}
+  {\fontsize{11}{13}\selectfont
+   Paper under double-blind review\\
+   \texttt{anonymous@example.org}\par}
+  \vspace{1.0em}
+
+  \begin{minipage}{0.91\textwidth}
+    \fontsize{10}{12}\selectfont
+    \begin{center}
+      {\fontsize{12}{14}\selectfont\bfseries Abstract}
+    \end{center}
+    Dialect normalization maps non-standard text to a standardized variety
+    while preserving meaning, names, and speaker intent. In low-resource
+    settings, sequence-to-sequence models often over-correct rare forms and
+    hallucinate plausible but unsupported words. We introduce \method, a
+    retrieval-augmented normalizer that estimates token-level uncertainty,
+    retrieves only when the base model is uncertain, and constrains evidence
+    by semantic and entity consistency. A confidence-weighted gate combines
+    generation and memory distributions, allowing the system to copy a
+    retrieved form only when its evidence is both relevant and locally
+    reliable. On \dataset, a controlled three-variety benchmark, the method
+    improves character F-score by 2.3 points over a byte-level transformer
+    while reducing named-entity corruption by 31\%. Ablations attribute most
+    gains to uncertainty-aware gating rather than retrieval alone. The study
+    illustrates a practical recipe for auditable normalization when parallel
+    supervision and compute are limited.
+  \end{minipage}
+\end{center}
+\vspace{1.2em}
+]
+
+% -----------------------------------------------------------------------------
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experimental-setup}
+\input{sections/05-results}
+\input{sections/06-analysis}
+\input{sections/07-limitations}
+\input{sections/08-ethical-considerations}
+\input{sections/09-reproducibility-statement}
+\input{sections/10-conclusion}
+\input{sections/11-acknowledgments}
+\input{sections/12-illustrative-model-card}
+\input{sections/13-suggested-reporting-checklist}
+\input{sections/14-hyperparameter-search-space}
+\end{document}

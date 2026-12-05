@@ -1,0 +1,18 @@
+{
+ "id": "ctan-jpsj",
+ "title": "Document Class for Journal of the Physical Society of Japan",
+ "package": "jpsj",
+ "classes": [
+  "jpsj2"
+ ],
+ "main": "template.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/jpsj",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "physics",
+  "journalpub"
+ ],
+ "compiles": true
+}

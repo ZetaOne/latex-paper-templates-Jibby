@@ -1,0 +1,14 @@
+{
+ "id": "sl-dac-design-automation-paper",
+ "title": "DAC Design Automation Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/dac-design-automation-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "ieeetran"
+ ],
+ "compiles": true
+}

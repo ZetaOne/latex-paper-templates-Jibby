@@ -1,0 +1,11 @@
+{
+ "id": "sl-cell-reports-template",
+ "title": "Cell Reports Template",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/cell-reports-template",
+ "origin": "shahriar-labs (LetX), MIT",
+ "compiles": true
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ctan-ptptex",
+ "title": "Macros for 'Progress of Theoretical Physics'",
+ "package": "ptptex",
+ "classes": [
+  "ptptex"
+ ],
+ "main": "template.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/ptptex",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "physics"
+ ],
+ "compiles": true
+}

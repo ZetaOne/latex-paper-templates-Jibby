@@ -1,0 +1,17 @@
+{
+ "id": "ctan-nature",
+ "title": "Prepare papers for the journal Nature",
+ "package": "nature",
+ "classes": [
+  "nature"
+ ],
+ "main": "nature-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1",
+ "source": "https://ctan.org/pkg/nature",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": true
+}

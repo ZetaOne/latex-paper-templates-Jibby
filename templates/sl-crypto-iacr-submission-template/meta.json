@@ -1,0 +1,15 @@
+{
+ "id": "sl-crypto-iacr-submission-template",
+ "title": "Crypto / IACR Submission Template",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/crypto-iacr-submission-template",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "llncs",
+  "cryptocode"
+ ],
+ "compiles": true
+}

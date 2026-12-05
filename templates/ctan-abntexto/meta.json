@@ -1,0 +1,28 @@
+{
+ "id": "ctan-abntexto",
+ "title": "LaTeX class for formatting academic papers in ABNT standards",
+ "package": "abntexto",
+ "classes": [
+  "abntexto",
+  "abntexto-3-2-1-beta"
+ ],
+ "main": "abntexto-exemplo.tex",
+ "engine": "xelatex",
+ "license": "pd",
+ "source": "https://ctan.org/pkg/abntexto",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "dissertation",
+  "std-conform",
+  "portuguese-br"
+ ],
+ "compileError": "abntexto-exemplo.tex: ==> Fatal error occurred, no output PDF file produced!",
+ "vendored": [
+  "babel-portuges",
+  "biblatex-abnt",
+  "simplekv",
+  "pseudo"
+ ],
+ "compiles": false
+}

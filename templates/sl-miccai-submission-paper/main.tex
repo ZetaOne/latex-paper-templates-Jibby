@@ -1,0 +1,58 @@
+\documentclass[runningheads]{llncs}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\title{A Reproducible Study of Learning-Based Medical Image Analysis}
+\titlerunning{A Reproducible Medical Image Analysis Study}
+
+% MICCAI uses double-blind review.  The anonymous author and institution lines
+% must remain present in the review manuscript.  Replace them only when the
+% conference requests author information for the camera-ready version.
+\author{Anonymous Author(s)}
+\authorrunning{Anonymous Author(s)}
+\institute{Anonymous Institution(s)}
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official MICCAI file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by MICCAI or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+
+
+\begin{abstract}
+Learning-based medical image analysis systems must be evaluated under a
+protocol that separates genuine generalization from improvements caused by
+data leakage, favorable case selection, or post-hoc tuning.  This manuscript
+starter organizes a MICCAI study around that principle.  It specifies the
+clinical task before introducing the model, formalizes patient-level data
+splits and the learning objective, and connects every scientific claim to a
+predefined experiment.  It also demonstrates how to report data provenance,
+implementation details, uncertainty, statistical comparisons, and failure
+analysis without relying on supplementary text.  The resulting structure is
+intended to make a submission concise, auditable, and reproducible while
+remaining compatible with the Springer Lecture Notes in Computer Science
+format.  Authors should replace the illustrative prose and values with their
+study-specific evidence; no experimental result should be retained unless it
+is supported by the submitted work.
+
+\keywords{Medical image computing \and Reproducibility \and Deep learning
+\and Evaluation methodology}
+\end{abstract}
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-discussion}
+\input{sections/06-conclusion}
+\end{document}

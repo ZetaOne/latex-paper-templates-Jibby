@@ -1,0 +1,19 @@
+{
+ "id": "ctan-revtex",
+ "title": "Styles for various Physics Journals",
+ "package": "revtex",
+ "classes": [
+  "revtex4-2"
+ ],
+ "main": "sortemplate.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/revtex",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "physics",
+  "journalpub",
+  "class"
+ ],
+ "compiles": true
+}

@@ -1,0 +1,14 @@
+{
+ "id": "kit-advances-combinatorics",
+ "title": "Advances in Combinatorics",
+ "category": "Journal article (math / CS)",
+ "main": "aic-template.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compiles": true,
+ "vendored": [
+  "ccicons"
+ ]
+}

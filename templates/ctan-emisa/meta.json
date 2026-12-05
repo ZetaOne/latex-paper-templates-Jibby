@@ -1,0 +1,25 @@
+{
+ "id": "ctan-emisa",
+ "title": "A LaTeX package for preparing manuscripts for the journal EMISA",
+ "package": "emisa",
+ "classes": [
+  "emisa"
+ ],
+ "main": "emisa-author-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/emisa",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "publisher",
+  "class"
+ ],
+ "compiles": true,
+ "vendored": [
+  "newtx",
+  "kastrup",
+  "newtxtt",
+  "algorithms",
+  "ccicons"
+ ]
+}

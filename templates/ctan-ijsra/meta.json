@@ -1,0 +1,18 @@
+{
+ "id": "ctan-ijsra",
+ "title": "LaTeX document class for the International Journal of Student Research in Archaeology",
+ "package": "ijsra",
+ "classes": [
+  "ijsra"
+ ],
+ "main": "ijsra.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/ijsra",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": false,
+ "compileError": "ijsra.cls:74 Package fontspec Error: "
+}

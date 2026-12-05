@@ -1,0 +1,15 @@
+{
+ "id": "sl-usenix-security-workshop-extended-abstract",
+ "title": "USENIX Security Workshop Extended Abstract",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/usenix-security-workshop-extended-abstract",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "newtx",
+  "kastrup"
+ ],
+ "compiles": true
+}

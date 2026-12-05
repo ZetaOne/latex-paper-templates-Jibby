@@ -1,0 +1,59 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+% Lets TeX stretch interword space on a line it cannot otherwise break, instead of
+% running past the margin. Affects only lines that would overflow.
+\setlength{\emergencystretch}{3em}
+
+\begin{document}
+
+
+\twocolumn[{
+  \begin{tcolorbox}[
+    colback=secondaryaccent!5!white,
+    colframe=secondaryaccent,
+    arc=1mm,
+    outer arc=1mm,
+    width=\textwidth,
+    top=3mm,
+    bottom=3mm,
+    boxrule=1pt
+  ]
+    \centering
+    \small\bfseries\color{secondaryaccent}
+    UNOFFICIAL TEMPLATE --- NOT AFFILIATED with or endorsed by the AAAI Conference. \\
+    Authors must check the official call for papers for the current year's style files.
+  \end{tcolorbox}
+  \vspace{5mm}
+  \begin{center}
+    {\LARGE\bfseries SynapticProp: A Dynamic Graph Neural Network for Fictional Neuromorphic Routing \par}
+    \vspace{4mm}
+    {\large\bfseries Sarah Jenkins\textsuperscript{1}, David Chen\textsuperscript{1}, Marcus Vance\textsuperscript{2} \par}
+    \vspace{3mm}
+    {\small
+    \textsuperscript{1}Nimbus Research Labs, Synapse Division, USA \\
+    \textsuperscript{2}Vertex Technologies, Advanced AI Group, Canada \\
+    \texttt{\{s.jenkins, d.chen\}@nimbus.org, m.vance@vertex.ca}
+    \par}
+    \vspace{6mm}
+    \begin{minipage}{0.85\textwidth}
+      \small\bfseries Abstract---%
+      Efficient packet routing is a critical bottleneck in large-scale neuromorphic hardware architectures. Standard static routing algorithms fail to adapt to dynamic congestion patterns, while traditional dynamic routing algorithms incur excessive computational overhead. In this paper, we present \textbf{SynapticProp}, a dynamic graph neural network framework designed specifically for real-time neuromorphic routing. SynapticProp models the communication fabric as a graph and employs localized message-passing to predict optimal routing paths under varying congestion workloads. We evaluate our method on the fictional Meridian-X neuromorphic emulator. The empirical results demonstrate that SynapticProp achieves up to a 75\% reduction in routing latency and a 65\% improvement in energy efficiency compared to baseline routing algorithms, while maintaining a minimal computational footprint suitable for hardware-level integration.
+    \end{minipage}
+    \par
+    \vspace{8mm}
+  \end{center}
+}]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-the-synapticprop-architecture}
+\input{sections/04-experimental-setup}
+\input{sections/05-empirical-evaluation}
+\input{sections/06-discussion}
+\input{sections/07-conclusion-future-work}
+\input{sections/08-acknowledgments}
+\end{document}

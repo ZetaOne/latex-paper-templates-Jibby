@@ -1,0 +1,58 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[{
+  \begin{center}
+    \begin{tcolorbox}[
+      colback=brandred!5!white,
+      colframe=brandred,
+      arc=3pt,
+      outer arc=3pt,
+      boxrule=1pt,
+      width=\textwidth,
+      halign=center,
+      valign=center,
+      fontupper=\small,
+      boxsep=2pt,
+      top=4pt,
+      bottom=4pt
+    ]
+      \color{brandred!90!black}\bfseries\sffamily
+      \faExclamationTriangle\quad UNOFFICIAL TEMPLATE \quad\faExclamationTriangle \\
+      \normalfont\small\color{black}
+      This template is \textbf{unofficial} and is \textbf{not affiliated with or endorsed by} the IJCAI conference. \\
+      Authors must check the official call for papers (CFP) for the current year's official style files and guidelines.
+    \end{tcolorbox}
+    \vspace{1.5em}
+    {\LARGE\bfseries\color{brandblue} Deep Latent Alignment: A Self-Supervised Framework for Vertex Graph Dynamics\par}
+    \vspace{1.5em}
+    {\large\bfseries Sarah Chen\textsuperscript{1}, David Miller\textsuperscript{2}, Aisha Rahman\textsuperscript{1}\par}
+    \vspace{0.8em}
+    {\small\color{brandgrey} \textsuperscript{1}Synapse Research Labs \quad \textsuperscript{2}Vertex AI Institute \par}
+    \vspace{0.4em}
+    {\small\color{brandgrey} \texttt{\{sarah.chen, aisha.rahman\}@synapse.org}, \texttt{david.miller@vertex.edu}\par}
+    \vspace{2.0em}
+    \begin{minipage}{0.9\textwidth}
+      \small
+      \textbf{Abstract} \\
+      \vspace{0.5em}
+      Recent advances in self-supervised learning on graph-structured data have demonstrated remarkable success in learning representations without manual labels. However, aligning dynamic vertex-level behaviors across temporal graphs remains a significant challenge due to structural drift and feature variance. In this paper, we present \textbf{Deep Latent Alignment (DLA)}, a novel self-supervised framework designed to learn robust vertex representations on dynamic graphs. DLA leverages a dual-channel Graph Neural Network (GNN) structure combined with a temporal contrastive loss that aligns local neighborhood contexts across different timestamps. We evaluate our framework on four standard benchmark datasets (Cora-T, PubMed-T, Citeseer-T, and Academic-T) for vertex classification and link prediction. The experimental results demonstrate that DLA consistently outperforms state-of-the-art self-supervised baselines, achieving up to a 3.4\% improvement in classification accuracy.
+    \end{minipage}
+  \end{center}
+  \vspace{2.5em}
+}]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\end{document}

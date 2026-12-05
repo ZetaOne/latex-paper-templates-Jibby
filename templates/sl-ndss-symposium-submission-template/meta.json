@@ -1,0 +1,15 @@
+{
+ "id": "sl-ndss-symposium-submission-template",
+ "title": "NDSS Symposium Submission Template",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/ndss-symposium-submission-template",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "ieeetran",
+  "algorithms"
+ ],
+ "compiles": true
+}

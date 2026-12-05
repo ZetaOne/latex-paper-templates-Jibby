@@ -1,0 +1,61 @@
+\documentclass[11pt,a4paper]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+% Lets TeX stretch interword space on a line it cannot otherwise break, instead of
+% running past the margin. Affects only lines that would overflow.
+\setlength{\emergencystretch}{3em}
+
+\begin{document}
+
+
+% ----------------------------------------------------------------
+%  TITLE BLOCK
+% ----------------------------------------------------------------
+\begin{center}
+  {\Large\bfseries\color{accent}
+    Effectiveness of Deep Learning Models for Early Detection\\
+    of Diabetic Retinopathy: A Systematic Review and Synapse-Analysis}\\[4pt]
+  {\small\color{neutral}
+    Meera Krishnamurthy\textsuperscript{1},
+    James O. Whitfield\textsuperscript{2},
+    Ana-Sofia Ferreira\textsuperscript{1},
+    David K. Osei\textsuperscript{3}}\\[2pt]
+  {\footnotesize\color{neutral}
+    \textsuperscript{1}Department of Ophthalmology, University of Edinburgh, UK \quad
+    \textsuperscript{2}School of Computing, MIT, USA \quad
+    \textsuperscript{3}Korle Bu Teaching Hospital, Accra, Ghana}\\[3pt]
+  {\footnotesize\itshape\color{neutral}
+    \textit{Correspondence:} m.krishnamurthy@ed.ac.uk \quad
+    \textit{Submitted:} 12 March 2025 \quad
+    \textit{Accepted:} 28 May 2025}
+\end{center}
+
+{\color{lightrule}\rule{\linewidth}{0.4pt}}
+\vspace{1mm}
+
+\textbf{\small Abstract.}\;{\small
+Diabetic retinopathy (DR) is a leading cause of preventable blindness worldwide.
+Convolutional neural networks (CNNs) and vision transformers (ViTs) have demonstrated
+promising screening performance, yet heterogeneity in model architectures, reference
+standards, and patient populations hampers clinical translation. We systematically
+searched MEDLINE, Embase, and IEEE Xplore for studies evaluating deep learning–based
+DR grading systems (2015–2024), screened 4\,372 records, and included 41 studies
+(\(n = 1{,}247{,}309\) fundus images). Pooled sensitivity was 92.4\% (95\% CI: 89.7–94.6)
+and specificity was 90.1\% (87.3–92.5). Subgroup analyses revealed superior performance
+for referable DR (AUC 0.97 vs.\ 0.91 for any DR). High risk of bias was present in
+31\% of studies, primarily owing to retrospective single-site designs.
+}
+
+\vspace{2mm}
+{\color{lightrule}\rule{\linewidth}{0.4pt}}
+
+% ----------------------------------------------------------------
+
+\input{sections/01-introduction}
+\input{sections/02-methods}
+\input{sections/03-results}
+\input{sections/04-discussion}
+\end{document}

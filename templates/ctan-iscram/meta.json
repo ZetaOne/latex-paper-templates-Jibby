@@ -1,0 +1,22 @@
+{
+ "id": "ctan-iscram",
+ "title": "A LaTeX class to publish article to ISCRAM conferences",
+ "package": "iscram",
+ "classes": [
+  "iscram"
+ ],
+ "main": "iscram-class-doc.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/iscram",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "confproc"
+ ],
+ "compiles": false,
+ "compileError": "iscram-class-doc.tex:163 Package fontspec Error: ",
+ "vendored": [
+  "newtx",
+  "kastrup"
+ ]
+}

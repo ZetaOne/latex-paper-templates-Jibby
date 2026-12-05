@@ -1,0 +1,64 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[
+\begin{@twocolumnfalse}
+\maketitle
+
+\begin{center}
+\fcolorbox{colmnavy}{colmlight}{%
+  \begin{minipage}{0.9\textwidth}
+  \small\color{colmnavy}
+  \textbf{Unofficial template.} This document is an unofficial \LaTeX{} template
+  inspired by the general style of language-modelling conference submissions and
+  is \textbf{not affiliated with, endorsed by, or produced by COLM} or its
+  organizing committee. Author names, affiliations, results, and citations below
+  are fictional and provided for layout demonstration only. Before submitting a
+  real paper, always download the current year's official style files and
+  author instructions from the official COLM call for papers, as formatting
+  requirements (margins, page limits, anonymization policy) change year to
+  year.
+  \end{minipage}%
+}
+\end{center}
+
+\vspace{0.6em}
+\begin{center}
+\begin{minipage}{0.92\textwidth}
+\small
+\textbf{Abstract.} Long-context language models must reconcile two competing
+pressures: attending to distant tokens that carry information relevant to the
+current prediction, and controlling the quadratic cost that naive full
+attention imposes as context length grows. We introduce \textbf{Sparse
+Contextual Gating} (SCG), a lightweight mechanism that learns, per token, a
+soft gate over a small set of retrieved historical states, blending them with
+local recurrent memory before they enter self-attention. Unlike fixed sliding
+windows or hard top-$k$ retrieval, the gate is differentiable end-to-end and
+degrades gracefully to pure local attention when long-range signal is absent.
+Across three long-document benchmarks and context lengths from 4K to 64K
+tokens, SCG matches or exceeds full-attention baselines while cutting
+attention FLOPs by 41--58\% and improving throughput by up to 2.3$\times$. We
+release ablations isolating the contribution of gating sparsity, retrieval
+granularity, and training-time context curriculum, and discuss failure modes
+at extreme context lengths where gate collapse degrades long-range recall.
+\end{minipage}
+\end{center}
+\vspace{0.9em}
+\end{@twocolumnfalse}
+]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\input{sections/08-acknowledgments}
+\end{document}

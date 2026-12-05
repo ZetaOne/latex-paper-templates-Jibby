@@ -1,0 +1,18 @@
+{
+ "id": "ctan-resphilosophica",
+ "title": "Typeset articles for the journal Res Philosophica",
+ "package": "resphilosophica",
+ "classes": [
+  "resphilosophica"
+ ],
+ "main": "rpsample.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/resphilosophica",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "journalpub"
+ ],
+ "compiles": true
+}

@@ -1,0 +1,26 @@
+{
+ "id": "ctan-nwejm",
+ "title": "Support for the journal \"North-Western European Journal of Mathematics\"",
+ "package": "nwejm",
+ "classes": [
+  "nwejm",
+  "nwejm-2024-02-08",
+  "nwejmart"
+ ],
+ "main": "template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/nwejm",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class"
+ ],
+ "compiles": false,
+ "compileError": "nwejmart.cls:135 LaTeX Error: File `kpfonts-otf.sty' not found. Type X to quit or <RETURN> to proceed,",
+ "vendored": [
+  "kpfonts",
+  "keytheorems",
+  "esvect"
+ ]
+}

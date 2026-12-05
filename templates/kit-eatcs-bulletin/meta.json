@@ -1,0 +1,11 @@
+{
+ "id": "kit-eatcs-bulletin",
+ "title": "Bulletin of the EATCS",
+ "category": "Journal article (math / CS)",
+ "main": "conSample.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compiles": true
+}

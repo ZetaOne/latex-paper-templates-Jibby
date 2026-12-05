@@ -1,0 +1,15 @@
+{
+ "id": "sl-aastex-apj-paper",
+ "title": "AASTeX Astronomy Paper",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/aastex-apj-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "compiles": false,
+ "compileError": "sections/01-introduction.tex: LaTeX Error:  The compiler quit because AASTeX v7.0.1 requires all authors to have an email a",
+ "vendored": [
+  "epsf"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "ctan-delvierre",
+ "title": "LaTeX journal article class and example template for Delvierre",
+ "package": "delvierre",
+ "classes": [
+  "delvierre"
+ ],
+ "main": "delvierre-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/delvierre",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": true,
+ "vendored": [
+  "newtx",
+  "kastrup",
+  "newtxtt"
+ ]
+}

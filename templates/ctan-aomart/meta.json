@@ -1,0 +1,18 @@
+{
+ "id": "ctan-aomart",
+ "title": "aomart",
+ "package": "aomart",
+ "classes": [
+  "aomart"
+ ],
+ "main": "aomsample.tex",
+ "engine": "pdflatex",
+ "license": "?",
+ "source": "https://ctan.org/pkg/aomart",
+ "origin": "CTAN / TeX Live",
+ "topics": [],
+ "vendored": [
+  "yhmath"
+ ],
+ "compiles": true
+}

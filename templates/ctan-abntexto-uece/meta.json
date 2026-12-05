@@ -1,0 +1,25 @@
+{
+ "id": "ctan-abntexto-uece",
+ "title": "LaTeX class for formatting academic papers in UECE standards",
+ "package": "abntexto-uece",
+ "classes": [
+  "abntexto-uece"
+ ],
+ "main": "abntexto-uece-exemplo.tex",
+ "engine": "xelatex",
+ "license": "pd",
+ "source": "https://ctan.org/pkg/abntexto-uece",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "dissertation",
+  "std-conform",
+  "portuguese-br"
+ ],
+ "vendored": [
+  "abntexto",
+  "babel-portuges"
+ ],
+ "compileError": "abntexto-uece-exemplo.tex: ==> Fatal error occurred, no output PDF file produced!",
+ "compiles": false
+}

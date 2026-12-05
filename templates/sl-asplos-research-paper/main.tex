@@ -1,0 +1,79 @@
+\documentclass[sigplan,screen,review,anonymous,nonacm]{acmart}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\begin{abstract}
+Compute Express Link (CXL) lets servers expand capacity with coherently attached
+memory, but its added latency creates a tiering problem: throughput-oriented
+placement policies move pages only after sustained access, while interactive
+services need their working set in local DRAM before a short latency-critical
+phase begins.  We present \system, an operating-system mechanism that predicts
+phase transitions from low-cost execution signals and reserves a bounded local
+DRAM budget for pages that will become hot.  \system combines three ideas: a
+per-cgroup phase sketch built from sampled instruction pointers and memory
+accesses, speculative promotion with explicit bandwidth credits, and a
+deadline-aware reclaim rule that protects the active request path without
+pinning pages indefinitely.  The design requires no application annotations
+and falls back to conventional temperature-based tiering when its prediction is
+uncertain.  We implement \system in Linux 6.8 and evaluate it on a two-socket
+server whose remote NUMA node emulates measured CXL Type-3 latency and
+bandwidth.  Across eight mixed workloads, \system reduces \ptail request latency
+by 31--58\% relative to reactive tiering while preserving within 3\% of its
+throughput.  Prediction mistakes consume at most 6.2\% additional migration
+bandwidth under our credit controller.  Ablations show that early promotion,
+rather than faster hot-page detection alone, accounts for most of the tail
+latency improvement.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+ <concept>
+  <concept_id>10011007.10011074.10011134</concept_id>
+  <concept_desc>Software and its engineering~Memory management</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10010520.10010575.10010755</concept_id>
+  <concept_desc>Computer systems organization~Redundancy</concept_desc>
+  <concept_significance>300</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10011007.10011074.10011099.10011692</concept_id>
+  <concept_desc>Software and its engineering~Scheduling</concept_desc>
+  <concept_significance>300</concept_significance>
+ </concept>
+</ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Software and its engineering~Memory management}
+\ccsdesc[300]{Computer systems organization~Redundancy}
+\ccsdesc[300]{Software and its engineering~Scheduling}
+
+\keywords{CXL, tiered memory, page placement, tail latency, operating systems}
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official ASPLOS file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by ASPLOS or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+\input{sections/01-introduction}
+\input{sections/02-background-and-motivation}
+\input{sections/03-design}
+\input{sections/04-implementation}
+\input{sections/05-evaluation}
+\input{sections/06-related-work}
+\input{sections/07-limitations-and-discussion}
+\input{sections/08-conclusion}
+\input{sections/09-acknowledgments}
+\input{sections/10-artifact-appendix}
+\end{document}

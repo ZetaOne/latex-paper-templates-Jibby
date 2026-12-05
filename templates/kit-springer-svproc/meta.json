@@ -1,0 +1,11 @@
+{
+ "id": "kit-springer-svproc",
+ "title": "Springer proceedings chapter (svproc)",
+ "category": "Conference paper (official style)",
+ "main": "author.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compiles": true
+}

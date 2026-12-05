@@ -1,0 +1,20 @@
+{
+ "id": "ctan-jacow",
+ "title": "A class for submissions to the proceedings of conferences on JACoW.org",
+ "package": "jacow",
+ "classes": [
+  "jacow"
+ ],
+ "main": "jacow-collaboration.tex",
+ "engine": "lualatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/jacow",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "confproc"
+ ],
+ "compiles": true,
+ "vendored": [
+  "newtxtt"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ctan-kluwer",
+ "title": "kluwer",
+ "package": "kluwer",
+ "classes": [
+  "kluwer"
+ ],
+ "main": "sampopen.tex",
+ "engine": "pdflatex",
+ "license": "?",
+ "source": "https://ctan.org/pkg/kluwer",
+ "origin": "CTAN / TeX Live",
+ "topics": [],
+ "compiles": true
+}

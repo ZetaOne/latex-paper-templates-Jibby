@@ -1,0 +1,40 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[{
+  \begin{center}
+    \begin{tcolorbox}[colback=warningred!5!white,colframe=warningred,arc=0mm,boxrule=0.5pt,width=\textwidth,halign=center,valign=center,top=4pt,bottom=4pt]
+      \small\sffamily\bfseries\color{warningred}
+      UNOFFICIAL TEMPLATE --- NOT AFFILIATED with or endorsed by WACV. Authors must check the official call for papers for the current year's style files.
+    \end{tcolorbox}
+    \vspace{0.4cm}
+    {\LARGE\bfseries\color{academicblue} SynapSeg: Contrastive Multi-Scale Affinity Learning for High-Resolution Semantic Segmentation \par}
+    \vspace{0.5cm}
+    {\large Sarah Jenkins\textsuperscript{1}, David Chen\textsuperscript{2}, and Marcus Vance\textsuperscript{3} \par}
+    \vspace{0.2cm}
+    {\small \textsuperscript{1}Synapse AI Research, \textsuperscript{2}Vertex Imaging Systems, \textsuperscript{3}Nexa Autonomous Systems \par}
+    {\small\ttfamily \{s.jenkins@synapse.ai, d.chen@vertex.io, m.vance@nexa.tech\} \par}
+    \vspace{0.6cm}
+    \begin{minipage}{0.85\textwidth}
+      \small
+      \textbf{Abstract} \\
+      High-resolution semantic segmentation remains a challenging task in computer vision, balancing spatial detail with computational efficiency. We present \emph{SynapSeg}, a novel contrastive multi-scale affinity learning framework designed to capture long-range contextual dependencies without the prohibitive cost of dense self-attention. SynapSeg leverages a hierarchical feature extractor coupled with a sparse affinity propagation module that learns to route semantic information across multiple scales. To ensure robust feature representations, we introduce a localized contrastive loss that aligns affinity matrices across neighboring patches. We evaluate SynapSeg on three challenging high-resolution benchmarks. Our method achieves state-of-the-art results, improving mIoU by $2.4\%$ over baseline architectures while reducing memory overhead by $35\%$. Code is publicly available on our project page.
+    \end{minipage}
+    \vspace{0.6cm}
+  \end{center}
+}]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\end{document}

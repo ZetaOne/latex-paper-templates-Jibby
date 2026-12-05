@@ -1,0 +1,20 @@
+{
+ "id": "ctan-els-cas-templates",
+ "title": "Elsevier updated LaTeX templates",
+ "package": "els-cas-templates",
+ "classes": [
+  "cas-dc",
+  "cas-sc"
+ ],
+ "main": "cas-sc-template.tex",
+ "engine": "xelatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/els-cas-templates",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "doc-templ",
+  "journalpub"
+ ],
+ "compiles": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ctan-acmconf",
+ "title": "Class for ACM conference proceedings",
+ "package": "acmconf",
+ "classes": [
+  "acmconf"
+ ],
+ "main": "pubform.tex",
+ "engine": "pdflatex",
+ "license": "lppl1",
+ "source": "https://ctan.org/pkg/acmconf",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "confproc",
+  "journalpub"
+ ],
+ "compiles": true
+}

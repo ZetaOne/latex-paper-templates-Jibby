@@ -1,0 +1,25 @@
+{
+ "id": "ctan-lni",
+ "title": "Official class for the \"Lecture Notes in Informatics\"",
+ "package": "lni",
+ "classes": [
+  "lni"
+ ],
+ "main": "lni-paper-example-de.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/lni",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class",
+  "doc-templ",
+  "tagged-pdf-incompatible"
+ ],
+ "compiles": true,
+ "vendored": [
+  "babel-german",
+  "biblatex-lni",
+  "mnsymbol"
+ ]
+}

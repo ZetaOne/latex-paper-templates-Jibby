@@ -1,0 +1,20 @@
+{
+ "id": "ctan-rasti-journal",
+ "title": "A template for the journal RAS Techniques and Instruments",
+ "package": "rasti-journal",
+ "classes": [
+  "rasti"
+ ],
+ "main": "rasti_template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/rasti-journal",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "doc-templ",
+  "journalpub"
+ ],
+ "compiles": false,
+ "compileError": "rasti_template.tex:29 Missing = inserted for \\ifnum."
+}

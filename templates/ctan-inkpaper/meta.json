@@ -1,0 +1,27 @@
+{
+ "id": "ctan-inkpaper",
+ "title": "A mathematical paper template",
+ "package": "inkpaper",
+ "classes": [
+  "inkpaper"
+ ],
+ "main": "inkpaper-cn.tex",
+ "engine": "pdflatex",
+ "license": "gpl3",
+ "source": "https://ctan.org/pkg/inkpaper",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "maths",
+  "maths-theorem"
+ ],
+ "compiles": false,
+ "compileError": "luatexja-core.sty: ==> Fatal error occurred, no output PDF file produced!",
+ "vendored": [
+  "ctex",
+  "cjk",
+  "cjkpunct",
+  "xecjk",
+  "zhnumber",
+  "luatexja"
+ ]
+}

@@ -1,0 +1,82 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+\pagestyle{plain}
+
+\twocolumn[
+  \begin{center}
+    \fcolorbox{usenixblue}{panelgray}{%
+      \begin{minipage}{0.92\textwidth}
+        \footnotesize\centering
+        \textbf{Unofficial template.} This document is an independent, fan-made
+        \LaTeX{} template styled after systems-conference paper formatting. It is
+        \textbf{not affiliated with, endorsed by, or produced by USENIX} or the
+        USENIX ATC organizing committee. Before submitting, authors must obtain
+        the official style files and current-year formatting instructions from
+        the official USENIX ATC call for papers.
+      \end{minipage}%
+    }
+
+    \vspace{1.1em}
+    {\LARGE\bfseries\color{usenixblue} Tempo: Latency-Aware Elastic Scheduling\\[2pt] for Multi-Tenant Container Fleets\par}
+
+    \vspace{1em}
+    {\large
+    Elena Vasquez$^{1}$ \quad
+    Marcus Chen$^{1}$ \quad
+    Priya Raman$^{2}$ \quad
+    Daniel Okafor$^{3}$\par}
+
+    \vspace{0.6em}
+    {\normalsize
+    $^{1}$Nexa Systems Lab \quad
+    $^{2}$Synapse University \quad
+    $^{3}$Vertex Research Institute\par}
+
+    \vspace{0.4em}
+    {\ttfamily\footnotesize \{e.vasquez, m.chen\}@nexa-systems.example \quad
+    p.raman@synapse.example \quad
+    d.okafor@vertexresearch.example\par}
+  \end{center}
+
+  \vspace{1.2em}
+  \begin{center}
+  \begin{minipage}{0.94\textwidth}
+    \small
+    \textbf{Abstract.}
+    Multi-tenant container fleets must satisfy tight tail-latency
+    service-level objectives while packing workloads densely enough to keep
+    cost per request low. Existing schedulers optimize for one goal at the
+    expense of the other: throughput-oriented bin-packers ignore queueing
+    effects at high utilization, while latency-oriented schedulers leave
+    capacity idle as a safety margin. We present \textsc{Tempo}, a scheduler
+    that folds a lightweight, continuously updated tail-latency predictor
+    directly into the placement cost function, allowing it to pack
+    aggressively when headroom is safe and to shed load pre-emptively when it
+    is not. Tempo requires no workload-specific tuning: it observes queueing
+    delay and migration cost online and adjusts its own weighting terms every
+    scheduling epoch. Across a 480-node testbed running a mix of interactive
+    RPC services and batch analytics jobs, Tempo reduces p99 latency by
+    \textbf{41\%} relative to a least-loaded baseline and by \textbf{23\%}
+    relative to a power-of-two-choices scheduler, while improving mean CPU
+    utilization from 58\% to 74\%. We describe Tempo's architecture,
+    its online cost model, and the operational trade-offs we encountered
+    running it in a shared production-like environment.
+  \end{minipage}
+  \end{center}
+  \vspace{1.4em}
+]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\end{document}

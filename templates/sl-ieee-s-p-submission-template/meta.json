@@ -1,0 +1,14 @@
+{
+ "id": "sl-ieee-s-p-submission-template",
+ "title": "IEEE S&P (Oakland) Submission Template",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/ieee-s-p-submission-template",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "ieeetran"
+ ],
+ "compiles": true
+}

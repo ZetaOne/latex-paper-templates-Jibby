@@ -1,0 +1,18 @@
+{
+ "id": "ctan-paper",
+ "title": "Versions of article class, tuned for scholarly publications",
+ "package": "paper",
+ "classes": [
+  "journal",
+  "paper"
+ ],
+ "main": "testj.tex",
+ "engine": "pdflatex",
+ "license": "gpl",
+ "source": "https://ctan.org/pkg/paper",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": true
+}

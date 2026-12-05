@@ -1,0 +1,20 @@
+{
+ "id": "ctan-sugconf",
+ "title": "SAS(R) user group conference proceedings document class",
+ "package": "sugconf",
+ "classes": [
+  "sugconf"
+ ],
+ "main": "sugconf-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/sugconf",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "journalpub",
+  "doc-templ",
+  "std-conform"
+ ],
+ "compiles": true
+}

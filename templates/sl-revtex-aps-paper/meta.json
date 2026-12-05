@@ -1,0 +1,14 @@
+{
+ "id": "sl-revtex-aps-paper",
+ "title": "REVTeX 4.2 Physics Paper",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/revtex-aps-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "compiles": true,
+ "vendored": [
+  "revtex"
+ ]
+}

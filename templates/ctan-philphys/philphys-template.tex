@@ -1,0 +1,55 @@
+\documentclass[blindreview]{philphys}
+% Author template for philphys v1.0.1 (2026-10-14).
+% Copyright 2026 Bryan W Roberts. LPPL 1.3c or any later version; see LICENSE.txt.
+% Part of the maintained philphys work listed in LICENSE.txt.
+% Current maintainer: Bryan W Roberts; philphyssociety@gmail.com.
+% This licence covers the distributed template, not your original article content.
+% Modes: manuscript (default), blindreview (anonymous submission), published (production only)
+% Usage: Place philphys.cls, philphys.bst and philphys-sample-bibliography.bib in the same folder as this file.
+% The class supplies STIX text/math fonts, natbib, graphics and links.
+\usepackage{amsmath} % Adds align and \eqref; not loaded by the class.
+
+\title{Article Title}
+\popabstract{Replace this paragraph with a concise and informative abstract. Don't forget to anonymise for blind review.}
+
+% For blind review, author/contact/publication metadata can be omitted entirely.
+% To prepare a draft with author names later, remove [blindreview] and fill these fields:
+
+% \popauthor{Author Name}{Department, Institution, City, Country}{ORCID-iD}
+% Repeat \popauthor for each author; the third argument is an ORCID or empty.
+% \poprunningauthor{Surname}
+%\popcorrespondingauthor{Author Name}
+%\popcorrespondingauthoremail{author@example.com}
+%\popcorrespondingauthoraddress{Address line 1\\Address line 2}
+%\poptocite{Surname, Firstname. 2026. ``Article Title.'' Unpublished Manuscript.}
+%\popacknowledgements{Acknowledgements text.}
+%\popcompetinginterests{The author has no competing interests to declare.}
+%\keywords{general relativity, electromagnetism, gauge} % Added to PDF metadata only in published mode; not printed in the PDF document.
+
+% For publisher production, change the first line to \documentclass[published]{philphys}.
+% Uncomment and complete the author fields above and the production metadata below.
+% Entering publication metadata alone does not activate published mode.
+
+% \popdoi{10.31389/pop.000}
+% \popsubmitted{1 January 2026}
+% \popaccepted{1 February 2026}
+% \poppublished{1 March 2026}
+% \popcopyrightyear{2026} % If omitted, defaults to the year of compilation.
+
+\begin{document}
+\maketitle
+
+\section{Introduction}\label{sec:introduction}
+
+Begin your article here. Refer to a citation like \citet{weyl1918} using a citation key in your external bibliography, or replace the external bibliography code with an internal one.
+
+
+
+\popbackmatter % Suppressed in blindreview mode
+
+% External bibliography code
+\bibliographystyle{philphys}
+\bibliography{philphys-sample-bibliography}
+
+\poplastpagefooter % Required in every mode
+\end{document}

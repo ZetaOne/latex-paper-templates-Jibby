@@ -1,0 +1,48 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official CVPR Workshop Camera-Ready file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by CVPR Workshop Camera-Ready or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+
+
+\begin{abstract}
+Vision transformers can adapt to distribution shift at test time, but updating
+every token is needlessly expensive when corruption is spatially localized.
+We present \method, a confidence-aware router that assigns each image patch to
+one of three paths: reuse its cached representation, refine it with a
+lightweight adapter, or process it with the full transformer block.  The router
+uses predictive entropy, augmentation agreement, and temporal novelty, and is
+trained with a differentiable compute budget.  In an illustrative evaluation
+on three corruption benchmarks, \method{} retains 98.7\% of full-adaptation
+accuracy while reducing adapted tokens by 57\% and end-to-end latency by
+34\%.  Ablations show that calibrated confidence and temporal novelty are
+complementary.  This self-contained paper demonstrates a camera-ready CVPR
+workshop structure; all reported values are synthetic examples.
+\end{abstract}
+
+\noindent\textbf{Keywords:} test-time adaptation, efficient vision
+transformers, token routing, distribution shift
+
+% -----------------------------------------------------------------------------
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-analysis-and-limitations}
+\input{sections/06-conclusion}
+\input{sections/07-acknowledgments}
+\end{document}

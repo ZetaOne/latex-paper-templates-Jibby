@@ -1,0 +1,24 @@
+{
+ "id": "ctan-mlacls",
+ "title": "LaTeX class for MLA papers",
+ "package": "mlacls",
+ "classes": [
+  "mla"
+ ],
+ "main": "mla-example.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/mlacls",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "gen-paper",
+  "humanities"
+ ],
+ "compiles": true,
+ "vendored": [
+  "biblatex-mla",
+  "newtx",
+  "kastrup"
+ ]
+}

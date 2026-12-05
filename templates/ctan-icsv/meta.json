@@ -1,0 +1,18 @@
+{
+ "id": "ctan-icsv",
+ "title": "Class for typesetting articles for the ICSV conference",
+ "package": "icsv",
+ "classes": [
+  "icsv"
+ ],
+ "main": "icsv-example.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/icsv",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "confproc"
+ ],
+ "compiles": false,
+ "compileError": "icsv-example.tex:24 LaTeX Error: File `icsv-logo' not found. See the LaTeX manual or LaTeX Companion for explanation."
+}

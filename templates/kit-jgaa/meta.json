@@ -1,0 +1,12 @@
+{
+ "id": "kit-jgaa",
+ "title": "Journal of Graph Algorithms and Applications",
+ "category": "Journal article (math / CS)",
+ "main": "template.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compiles": false,
+ "compileError": "template.tex:25 Class jgaa-article Error: Two affiliations given without optional argument."
+}

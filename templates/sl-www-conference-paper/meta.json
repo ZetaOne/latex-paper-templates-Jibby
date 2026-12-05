@@ -1,0 +1,14 @@
+{
+ "id": "sl-www-conference-paper",
+ "title": "WWW Conference Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/www-conference-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "acmart"
+ ],
+ "compiles": true
+}

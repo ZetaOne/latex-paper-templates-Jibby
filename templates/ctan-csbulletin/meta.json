@@ -1,0 +1,25 @@
+{
+ "id": "ctan-csbulletin",
+ "title": "LaTeX class for articles submitted to the CSTUG Bulletin (Zpravodaj)",
+ "package": "csbulletin",
+ "classes": [
+  "csbulletin",
+  "csbulobalka",
+  "csbulv1"
+ ],
+ "main": "example-czech.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/csbulletin",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class"
+ ],
+ "compiles": true,
+ "vendored": [
+  "babel-slovak",
+  "babel-czech",
+  "biblatex-iso690"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ctan-aiaa",
+ "title": "Typeset AIAA conference papers",
+ "package": "aiaa",
+ "classes": [
+  "aiaa-tc"
+ ],
+ "main": "template_basic.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/aiaa",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": true
+}

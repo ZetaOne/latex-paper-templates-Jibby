@@ -1,0 +1,23 @@
+{
+ "id": "ctan-iaria-lite",
+ "title": "Write documents for the IARIA publications",
+ "package": "iaria-lite",
+ "classes": [
+  "iaria-lite"
+ ],
+ "main": "iaria-lite-example-ctan.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/iaria-lite",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "doc-templ",
+  "publisher"
+ ],
+ "compiles": false,
+ "compileError": "iaria-lite-example-ctan.tex:3 Undefined control sequence. <recently read> \\pdfoutput",
+ "vendored": [
+  "ieeetran"
+ ]
+}

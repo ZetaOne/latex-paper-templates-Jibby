@@ -1,0 +1,50 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official ICASSP file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by ICASSP or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+
+\thispagestyle{empty}
+\vspace{-0.24in}
+
+\begin{abstract}
+Real-time speech separation is constrained not only by model size but also by
+algorithmic latency: a separator must operate without future frames while
+preserving speaker identity across arbitrarily long streams.  We introduce
+\model, a causal time--frequency separator that combines a compact frequency
+encoder, state-carrying grouped recurrence, and an overlap-aware reconstruction
+loss.  The recurrent state is updated once per chunk and reused indefinitely;
+therefore, inference memory is bounded and does not grow with utterance length.
+On the two-speaker Libri2Mix benchmark, \model{} reaches 13.1 dB SI-SDR
+improvement with 32 ms algorithmic latency and 1.84 M parameters.  It improves
+over a parameter-matched causal convolutional baseline by 1.6 dB while reducing
+real-time factor from 0.21 to 0.13 on a laptop CPU.  Ablations show that explicit
+state carry, cross-band mixing, and boundary-weighted training contribute 0.8,
+0.5, and 0.3 dB, respectively.  These results suggest that persistent compact
+state is a useful alternative to growing attention context for streaming
+separation.
+\end{abstract}
+
+\noindent\textbf{Index Terms---}speech separation, streaming inference,
+causal modeling, low-latency audio, recurrent neural networks
+
+\input{sections/01-introduction}
+\input{sections/02-method}
+\input{sections/03-experimental-setup}
+\input{sections/04-results-and-analysis}
+\input{sections/05-limitations-and-broader-impact}
+\input{sections/06-conclusion}
+\end{document}

@@ -1,0 +1,17 @@
+{
+ "id": "ctan-ijmart",
+ "title": "LaTeX Class for the Israel Journal of Mathematics",
+ "package": "ijmart",
+ "classes": [
+  "ijmart"
+ ],
+ "main": "ijmsample.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/ijmart",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": true
+}

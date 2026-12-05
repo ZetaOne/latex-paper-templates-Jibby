@@ -1,0 +1,23 @@
+{
+ "id": "ctan-dtk",
+ "title": "Document class for the journal of DANTE",
+ "package": "dtk",
+ "classes": [
+  "dtk"
+ ],
+ "main": "dtk-extern-test.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/dtk",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "journalpub"
+ ],
+ "compiles": false,
+ "compileError": "libertinus-otf.sty: ==> Fatal error occurred, no output PDF file produced!",
+ "vendored": [
+  "babel-german",
+  "libertinus-otf"
+ ]
+}

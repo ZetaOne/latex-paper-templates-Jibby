@@ -1,0 +1,19 @@
+{
+ "id": "ctan-ieeetran",
+ "title": "Document class for IEEE Transactions journals and conferences",
+ "package": "ieeetran",
+ "classes": [
+  "IEEEtran"
+ ],
+ "main": "bare_conf.tex",
+ "engine": "xelatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/ieeetran",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "journalpub",
+  "tagged-pdf-incompatible"
+ ],
+ "compiles": true
+}

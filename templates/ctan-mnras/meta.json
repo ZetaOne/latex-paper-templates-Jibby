@@ -1,0 +1,23 @@
+{
+ "id": "ctan-mnras",
+ "title": "Monthly Notices of the Royal Astronomical Society",
+ "package": "mnras",
+ "classes": [
+  "mnras"
+ ],
+ "main": "mnras_template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/mnras",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class",
+  "doc-templ"
+ ],
+ "compiles": true,
+ "vendored": [
+  "newtx",
+  "kastrup"
+ ]
+}

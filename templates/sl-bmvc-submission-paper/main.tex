@@ -1,0 +1,63 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[{
+  \begin{center}
+    \begin{tcolorbox}[
+        colback=red!5,
+        colframe=red!60!black,
+        arc=2mm,
+        halign=center,
+        valign=center,
+        width=0.98\textwidth,
+        boxrule=0.8pt,
+        top=6pt,
+        bottom=6pt
+    ]
+        \small\bfseries\color{red!70!black}
+        UNOFFICIAL TEMPLATE --- NOT AFFILIATED with or endorsed by the BMVC conference. \\
+        Authors must check the official call for papers for the current year's style files.
+    \end{tcolorbox}
+    \vspace{15pt}
+    
+    {\huge\bfseries\color{bmvcdark} Latent Contextual Transformer with Adaptive Feature\\ Pyramids for High-Beaconhill Image Synthesis \par}
+    \vspace{20pt}
+    
+    {\large\bfseries John A. Miller$^1$ \qquad Sarah E. Jenkins$^2$ \qquad David R. Chen$^3$ \par}
+    \vspace{8pt}
+    
+    {\small\color{bmvcgray}
+     $^1$Synapse Research Center \qquad
+     $^2$Vertex AI Lab \qquad
+     $^3$Meridian Technology Institute \\
+     \texttt{\{j.miller@synapse.ai, s.jenkins@vertex.ai, d.chen@meridian.org\}}
+    }
+    \vspace{25pt}
+    
+    \begin{minipage}{0.88\textwidth}
+        \hrule
+        \vspace{8pt}
+        \centering\textbf{Abstract}
+        \begin{quote}
+            We present the Latent Contextual Transformer (LCT), a novel architecture for high-fidelity image synthesis that integrates local and global structural information. Traditional vision transformers suffer from high computational complexity when processing high-resolution images, while convolutional networks struggle with long-range dependencies. LCT addresses this gap by utilizing an adaptive feature pyramid to build multi-scale latent context representations. We evaluate our method on several benchmark datasets and demonstrate state-of-the-art results in both reconstruction accuracy and computational efficiency. Our model achieves a 15\% reduction in latency while improving SSIM by 2.4\% compared to the strongest baselines.
+        \end{quote}
+        \hrule
+        \vspace{20pt}
+    \end{minipage}
+  \end{center}
+}]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\end{document}

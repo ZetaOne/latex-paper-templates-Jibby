@@ -1,0 +1,46 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[
+\begin{center}
+{\LARGE\bfseries\color{osdiblue} Halcyon: Predictive Page Migration for Tiered Memory in Disaggregated Datacenters\par}
+\vspace{0.9em}
+{\large Elena R. Marsh$^{1}$ \quad Daniel K. Okafor$^{2}$ \quad Priya S. Nandakumar$^{1}$ \quad Marcus T. Whitfield$^{3}$\par}
+\vspace{0.4em}
+{\normalsize\color{osdigray} $^{1}$Meridian University \quad $^{2}$Vertex Institute of Technology \quad $^{3}$Nimbus Polytechnic\par}
+\vspace{0.25em}
+{\small\ttfamily\color{osdigray} \{emarsh, pnandakumar\}@meridian.edu, dokafor@vertex.edu, mwhitfield@nimbus.edu\par}
+\vspace{1.1em}
+\end{center}
+
+\begin{center}
+\setlength{\fboxsep}{7pt}
+\setlength{\fboxrule}{0.6pt}
+\fcolorbox{osdiaccent}{osdilight}{%
+\parbox{0.86\textwidth}{\footnotesize\color{black}
+\textbf{Unofficial template.} This document is an independently produced \LaTeX{} template styled after operating-systems conference papers such as OSDI. It is \textbf{not affiliated with, endorsed by, or produced by USENIX or the OSDI program committee}. Authors preparing an actual submission must obtain the current year's official call for papers and style files from the venue before use.}%
+}
+\end{center}
+\vspace{1em}
+
+\begin{abstract}
+\noindent
+Memory disaggregation lets datacenter operators pool DRAM across racks and reclaim the capacity stranded by per-server provisioning, but existing systems either migrate pages reactively, after a costly remote fault has already stalled the application, or apply static thresholds that ignore workload phase changes. We present \textsc{Halcyon}, a tiered memory manager that predicts page hotness ahead of access and proactively migrates candidate pages between a local DRAM tier and an RDMA-attached remote memory pool. Halcyon combines a lightweight exponentially-decayed access predictor with a network-cost-aware migration policy, implemented as a kernel module plus a userspace migration daemon that issues one-sided RDMA operations. Across three representative workloads on a nine-node testbed, Halcyon reduces p99 tail latency by 38--61\% relative to a reactive-fault baseline while keeping migration bandwidth overhead below 4\% of the RDMA fabric's capacity. We describe Halcyon's design, its migration cost model, and the operational tradeoffs we encountered running it under mixed tenancy.
+\end{abstract}
+\vspace{1.2em}
+]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-design}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\end{document}

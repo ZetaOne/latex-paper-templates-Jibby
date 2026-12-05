@@ -1,0 +1,23 @@
+{
+ "id": "ctan-matapli",
+ "title": "Class for the french journal \"MATAPLI\"",
+ "package": "matapli",
+ "classes": [
+  "matapli"
+ ],
+ "main": "modele.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/matapli",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class",
+  "french"
+ ],
+ "compiles": false,
+ "compileError": "libertinus-otf.sty: ==> Fatal error occurred, no output PDF file produced!",
+ "vendored": [
+  "libertinus-otf"
+ ]
+}

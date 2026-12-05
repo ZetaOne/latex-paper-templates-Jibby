@@ -1,0 +1,15 @@
+{
+ "id": "kit-innovations-graph-theory",
+ "title": "Innovations in Graph Theory",
+ "category": "Journal article (math / CS)",
+ "main": "sample.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compileError": "sample.tex:77 Lua error: attempt to call a nil value (global 'FBget_glue')",
+ "vendored": [
+  "babel-french"
+ ],
+ "compiles": false
+}

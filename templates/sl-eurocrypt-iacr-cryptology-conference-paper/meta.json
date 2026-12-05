@@ -1,0 +1,14 @@
+{
+ "id": "sl-eurocrypt-iacr-cryptology-conference-paper",
+ "title": "Eurocrypt / IACR Cryptology Conference Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/eurocrypt-iacr-cryptology-conference-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "llncs"
+ ],
+ "compiles": true
+}

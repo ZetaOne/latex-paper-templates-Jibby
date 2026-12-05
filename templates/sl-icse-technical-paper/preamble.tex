@@ -1,0 +1,31 @@
+% Packages for this template, on top of what IEEEtran already sets.
+%
+% IEEEtran sets its own fonts (Times), page geometry, section headings, captions and
+% paragraph spacing, and ICSE may desk-reject a paper that changes spacing or font size,
+% so this file adds nothing that changes those. In particular: no geometry, no font
+% packages, no titlesec, no parskip, no caption settings and no enumitem list tweaks.
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+\hypersetup{hidelinks, pdfauthor={}}
+
+\definecolor{muted}{HTML}{555555}
+\definecolor{rule}{HTML}{C0C8D8}
+
+\lstset{
+  basicstyle=\footnotesize\ttfamily,
+  breaklines=true,
+  frame=single,
+  rulecolor=\color{rule},
+  numbers=left,
+  numberstyle=\tiny\color{muted},
+  xleftmargin=1em,
+  framexleftmargin=1em
+}

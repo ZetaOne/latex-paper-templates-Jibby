@@ -1,0 +1,15 @@
+{
+ "id": "sl-neurips-stylized-paper",
+ "title": "NeurIPS Paper (Stylized)",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/neurips-stylized-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "lato",
+  "algorithm2e"
+ ],
+ "compiles": true
+}

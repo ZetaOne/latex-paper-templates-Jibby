@@ -1,0 +1,11 @@
+{
+ "id": "sl-icassp-submission-paper",
+ "title": "ICASSP Submission Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/icassp-submission-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "compiles": true
+}

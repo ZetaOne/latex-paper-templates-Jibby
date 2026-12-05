@@ -1,0 +1,60 @@
+\documentclass[12pt,a4paper]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\maketitle
+
+\begin{center}
+  \small\textbf{Article type:} \articletype
+\end{center}
+
+\begin{abstract}
+Computational results may fail to reproduce when software dependencies,
+execution environments, or random processes are incompletely specified. We
+developed a robustness-first framework that evaluates a research pipeline under
+controlled environmental perturbations rather than testing it only in its
+original environment. A simulation study compared three documentation
+strategies---fully pinned, partially specified, and unpinned---across 300
+synthetic analysis projects and 100 perturbed rebuilds per project. The primary
+outcomes were successful execution and numerical deviation from a reference
+result. Fully pinned projects reproduced successfully in 96.7\% of rebuilds,
+compared with 82.4\% for partially specified projects and 61.3\% for unpinned
+projects. Environment capture reduced numerical deviation, while explicit
+random seeds chiefly reduced variation among successful runs. These effects
+were complementary rather than interchangeable. The framework turns
+reproducibility from a one-time claim into a measurable stress test and provides
+a concise reporting structure for authors, reviewers, and research-software
+teams. The study is illustrative, but the workflow can be adapted to empirical
+pipelines in any computational discipline.
+\end{abstract}
+
+\noindent\textbf{Keywords:} computational reproducibility; dependency
+management; open science; robustness; simulation study
+
+\vspace{0.75\baselineskip}
+\noindent\textbf{Subject classification codes:} 68N30; 62J05
+
+\ifreview
+  \linenumbers
+\fi
+
+\input{sections/01-introduction}
+\input{sections/02-methods}
+\input{sections/03-results}
+\input{sections/04-discussion}
+\input{sections/05-conclusion}
+\input{sections/06-acknowledgements}
+\input{sections/07-disclosure-statement}
+\input{sections/08-funding}
+\input{sections/09-data-availability-statement}
+\input{sections/10-code-availability-statement}
+\input{sections/11-author-contributions}
+\input{sections/12-ethics-statement}
+\input{sections/13-notes-on-contributors}
+\input{sections/14-minimal-robustness-reporting-checklist}
+\end{document}

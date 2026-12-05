@@ -1,0 +1,46 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+% Lets TeX stretch interword space on a line it cannot otherwise break, instead of
+% running past the margin. Affects only lines that would overflow.
+\setlength{\emergencystretch}{3em}
+
+\begin{document}
+
+
+\twocolumn[{
+  \begin{center}
+    % Unofficial Template Banner
+    \begin{tcolorbox}[colback=bglight,colframe=primarycolor,arc=1mm,boxrule=1pt,top=3mm,bottom=3mm,left=4mm,right=4mm,width=\textwidth]
+      \centering\small\sffamily\textcolor{primarycolor}{\textbf{UNOFFICIAL SUBMISSION TEMPLATE}} \\
+      \vspace{1mm}
+      \textcolor{secondarycolor}{This is an unofficial LaTeX template for preparing ICLR submission papers. It is \textbf{not} affiliated with, endorsed by, or sponsored by the International Conference on Learning Representations (ICLR) or its organizers. Authors must check the official call for papers for the current year's style files and submission guidelines.}
+    \end{tcolorbox}
+    \vspace{0.6cm}
+    {\LARGE\bfseries Meridian-Net: Decentralized Self-Supervised\\ Representation Learning on Latent Graphs \par}
+    \vspace{0.6cm}
+    {\large Liam Vance\textsuperscript{1}, Sophia Chen\textsuperscript{2}, and Marcus Aurelius\textsuperscript{1} \par}
+    \vspace{0.3cm}
+    {\small \textsuperscript{1}Vertex AI Labs \quad \textsuperscript{2}Synapse Research Institute \par}
+    {\small \texttt{\{vance, aurelius\}@vertex.ai} \quad \texttt{chen@synapse.org} \par}
+    \vspace{0.6cm}
+    \begin{minipage}{0.88\textwidth}
+      \small
+      \textbf{Abstract} \\
+      In this paper, we introduce Meridian-Net, a novel decentralized self-supervised framework designed to learn high-quality representations over latent graph structures. Unlike traditional centralized self-supervised learning methods that rely on massive unified compute clusters, Meridian-Net coordinates distributed nodes in a communication-efficient manner. We formulate representation learning as a dual-optimization problem over both node-level features and a global graph adjacency structure. We prove that under mild assumptions on data heterogeneity, the distributed representations converge to the central optimum. Experimentally, we show that Meridian-Net outperforms existing federated and decentralized learning frameworks across standard benchmarks. Specifically, on the synthetic graph classification dataset and Vertex Image Net, Meridian-Net achieves an accuracy improvement of up to 4.2\% while reducing communication overhead by more than 60\%.
+    \end{minipage}
+    \vspace{0.8cm}
+  \end{center}
+}]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\end{document}

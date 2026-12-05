@@ -1,0 +1,19 @@
+{
+ "id": "ctan-articleingud",
+ "title": "LaTeX class for articles published in INGENIERIA review",
+ "package": "articleingud",
+ "classes": [
+  "articleingud"
+ ],
+ "main": "template.tex",
+ "engine": "xelatex",
+ "license": "lppl1.2",
+ "source": "https://ctan.org/pkg/articleingud",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "spanish",
+  "journalpub",
+  "class"
+ ],
+ "compiles": true
+}

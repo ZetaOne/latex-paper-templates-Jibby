@@ -1,0 +1,11 @@
+{
+ "id": "kit-dmgt",
+ "title": "Discussiones Mathematicae Graph Theory",
+ "category": "Journal article (math / CS)",
+ "main": "sample.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compiles": true
+}

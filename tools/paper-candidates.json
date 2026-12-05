@@ -1,0 +1,2347 @@
+[
+ {
+  "pkg": "aastex",
+  "cls": [
+   "aastex701"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Macros for Manuscript Preparation for AAS Journals",
+  "topics": [
+   "astronomy",
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/aastex/aastex701-sample.tex"
+  ]
+ },
+ {
+  "pkg": "abntexto",
+  "cls": [
+   "abntexto-3-2-1-beta",
+   "abntexto"
+  ],
+  "license": "pd",
+  "desc": "LaTeX class for formatting academic papers in ABNT standards",
+  "topics": [
+   "class",
+   "dissertation",
+   "std-conform",
+   "portuguese-br"
+  ],
+  "docs": [
+   "RELOC/doc/latex/abntexto/abntexto-exemplo.tex",
+   "RELOC/doc/latex/abntexto/abntexto.tex"
+  ]
+ },
+ {
+  "pkg": "abntexto-uece",
+  "cls": [
+   "abntexto-uece"
+  ],
+  "license": "pd",
+  "desc": "LaTeX class for formatting academic papers in UECE standards",
+  "topics": [
+   "class",
+   "dissertation",
+   "std-conform",
+   "portuguese-br"
+  ],
+  "docs": [
+   "RELOC/doc/latex/abntexto-uece/abntexto-uece-exemplo.tex",
+   "RELOC/doc/latex/abntexto-uece/abntexto-uece.tex"
+  ]
+ },
+ {
+  "pkg": "achemso",
+  "cls": [
+   "achemso"
+  ],
+  "license": "lppl1.3c other-free",
+  "desc": "Support for American Chemical Society journal submissions",
+  "topics": [
+   "bibtex-supp",
+   "chemistry",
+   "class",
+   "journalpub",
+   "tagged-pdf-partially"
+  ],
+  "docs": [
+   "RELOC/doc/latex/achemso/achemso-demo.tex"
+  ]
+ },
+ {
+  "pkg": "acmart",
+  "cls": [
+   "acmart"
+  ],
+  "license": "lppl1.3",
+  "desc": "Class for typesetting publications of ACM",
+  "topics": [
+   "class",
+   "comp-sci",
+   "comp-theory",
+   "engineering",
+   "journalpub",
+   "tagged-pdf-partially"
+  ],
+  "docs": [
+   "RELOC/doc/latex/acmart/samples/acmcp.tex",
+   "RELOC/doc/latex/acmart/samples/acmengage.tex",
+   "RELOC/doc/latex/acmart/samples/acmlarge.tex",
+   "RELOC/doc/latex/acmart/samples/acmmanuscript.tex",
+   "RELOC/doc/latex/acmart/samples/acmsmall-biblatex.tex",
+   "RELOC/doc/latex/acmart/samples/acmsmall-conf.tex",
+   "RELOC/doc/latex/acmart/samples/acmsmall-submission.tex",
+   "RELOC/doc/latex/acmart/samples/acmsmall.tex",
+   "RELOC/doc/latex/acmart/samples/acmtog-conf.tex",
+   "RELOC/doc/latex/acmart/samples/acmtog.tex",
+   "RELOC/doc/latex/acmart/samples/sigconf-authordraft.tex",
+   "RELOC/doc/latex/acmart/samples/sigconf-biblatex.tex",
+   "RELOC/doc/latex/acmart/samples/sigconf-i13n.tex",
+   "RELOC/doc/latex/acmart/samples/sigconf.tex",
+   "RELOC/doc/latex/acmart/samples/sigplan.tex"
+  ]
+ },
+ {
+  "pkg": "acmconf",
+  "cls": [
+   "acmconf"
+  ],
+  "license": "lppl1",
+  "desc": "Class for ACM conference proceedings",
+  "topics": [
+   "class",
+   "confproc",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/acmconf/accept.tex",
+   "RELOC/doc/latex/acmconf/error.tex",
+   "RELOC/doc/latex/acmconf/prepare.tex",
+   "RELOC/doc/latex/acmconf/print.tex",
+   "RELOC/doc/latex/acmconf/pubform.tex",
+   "RELOC/doc/latex/acmconf/publish.tex",
+   "RELOC/doc/latex/acmconf/submit.tex"
+  ]
+ },
+ {
+  "pkg": "active-conf",
+  "cls": [
+   "active-conf"
+  ],
+  "license": "lppl1.3a",
+  "desc": "Class for typesetting ACTIVE conference papers",
+  "topics": [
+   "class",
+   "confproc"
+  ],
+  "docs": [
+   "RELOC/doc/latex/active-conf/example/active-header-2006.tex"
+  ]
+ },
+ {
+  "pkg": "aiaa",
+  "cls": [
+   "aiaa-tc"
+  ],
+  "license": "lppl",
+  "desc": "Typeset AIAA conference papers",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/aiaa/author_guide.tex",
+   "RELOC/doc/latex/aiaa/pre2004/demos/paper/smpaiaa.tex",
+   "RELOC/doc/latex/aiaa/pre2004/demos/refs/tstref.tex",
+   "RELOC/doc/latex/aiaa/pre2004/demos/subfigs/smpsubf.tex",
+   "RELOC/doc/latex/aiaa/pre2004/demos/talk/smptalk.tex",
+   "RELOC/doc/latex/aiaa/template_advanced.tex",
+   "RELOC/doc/latex/aiaa/template_basic.tex"
+  ]
+ },
+ {
+  "pkg": "apa",
+  "cls": [
+   "apa"
+  ],
+  "license": "lppl",
+  "desc": "American Psychological Association format",
+  "topics": [
+   "class",
+   "apa",
+   "psychology",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/apa/apaexample.tex"
+  ]
+ },
+ {
+  "pkg": "apa6",
+  "cls": [
+   "apa6"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Format documents in APA style (6th edition)",
+  "topics": [
+   "class",
+   "apa",
+   "psychology",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/apa6/samples/longsample.tex",
+   "RELOC/doc/latex/apa6/samples/shortsample.tex"
+  ]
+ },
+ {
+  "pkg": "apa7",
+  "cls": [
+   "apa7"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Format documents in APA style (7th edition)",
+  "topics": [
+   "apa",
+   "class",
+   "journalpub",
+   "psychology",
+   "std-conform"
+  ],
+  "docs": [
+   "RELOC/doc/latex/apa7/samples/longsample.tex",
+   "RELOC/doc/latex/apa7/samples/shortsample.tex"
+  ]
+ },
+ {
+  "pkg": "arabdoc",
+  "cls": [
+   "arabdoc-article",
+   "arabdoc-book",
+   "arabdoc-report",
+   "arabdoc-thesis"
+  ],
+  "license": "lppl1.3c",
+  "desc": "One-line Arabic RTL setup for XeLaTeX",
+  "topics": [
+   "arabic",
+   "article-like",
+   "bidi",
+   "book-pub",
+   "class",
+   "dissertation",
+   "report-like",
+   "xetex"
+  ],
+  "docs": [
+   "RELOC/doc/xelatex/arabdoc/arabdoc-doc.tex"
+  ]
+ },
+ {
+  "pkg": "articleingud",
+  "cls": [
+   "articleingud"
+  ],
+  "license": "lppl1.2",
+  "desc": "LaTeX class for articles published in INGENIERIA review",
+  "topics": [
+   "spanish",
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/articleingud/plantilla.tex",
+   "RELOC/doc/latex/articleingud/template.tex"
+  ]
+ },
+ {
+  "pkg": "asaetr",
+  "cls": [
+   "asaetr"
+  ],
+  "license": "pd",
+  "desc": "Transactions of the ASAE",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/asaetr/asaetr.tex"
+  ]
+ },
+ {
+  "pkg": "ascelike",
+  "cls": [
+   "ascelike"
+  ],
+  "license": "lppl1.3",
+  "desc": "Bibliography style for the ASCE",
+  "topics": [
+   "class",
+   "confproc",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/ascelike/ascexmpl.tex"
+  ]
+ },
+ {
+  "pkg": "asmeconf",
+  "cls": [
+   "asmeconf"
+  ],
+  "license": "mit",
+  "desc": "A LaTeX template for ASME conference papers",
+  "topics": [
+   "bibtex-supp",
+   "class",
+   "confproc",
+   "engineering",
+   "scientific-docs",
+   "tagged-pdf"
+  ],
+  "docs": [
+   "RELOC/doc/latex/asmeconf/asmeconf-template.tex",
+   "RELOC/doc/latex/asmeconf/examples/asmeconf-accessible-PDF-UA-2.tex",
+   "RELOC/doc/latex/asmeconf/examples/asmeconf-authorgrid-example.tex",
+   "RELOC/doc/latex/asmeconf/examples/asmeconf-fontspec.tex",
+   "RELOC/doc/latex/asmeconf/examples/asmeconf-lualatex-ode-example.tex",
+   "RELOC/doc/latex/asmeconf/examples/asmeconf-wide-equation-example/asmeconf-template-widetext.tex"
+  ]
+ },
+ {
+  "pkg": "asmejour",
+  "cls": [
+   "asmejour"
+  ],
+  "license": "mit",
+  "desc": "A template for ASME journal papers",
+  "topics": [
+   "bibtex-supp",
+   "class",
+   "engineering",
+   "journalpub",
+   "scientific-docs",
+   "tagged-pdf"
+  ],
+  "docs": [
+   "RELOC/doc/latex/asmejour/asmejour-template.tex",
+   "RELOC/doc/latex/asmejour/asmewide_example/asmejour-wide-equation-examples.tex"
+  ]
+ },
+ {
+  "pkg": "beilstein",
+  "cls": [
+   "beilstein"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Support for submissions to the \"Beilstein Journal of Nanotechnology\"",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/beilstein/beilstein-template.tex"
+  ]
+ },
+ {
+  "pkg": "bgteubner",
+  "cls": [
+   "bgteubner"
+  ],
+  "license": "lppl1.3",
+  "desc": "Class for producing books for the publisher \"Teubner Verlag\"",
+  "topics": [
+   "book-pub",
+   "class",
+   "publisher"
+  ],
+  "docs": [
+   "RELOC/doc/latex/bgteubner/anhang.tex",
+   "RELOC/doc/latex/bgteubner/befehlsreferenz.tex",
+   "RELOC/doc/latex/bgteubner/beispiel1.tex",
+   "RELOC/doc/latex/bgteubner/bgteubner-17x24-cm.tex",
+   "RELOC/doc/latex/bgteubner/bgteubner-17x24-mathtime.tex",
+   "RELOC/doc/latex/bgteubner/bgteubner-17x24-times.tex",
+   "RELOC/doc/latex/bgteubner/bgteubner-a5-cm.tex",
+   "RELOC/doc/latex/bgteubner/bgteubner-a5-mathtime.tex",
+   "RELOC/doc/latex/bgteubner/bgteubner-a5-times.tex",
+   "RELOC/doc/latex/bgteubner/bgteubner-with-hyperref.tex",
+   "RELOC/doc/latex/bgteubner/bgteubner.tex",
+   "RELOC/doc/latex/bgteubner/bgteuversion.tex",
+   "RELOC/doc/latex/bgteubner/bilder.tex",
+   "RELOC/doc/latex/bgteubner/cdcover.tex",
+   "RELOC/doc/latex/bgteubner/checkliste.tex",
+   "RELOC/doc/latex/bgteubner/einleitung.tex",
+   "RELOC/doc/latex/bgteubner/formelzeichen.tex",
+   "RELOC/doc/latex/bgteubner/getversion.tex",
+   "RELOC/doc/latex/bgteubner/globales.tex",
+   "RELOC/doc/latex/bgteubner/hyphenation.tex",
+   "RELOC/doc/latex/bgteubner/index.tex",
+   "RELOC/doc/latex/bgteubner/installation.tex",
+   "RELOC/doc/latex/bgteubner/kapitel2.tex",
+   "RELOC/doc/latex/bgteubner/literatur.tex",
+   "RELOC/doc/latex/bgteubner/math-cm.tex",
+   "RELOC/doc/latex/bgteubner/math-mathtime.tex",
+   "RELOC/doc/latex/bgteubner/math.tex",
+   "RELOC/doc/latex/bgteubner/optionen-advanced.tex",
+   "RELOC/doc/latex/bgteubner/testquick.tex",
+   "RELOC/doc/latex/bgteubner/testtimes.tex",
+   "RELOC/doc/latex/bgteubner/tex_aufruf.tex",
+   "RELOC/doc/latex/bgteubner/tex_bilder.tex",
+   "RELOC/doc/latex/bgteubner/tex_globales.tex",
+   "RELOC/doc/latex/bgteubner/tex_textelemente.tex",
+   "RELOC/doc/latex/bgteubner/tex_typographie.tex",
+   "RELOC/doc/latex/bgteubner/tex_verzeichnisse.tex",
+   "RELOC/doc/latex/bgteubner/textelemente.tex",
+   "RELOC/doc/latex/bgteubner/umbruch1.tex",
+   "RELOC/doc/latex/bgteubner/umbruch1a.tex",
+   "RELOC/doc/latex/bgteubner/umbruch2.tex",
+   "RELOC/doc/latex/bgteubner/umbruch2a.tex",
+   "RELOC/doc/latex/bgteubner/umbruch3.tex",
+   "RELOC/doc/latex/bgteubner/umbruch3a.tex",
+   "RELOC/doc/latex/bgteubner/verzeichnisse.tex",
+   "RELOC/doc/latex/bgteubner/vorwort.tex"
+  ]
+ },
+ {
+  "pkg": "cascadilla",
+  "cls": [
+   "cascadilla"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Typeset papers conforming to the stylesheet of the Cascadilla Proceedings Project",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/cascadilla/example.tex"
+  ]
+ },
+ {
+  "pkg": "cdpbundl",
+  "cls": [
+   "articoletteracdp",
+   "letteracdp"
+  ],
+  "license": "lppl1.3",
+  "desc": "Business letters in the Italian style",
+  "topics": [
+   "letter"
+  ],
+  "docs": [
+   "RELOC/doc/latex/cdpbundl/cdp-ver-0-36.tex"
+  ]
+ },
+ {
+  "pkg": "chletter",
+  "cls": [
+   "chletter"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Class for typesetting letters to Swiss rules",
+  "topics": [
+   "letter",
+   "swiss"
+  ],
+  "docs": [
+   "RELOC/doc/latex/chletter/chlettmp.tex"
+  ]
+ },
+ {
+  "pkg": "cidarticle",
+  "cls": [
+   "cidarticle"
+  ],
+  "license": "lppl1.3c",
+  "desc": "A class for submissions to the \"Commentarii informaticae didacticae\" (CID)",
+  "topics": [
+   "class",
+   "journalpub",
+   "article-like"
+  ],
+  "docs": [
+   "RELOC/doc/latex/cidarticle/cidarticle-author-template.tex"
+  ]
+ },
+ {
+  "pkg": "cje",
+  "cls": [
+   "cje"
+  ],
+  "license": "lppl1.3c",
+  "desc": "LaTeX document class for CJE articles",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/cje/cjeguide.tex",
+   "RELOC/doc/latex/cje/cjetemplate.tex"
+  ]
+ },
+ {
+  "pkg": "cjs-rcs-article",
+  "cls": [
+   "cjs-rcs-article"
+  ],
+  "license": "lppl1.3c cc-by-sa-4",
+  "desc": "Article class for The Canadian Journal of Statistics",
+  "topics": [
+   "article-like",
+   "bibtex-supp",
+   "class",
+   "doc-templ",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/cjs-rcs-article/cjs-rcs-article-fr.tex",
+   "RELOC/doc/latex/cjs-rcs-article/cjs-rcs-authguide-fr.tex",
+   "RELOC/doc/latex/cjs-rcs-article/cjs-template.tex",
+   "RELOC/doc/latex/cjs-rcs-article/rcs-gabarit.tex"
+  ]
+ },
+ {
+  "pkg": "cnbwp",
+  "cls": [
+   "cnbwp"
+  ],
+  "license": "lppl",
+  "desc": "Typeset working papers of the Czech National Bank",
+  "topics": [
+   "misc-paper"
+  ],
+  "docs": [
+   "RELOC/doc/latex/cnbwp/biblio.tex",
+   "RELOC/doc/latex/cnbwp/cnbpaper.tex",
+   "RELOC/doc/latex/cnbwp/cnbwp-manual-cs.tex",
+   "RELOC/doc/latex/cnbwp/cnbwp-manual-en.tex",
+   "RELOC/doc/latex/cnbwp/numtable.tex",
+   "RELOC/doc/latex/cnbwp/widematrix.tex"
+  ]
+ },
+ {
+  "pkg": "computational-complexity",
+  "cls": [
+   "cc"
+  ],
+  "license": "lppl1.2",
+  "desc": "Class for the journal Computational Complexity",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/computational-complexity/cc-cls-inline.tex",
+   "RELOC/doc/latex/computational-complexity/cc-portability-frame.tex",
+   "RELOC/doc/latex/computational-complexity/ccquickref.tex",
+   "RELOC/doc/latex/computational-complexity/cctemplate.tex"
+  ]
+ },
+ {
+  "pkg": "confproc",
+  "cls": [
+   "confproc"
+  ],
+  "license": "lppl1.2",
+  "desc": "A set of tools for generating conference proceedings",
+  "topics": [
+   "confproc"
+  ],
+  "docs": [
+   "RELOC/doc/latex/confproc/confproc-short.tex",
+   "RELOC/doc/latex/confproc/example/example1empty.tex",
+   "RELOC/doc/latex/confproc/example/example2custom.tex",
+   "RELOC/doc/latex/confproc/example/example3optim.tex",
+   "RELOC/doc/latex/confproc/example/example4optim.tex",
+   "RELOC/doc/latex/confproc/example/exclasslastel.tex",
+   "RELOC/doc/latex/confproc/example/exclasslastpb.tex",
+   "RELOC/doc/latex/confproc/example/exclasspre.tex",
+   "RELOC/doc/latex/confproc/example/expages.tex",
+   "RELOC/doc/latex/confproc/example/expapersswitch.tex",
+   "RELOC/doc/latex/confproc/example/papers/expages.tex",
+   "RELOC/doc/latex/confproc/example/papers/sources_pdftex/p_001/p_001.tex",
+   "RELOC/doc/latex/confproc/example/papers/sources_pdftex/p_003/p_003.tex",
+   "RELOC/doc/latex/confproc/example/papers/sources_pdftex/p_005/p_005.tex",
+   "RELOC/doc/latex/confproc/example/papers/sources_pdftex/p_007/p_007.tex",
+   "RELOC/doc/latex/confproc/example/papers/sources_tex/p_009/p_009.tex",
+   "RELOC/doc/latex/confproc/example/sources_pdftex/p_001/p_001.tex",
+   "RELOC/doc/latex/confproc/example/sources_pdftex/p_003/p_003.tex",
+   "RELOC/doc/latex/confproc/example/sources_pdftex/p_005/p_005.tex",
+   "RELOC/doc/latex/confproc/example/sources_pdftex/p_007/p_007.tex",
+   "RELOC/doc/latex/confproc/example/sources_tex/p_009/p_009.tex",
+   "RELOC/doc/latex/confproc/example1empty.tex",
+   "RELOC/doc/latex/confproc/example2custom.tex",
+   "RELOC/doc/latex/confproc/example3optim.tex",
+   "RELOC/doc/latex/confproc/exclasslastel.tex",
+   "RELOC/doc/latex/confproc/exclasslastpb.tex",
+   "RELOC/doc/latex/confproc/exclasspre.tex",
+   "RELOC/doc/latex/confproc/expages.tex",
+   "RELOC/doc/latex/confproc/expapersswitch.tex"
+  ]
+ },
+ {
+  "pkg": "coursepaper",
+  "cls": [
+   "coursepaper"
+  ],
+  "license": "other-free",
+  "desc": "Prepare university course papers",
+  "topics": [
+   "essay"
+  ],
+  "docs": [
+   "RELOC/doc/latex/coursepaper/coursepaper.tex"
+  ]
+ },
+ {
+  "pkg": "cqjtuthesis",
+  "cls": [
+   "cqjtuthesis"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Thesis template for Chongqing Jiaotong University (CQJTU)",
+  "topics": [
+   "std-conform",
+   "misc-paper",
+   "dissertation"
+  ],
+  "docs": [
+   "RELOC/doc/latex/cqjtuthesis/cqjtuthesis-doc.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents-graduate/abstract.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents-graduate/achievements.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents-graduate/appendix.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents-graduate/chapter01.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents-graduate/chapter02.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents-graduate/conclusion.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents-graduate/thanks.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents/abstract.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents/appendix.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents/chapter01.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents/chapter02.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents/conclusion.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/contents/thanks.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/cqjtuthesis-bachelor.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/cqjtuthesis-doctor.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/cqjtuthesis-master.tex",
+   "RELOC/doc/latex/cqjtuthesis/examples/cqjtuthesis-professional.tex"
+  ]
+ },
+ {
+  "pkg": "csbulletin",
+  "cls": [
+   "csbulletin",
+   "csbulobalka",
+   "csbulv1"
+  ],
+  "license": "lppl1.3c",
+  "desc": "LaTeX class for articles submitted to the CSTUG Bulletin (Zpravodaj)",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/csbulletin/csbulletin.tex",
+   "RELOC/doc/latex/csbulletin/example-czech.tex",
+   "RELOC/doc/latex/csbulletin/example-english.tex",
+   "RELOC/doc/latex/csbulletin/example-slovak.tex"
+  ]
+ },
+ {
+  "pkg": "delvierre",
+  "cls": [
+   "delvierre"
+  ],
+  "license": "lppl1.3c",
+  "desc": "LaTeX journal article class and example template for Delvierre",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/delvierre/delvierre-doc.tex",
+   "RELOC/doc/latex/delvierre/delvierre-template.tex"
+  ]
+ },
+ {
+  "pkg": "deutschesmuseum",
+  "cls": [
+   "deutschesmuseum"
+  ],
+  "license": "lppl1.3",
+  "desc": "A LaTeX class for contributions to Deutsches Museum publications",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/deutschesmuseum/sample.tex"
+  ]
+ },
+ {
+  "pkg": "dtk",
+  "cls": [
+   "dtk"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Document class for the journal of DANTE",
+  "topics": [
+   "class",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/dtk/doc/beispiel.tex",
+   "RELOC/doc/latex/dtk/doc/dtk-extern-test.tex",
+   "RELOC/doc/latex/dtk/dtk-ruecken.tex",
+   "RELOC/doc/latex/dtk/dtk0.tex"
+  ]
+ },
+ {
+  "pkg": "easybook",
+  "cls": [
+   "easybook"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Easily typesetting Chinese theses or books",
+  "topics": [
+   "book-pub",
+   "dissertation",
+   "article-like",
+   "class",
+   "doc-templ",
+   "chinese"
+  ],
+  "docs": [
+   "RELOC/doc/latex/easybook/easybook.tex"
+  ]
+ },
+ {
+  "pkg": "economic",
+  "cls": [
+   "agecon",
+   "ajae",
+   "apecon",
+   "ecca",
+   "erae",
+   "itaxpf",
+   "jrurstud",
+   "njf",
+   "oegatb",
+   "pocoec",
+   "regstud",
+   "worlddev"
+  ],
+  "license": "lppl",
+  "desc": "BibTeX support for submitting to Economics journals",
+  "topics": [
+   "bibtex-supp"
+  ],
+  "docs": [
+   "RELOC/doc/bibtex/economic/aer-cje-ex.tex",
+   "RELOC/doc/bibtex/economic/aer-natbib-ex.tex",
+   "RELOC/doc/bibtex/economic/ajae-ex.tex",
+   "RELOC/doc/bibtex/economic/apecon-ex.tex",
+   "RELOC/doc/bibtex/economic/ecca-ex.tex",
+   "RELOC/doc/bibtex/economic/erae-ex.tex",
+   "RELOC/doc/bibtex/economic/ier-bib-test.tex",
+   "RELOC/doc/bibtex/economic/itaxpf-ex-title.tex",
+   "RELOC/doc/bibtex/economic/itaxpf-ex.tex",
+   "RELOC/doc/bibtex/economic/oegatb-ex.tex"
+  ]
+ },
+ {
+  "pkg": "einfart",
+  "cls": [
+   "einfart"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Write your articles in a simple and clear way",
+  "topics": [
+   "class",
+   "article-like",
+   "multilingual"
+  ],
+  "docs": [
+   "RELOC/doc/latex/einfart/demo/einfart-demo-style-classical.tex",
+   "RELOC/doc/latex/einfart/demo/einfart-demo-style-classicthesis.tex",
+   "RELOC/doc/latex/einfart/demo/einfart-demo-style-default.tex",
+   "RELOC/doc/latex/einfart/demo/einfart-demo-style-flow.tex",
+   "RELOC/doc/latex/einfart/demo/einfart-demo-style-plain.tex",
+   "RELOC/doc/latex/einfart/demo/einfart-demo-style-stream.tex"
+  ]
+ },
+ {
+  "pkg": "ejpecp",
+  "cls": [
+   "ejpecp"
+  ],
+  "license": "lppl1.2",
+  "desc": "Class for EJP and ECP",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/ejpecp/sample.tex"
+  ]
+ },
+ {
+  "pkg": "elbioimp",
+  "cls": [
+   "elbioimp"
+  ],
+  "license": "lppl",
+  "desc": "A LaTeX document class for the Journal of Electrical Bioimpedance",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/elbioimp/elbioimp-basis.tex",
+   "RELOC/doc/latex/elbioimp/test1.tex"
+  ]
+ },
+ {
+  "pkg": "elegantpaper",
+  "cls": [
+   "elegantpaper"
+  ],
+  "license": "lppl1.3c",
+  "desc": "An Elegant LaTeX Template for Working Papers",
+  "topics": [
+   "class",
+   "doc-templ",
+   "chinese"
+  ],
+  "docs": [
+   "RELOC/doc/latex/elegantpaper/elegantpaper-cn.tex",
+   "RELOC/doc/latex/elegantpaper/elegantpaper-en.tex"
+  ]
+ },
+ {
+  "pkg": "els-cas-templates",
+  "cls": [
+   "cas-dc",
+   "cas-sc"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Elsevier updated LaTeX templates",
+  "topics": [
+   "class",
+   "doc-templ",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/els-cas-templates/cas-dc-sample.tex",
+   "RELOC/doc/latex/els-cas-templates/cas-dc-template.tex",
+   "RELOC/doc/latex/els-cas-templates/cas-sc-sample.tex",
+   "RELOC/doc/latex/els-cas-templates/cas-sc-template.tex",
+   "RELOC/doc/latex/els-cas-templates/doc/elsdoc-cas.tex",
+   "RELOC/doc/latex/els-cas-templates/doc/glyphtounicode.tex"
+  ]
+ },
+ {
+  "pkg": "elsarticle",
+  "cls": [
+   "elsarticle"
+  ],
+  "license": "lppl1.3",
+  "desc": "Class for articles for submission to Elsevier journals",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/elsarticle/elsarticle-template-harv.tex",
+   "RELOC/doc/latex/elsarticle/elsarticle-template-num-names.tex",
+   "RELOC/doc/latex/elsarticle/elsarticle-template-num.tex",
+   "RELOC/doc/latex/elsarticle/elsdoc.tex"
+  ]
+ },
+ {
+  "pkg": "emisa",
+  "cls": [
+   "emisa"
+  ],
+  "license": "lppl1.3c",
+  "desc": "A LaTeX package for preparing manuscripts for the journal EMISA",
+  "topics": [
+   "publisher",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/emisa/emisa-author-template.tex"
+  ]
+ },
+ {
+  "pkg": "emulateapj",
+  "cls": [
+   "emulateapj"
+  ],
+  "license": "lppl",
+  "desc": "Produce output similar to that of APJ",
+  "topics": [
+   "journalpub",
+   "astronomy",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/emulateapj/sample.tex"
+  ]
+ },
+ {
+  "pkg": "enslyonreview",
+  "cls": [
+   "enslyonreview"
+  ],
+  "license": "lppl1.3c",
+  "desc": "A LaTeX class for M2 Biosciences bibliographic reviews at ENS de Lyon",
+  "topics": [
+   "class",
+   "doc-templ",
+   "french",
+   "journalpub",
+   "std-conform"
+  ],
+  "docs": [
+   "RELOC/doc/latex/enslyonreview/enslyonreview-exemple.tex",
+   "RELOC/doc/latex/enslyonreview/enslyonreview-gabarit.tex",
+   "RELOC/doc/latex/enslyonreview/enslyonreview.tex"
+  ]
+ },
+ {
+  "pkg": "gaceta",
+  "cls": [
+   "gaceta"
+  ],
+  "license": "lppl",
+  "desc": "A class to typeset La Gaceta de la RSME",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/gaceta/plantilla-articulo-de-seccion.tex",
+   "RELOC/doc/latex/gaceta/plantilla-articulo-suelto.tex"
+  ]
+ },
+ {
+  "pkg": "gammas",
+  "cls": [
+   "gammas"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Template for the GAMM Archive for Students",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/gammas/gammas_template.tex"
+  ]
+ },
+ {
+  "pkg": "geradwp",
+  "cls": [
+   "geradwp"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Document class for the Cahiers du GERAD series",
+  "topics": [
+   "class",
+   "doc-templ",
+   "misc-paper"
+  ],
+  "docs": [
+   "RELOC/doc/latex/geradwp/geradwp.tex"
+  ]
+ },
+ {
+  "pkg": "gzt",
+  "cls": [
+   "gzt",
+   "gztarticle"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Bundle of classes for \"La Gazette des Mathematiciens\"",
+  "topics": [
+   "journalpub",
+   "class",
+   "french"
+  ],
+  "docs": [
+   "RELOC/doc/latex/gzt/french/gzt-fr.tex",
+   "RELOC/doc/latex/gzt/french/sections/fixed-footnotes.tex",
+   "RELOC/doc/latex/gzt/french/sections/gztarticle.tex",
+   "RELOC/doc/latex/gzt/french/sections/notations.tex",
+   "RELOC/doc/latex/gzt/french/sections/packages-charges.tex",
+   "RELOC/doc/latex/gzt/french/sections/todo.tex"
+  ]
+ },
+ {
+  "pkg": "hagenberg-thesis",
+  "cls": [
+   "hgbarticle",
+   "hgbreport",
+   "hgbthesis"
+  ],
+  "license": "cc-by-4 cc-by-sa-4",
+  "desc": "Collection of LaTeX classes, style files and example documents for academic manuscripts",
+  "topics": [
+   "article-like",
+   "class",
+   "dissertation",
+   "doc-templ",
+   "report-like",
+   "std-conform"
+  ],
+  "docs": [
+   "RELOC/doc/latex/hagenberg-thesis/hagenberg-thesis.tex"
+  ]
+ },
+ {
+  "pkg": "hep-cv",
+  "cls": [
+   "hep-cv"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Curricula vitae, cover letters and publication lists",
+  "topics": [
+   "biblatex",
+   "class",
+   "cv",
+   "letter"
+  ],
+  "docs": [
+   "RELOC/doc/latex/hep-cv/hep-cv-documentation.tex",
+   "RELOC/doc/latex/hep-cv/hep-cv-test-bib.tex",
+   "RELOC/doc/latex/hep-cv/hep-cv-test-cls.tex",
+   "RELOC/doc/latex/hep-cv/hep-cv-test-sty.tex"
+  ]
+ },
+ {
+  "pkg": "iacrj",
+  "cls": [
+   "iacrj"
+  ],
+  "license": "lppl1.3c",
+  "desc": "A document class for IACR journal publications",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/iacrj/iacrj-doc.tex",
+   "RELOC/doc/latex/iacrj/iacrj-template.tex"
+  ]
+ },
+ {
+  "pkg": "iaria",
+  "cls": [
+   "iaria"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Write documents for the IARIA publications",
+  "topics": [
+   "class",
+   "doc-templ",
+   "publisher"
+  ],
+  "docs": [
+   "RELOC/doc/latex/iaria/template/iaria-example-ctan.tex"
+  ]
+ },
+ {
+  "pkg": "iaria-lite",
+  "cls": [
+   "iaria-lite"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Write documents for the IARIA publications",
+  "topics": [
+   "class",
+   "doc-templ",
+   "publisher"
+  ],
+  "docs": [
+   "RELOC/doc/latex/iaria-lite/template/iaria-lite-example-ctan.tex"
+  ]
+ },
+ {
+  "pkg": "icsv",
+  "cls": [
+   "icsv"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Class for typesetting articles for the ICSV conference",
+  "topics": [
+   "confproc"
+  ],
+  "docs": [
+   "RELOC/doc/latex/icsv/icsv-example.tex"
+  ]
+ },
+ {
+  "pkg": "ieeetran",
+  "cls": [
+   "IEEEtran"
+  ],
+  "license": "lppl1.3",
+  "desc": "Document class for IEEE Transactions journals and conferences",
+  "topics": [
+   "class",
+   "journalpub",
+   "tagged-pdf-incompatible"
+  ],
+  "docs": [
+   "RELOC/doc/latex/ieeetran/bare_adv.tex",
+   "RELOC/doc/latex/ieeetran/bare_conf.tex",
+   "RELOC/doc/latex/ieeetran/bare_conf_compsoc.tex",
+   "RELOC/doc/latex/ieeetran/bare_jrnl.tex",
+   "RELOC/doc/latex/ieeetran/bare_jrnl_compsoc.tex",
+   "RELOC/doc/latex/ieeetran/bare_jrnl_comsoc.tex",
+   "RELOC/doc/latex/ieeetran/bare_jrnl_transmag.tex",
+   "RELOC/doc/latex/ieeetran/testflow.tex"
+  ]
+ },
+ {
+  "pkg": "ijmart",
+  "cls": [
+   "ijmart"
+  ],
+  "license": "lppl1.3",
+  "desc": "LaTeX Class for the Israel Journal of Mathematics",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/ijmart/ijmsample.tex"
+  ]
+ },
+ {
+  "pkg": "ijsra",
+  "cls": [
+   "ijsra"
+  ],
+  "license": "lppl1.3",
+  "desc": "LaTeX document class for the International Journal of Student Research in Archaeology",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/ijsra/ijsra.tex"
+  ]
+ },
+ {
+  "pkg": "impe-framework",
+  "cls": [
+   "impeart",
+   "impeart_zh",
+   "impebeamer",
+   "impebeamer_zh",
+   "impebook",
+   "impebook_zh",
+   "impereport",
+   "impereport_zh"
+  ],
+  "license": "mit",
+  "desc": "A XeLaTeX framework for building documents from reusable components",
+  "topics": [
+   "article-like",
+   "book-pub",
+   "chinese",
+   "class",
+   "dissertation",
+   "presentation",
+   "report-like"
+  ],
+  "docs": [
+   "RELOC/doc/xelatex/impe-framework/impe.local.example.tex",
+   "RELOC/doc/xelatex/impe-framework/manual/de/impe-manual-de.tex",
+   "RELOC/doc/xelatex/impe-framework/manual/en/impe-manual-en.tex",
+   "RELOC/doc/xelatex/impe-framework/manual/showcase/impe-showcase.tex",
+   "RELOC/doc/xelatex/impe-framework/manual/zh-tw/impe-manual-zh-tw.tex"
+  ]
+ },
+ {
+  "pkg": "imsproc",
+  "cls": [
+   "imsproc"
+  ],
+  "license": "lppl1.3",
+  "desc": "Typeset IMS conference proceedings",
+  "topics": [
+   "confproc"
+  ],
+  "docs": [
+   "RELOC/doc/xelatex/imsproc/sample-imsproc.tex"
+  ]
+ },
+ {
+  "pkg": "inkpaper",
+  "cls": [
+   "inkpaper"
+  ],
+  "license": "gpl3",
+  "desc": "A mathematical paper template",
+  "topics": [
+   "maths",
+   "maths-theorem"
+  ],
+  "docs": [
+   "RELOC/doc/latex/inkpaper/inkpaper-cn.tex",
+   "RELOC/doc/latex/inkpaper/inkpaper-en.tex"
+  ]
+ },
+ {
+  "pkg": "iodhbwm",
+  "cls": [
+   "iodhbwm"
+  ],
+  "license": "lppl1.3",
+  "desc": "Unofficial template of the DHBW Mannheim",
+  "topics": [
+   "class",
+   "dissertation",
+   "misc-paper"
+  ],
+  "docs": [
+   "RELOC/doc/latex/iodhbwm/examples/abstract/iodhbwm-auto-sections-with-abstract.tex",
+   "RELOC/doc/latex/iodhbwm/examples/abstract/my-abstract.inc.tex",
+   "RELOC/doc/latex/iodhbwm/examples/acronyms/iodhbwm-acro.tex",
+   "RELOC/doc/latex/iodhbwm/examples/appendix/iodhbwm-appendix-auto.tex",
+   "RELOC/doc/latex/iodhbwm/examples/appendix/iodhbwm-appendix.tex",
+   "RELOC/doc/latex/iodhbwm/examples/bibliography/iodhbwm-biblatex-custom-option.tex",
+   "RELOC/doc/latex/iodhbwm/examples/bibliography/iodhbwm-biblatex-footcite.tex",
+   "RELOC/doc/latex/iodhbwm/examples/bibliography/iodhbwm-biblatex-rename-heading.tex",
+   "RELOC/doc/latex/iodhbwm/examples/bibliography/iodhbwm-biblatex-style-option.tex",
+   "RELOC/doc/latex/iodhbwm/examples/customizing/iodhbwm-print.tex",
+   "RELOC/doc/latex/iodhbwm/examples/customizing/iodhbwm-replace-part-naming.tex",
+   "RELOC/doc/latex/iodhbwm/examples/customizing/iodhbwm-roman-numbers.tex",
+   "RELOC/doc/latex/iodhbwm/examples/how-to-use-iodhbwm/iodhbwm-advanced-starter.tex",
+   "RELOC/doc/latex/iodhbwm/examples/how-to-use-iodhbwm/iodhbwm-recommended-starter.tex",
+   "RELOC/doc/latex/iodhbwm/examples/how-to-use-iodhbwm/iodhbwm-simple-starter.tex",
+   "RELOC/doc/latex/iodhbwm/examples/listings/iodhbwm-listings-color.tex",
+   "RELOC/doc/latex/iodhbwm/examples/listings/iodhbwm-listings.tex",
+   "RELOC/doc/latex/iodhbwm/examples/references/iodhbwm-hyperref.tex",
+   "RELOC/doc/latex/iodhbwm/examples/references/iodhbwm-references.tex",
+   "RELOC/doc/latex/iodhbwm/examples/titlepages/iodhbwm-custom-titlepage.tex",
+   "RELOC/doc/latex/iodhbwm/examples/titlepages/iodhbwm-titlepage-logo.tex",
+   "RELOC/doc/latex/iodhbwm/examples/titlepages/my-titlepage.tex",
+   "RELOC/doc/latex/iodhbwm/iodhbwm.tex"
+  ]
+ },
+ {
+  "pkg": "iscram",
+  "cls": [
+   "iscram"
+  ],
+  "license": "lppl1.3",
+  "desc": "A LaTeX class to publish article to ISCRAM conferences",
+  "topics": [
+   "confproc"
+  ],
+  "docs": [
+   "RELOC/doc/latex/iscram/iscram-class-doc.tex"
+  ]
+ },
+ {
+  "pkg": "jacow",
+  "cls": [
+   "jacow"
+  ],
+  "license": "lppl1.3c",
+  "desc": "A class for submissions to the proceedings of conferences on JACoW.org",
+  "topics": [
+   "confproc"
+  ],
+  "docs": [
+   "RELOC/doc/latex/jacow/JACoW_LaTeX_A4.tex",
+   "RELOC/doc/latex/jacow/JACoW_LaTeX_Letter.tex",
+   "RELOC/doc/latex/jacow/annexes-A4.tex",
+   "RELOC/doc/latex/jacow/annexes-Letter.tex",
+   "RELOC/doc/latex/jacow/jacow-collaboration.tex"
+  ]
+ },
+ {
+  "pkg": "jmlr",
+  "cls": [
+   "jmlr",
+   "jmlrbook"
+  ],
+  "license": "lppl1.3",
+  "desc": "Class files for the Journal of Machine Learning Research",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/jmlr/example-teximage.tex",
+   "RELOC/doc/latex/jmlr/pmlr-sample.tex"
+  ]
+ },
+ {
+  "pkg": "jourrr",
+  "cls": [
+   "jourrr"
+  ],
+  "license": "cc-by-sa-4",
+  "desc": "A LaTeX template for journal rebuttal letters",
+  "topics": [
+   "letter",
+   "class",
+   "doc-templ"
+  ],
+  "docs": [
+   "RELOC/doc/latex/jourrr/jourrr.tex"
+  ]
+ },
+ {
+  "pkg": "jpsj",
+  "cls": [
+   "jpsj2"
+  ],
+  "license": "lppl",
+  "desc": "Document Class for Journal of the Physical Society of Japan",
+  "topics": [
+   "physics",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/jpsj/injpsj2.tex",
+   "RELOC/doc/latex/jpsj/template.tex"
+  ]
+ },
+ {
+  "pkg": "jwjournal",
+  "cls": [
+   "jwjournal"
+  ],
+  "license": "lppl1.3c",
+  "desc": "A personal class for writing journals",
+  "topics": [
+   "class",
+   "article-like",
+   "multilingual"
+  ],
+  "docs": [
+   "RELOC/doc/latex/jwjournal/jwjournal-demo-cn.tex",
+   "RELOC/doc/latex/jwjournal/jwjournal-demo-de.tex",
+   "RELOC/doc/latex/jwjournal/jwjournal-demo-en.tex",
+   "RELOC/doc/latex/jwjournal/jwjournal-demo-fr.tex"
+  ]
+ },
+ {
+  "pkg": "korigamik",
+  "cls": [
+   "korigamik"
+  ],
+  "license": "gpl3+",
+  "desc": "Typeset articles using KorigamiK's document class",
+  "topics": [
+   "class",
+   "doc-templ",
+   "article-like"
+  ],
+  "docs": [
+   "RELOC/doc/latex/korigamik/korigamik-example.tex"
+  ]
+ },
+ {
+  "pkg": "ksp-thesis",
+  "cls": [
+   "ksp-thesis"
+  ],
+  "license": "lppl1.3",
+  "desc": "A LaTeX class for theses published with KIT Scientific Publishing",
+  "topics": [
+   "class",
+   "dissertation"
+  ],
+  "docs": [
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/appendix.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/appendix/bibliography.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/appendix/lists.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/docinfo.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/front/abstract.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/front/acknowledgments.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/front/dirtytitle.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/front/lists.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/front/publications.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/front/titlepage.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/front/toc.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/frontmatter.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/content/mainmatter.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/example.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/full/preamble/layout.tex",
+   "RELOC/doc/latex/ksp-thesis/demo/minimal/example.tex",
+   "RELOC/doc/latex/ksp-thesis/ksp-thesis.tex"
+  ]
+ },
+ {
+  "pkg": "labbook",
+  "cls": [
+   "labbook"
+  ],
+  "license": "lppl",
+  "desc": "Typeset laboratory journals",
+  "topics": [
+   "record-keep",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/labbook/boilerplates.tex",
+   "RELOC/doc/latex/labbook/examplde.tex",
+   "RELOC/doc/latex/labbook/examplen.tex",
+   "RELOC/doc/latex/labbook/labboode.tex"
+  ]
+ },
+ {
+  "pkg": "langsci",
+  "cls": [
+   "langscibook"
+  ],
+  "license": "lppl1.3",
+  "desc": "Typeset books for publication with Language Science Press",
+  "topics": [
+   "journalpub",
+   "book-pub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/xelatex/langsci/documentation/langsci-doc.tex",
+   "RELOC/doc/xelatex/langsci/examples/samplemonograph.tex",
+   "RELOC/doc/xelatex/langsci/examples/samplepaper.tex",
+   "RELOC/doc/xelatex/langsci/examples/samplevolume.tex"
+  ]
+ },
+ {
+  "pkg": "lettre",
+  "cls": [
+   "lettre"
+  ],
+  "license": "lppl1.3",
+  "desc": "Letters and faxes in French",
+  "topics": [
+   "class",
+   "letter",
+   "french"
+  ],
+  "docs": [
+   "RELOC/doc/latex/lettre/letex1.tex",
+   "RELOC/doc/latex/lettre/letex2.tex",
+   "RELOC/doc/latex/lettre/letex3.tex",
+   "RELOC/doc/latex/lettre/letex4.tex",
+   "RELOC/doc/latex/lettre/letex5.tex",
+   "RELOC/doc/latex/lettre/letex6.tex",
+   "RELOC/doc/latex/lettre/letex7.tex",
+   "RELOC/doc/latex/lettre/letex8.tex",
+   "RELOC/doc/latex/lettre/lettre-languages.tex",
+   "RELOC/doc/latex/lettre/lettre-path.tex",
+   "RELOC/doc/latex/lettre/lettre-sondes.tex",
+   "RELOC/doc/latex/lettre/lettre.tex",
+   "RELOC/doc/latex/lettre/testfaxd.tex",
+   "RELOC/doc/latex/lettre/testfaxe.tex",
+   "RELOC/doc/latex/lettre/testfaxf.tex"
+  ]
+ },
+ {
+  "pkg": "llncs",
+  "cls": [
+   "llncs"
+  ],
+  "license": "cc-by-4",
+  "desc": "Document class and bibliography style for Lecture Notes in Computer Science (LNCS)",
+  "topics": [
+   "journalpub",
+   "class",
+   "tagged-pdf-incompatible"
+  ],
+  "docs": [
+   "RELOC/doc/latex/llncs/llncsdoc.tex"
+  ]
+ },
+ {
+  "pkg": "lni",
+  "cls": [
+   "lni"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Official class for the \"Lecture Notes in Informatics\"",
+  "topics": [
+   "journalpub",
+   "class",
+   "doc-templ",
+   "tagged-pdf-incompatible"
+  ],
+  "docs": [
+   "RELOC/doc/latex/lni/lni-author-template.tex",
+   "RELOC/doc/latex/lni/lni-paper-example-de.tex"
+  ]
+ },
+ {
+  "pkg": "lps",
+  "cls": [
+   "lps"
+  ],
+  "license": "lppl",
+  "desc": "Class for \"Logic and Philosophy of Science\"",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/lps/lpstemplate.tex"
+  ]
+ },
+ {
+  "pkg": "matapli",
+  "cls": [
+   "matapli"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Class for the french journal \"MATAPLI\"",
+  "topics": [
+   "journalpub",
+   "class",
+   "french"
+  ],
+  "docs": [
+   "RELOC/doc/latex/matapli/examples/couverture/couvertureModele.tex",
+   "RELOC/doc/latex/matapli/examples/couverture/redactionModele.tex",
+   "RELOC/doc/latex/matapli/examples/modeleauteur/modele.tex",
+   "RELOC/doc/latex/matapli/matapli-doc.tex"
+  ]
+ },
+ {
+  "pkg": "mitthesis",
+  "cls": [
+   "mitthesis"
+  ],
+  "license": "mit",
+  "desc": "A LaTeX template for an MIT thesis",
+  "topics": [
+   "class",
+   "dissertation",
+   "doc-templ",
+   "engineering",
+   "humanities",
+   "scientific-docs",
+   "tagged-pdf"
+  ],
+  "docs": [
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/MIT-Thesis.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/abstract.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/acknowledgments.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/appendixa.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/appendixb.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/biography.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/chapter1.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-defaultfonts.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-fira-newtxsf.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-heros-stix2.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-lato-lete-sans.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-libertinus.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-lmodern.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-lucida.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-newtx-sans-text.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-newtx.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-stix2.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-termes-stix2.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/fontsets/mitthesis-termes.tex",
+   "RELOC/doc/latex/mitthesis/MIT-thesis-template/mydesign.tex",
+   "RELOC/doc/latex/mitthesis/examples/cover_page_samples/latex_sources/No_cc_license.tex",
+   "RELOC/doc/latex/mitthesis/examples/cover_page_samples/latex_sources/One_author_one_degree.tex",
+   "RELOC/doc/latex/mitthesis/examples/cover_page_samples/latex_sources/One_author_one_degree_two_departments.tex",
+   "RELOC/doc/latex/mitthesis/examples/cover_page_samples/latex_sources/One_author_two_degrees.tex",
+   "RELOC/doc/latex/mitthesis/examples/cover_page_samples/latex_sources/One_author_two_degrees_from_one_department.tex",
+   "RELOC/doc/latex/mitthesis/examples/cover_page_samples/latex_sources/Two_authors_one_degree.tex",
+   "RELOC/doc/latex/mitthesis/examples/cover_page_samples/latex_sources/Two_authors_two_degrees.tex",
+   "RELOC/doc/latex/mitthesis/examples/design_examples/latex_sources/MIT-Thesis_libertinus_headings_UA2.tex",
+   "RELOC/doc/latex/mitthesis/examples/design_examples/latex_sources/MIT-Thesis_redsans_headings_UA2.tex",
+   "RELOC/doc/latex/mitthesis/examples/design_examples/latex_sources/mydesign_libertinus_headings.tex",
+   "RELOC/doc/latex/mitthesis/examples/design_examples/latex_sources/mydesign_redsans_headings.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Defaultfonts_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Fira_Newtxsf_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Heros-Stix2_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Lato_Lete_Sans_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Libertinus_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Lmodern_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Lucida_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Newtx-sans-text_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Newtx_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Stix2_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Termes-Stix2_sample.tex",
+   "RELOC/doc/latex/mitthesis/examples/font_samples/latex_sources/Termes_sample.tex",
+   "RELOC/doc/latex/mitthesis/mitthesis-doc/mitthesis-doc.tex"
+  ]
+ },
+ {
+  "pkg": "mlacls",
+  "cls": [
+   "mla"
+  ],
+  "license": "lppl1.3c",
+  "desc": "LaTeX class for MLA papers",
+  "topics": [
+   "class",
+   "gen-paper",
+   "humanities"
+  ],
+  "docs": [
+   "RELOC/doc/latex/mlacls/mla-example.tex"
+  ]
+ },
+ {
+  "pkg": "mnras",
+  "cls": [
+   "mnras"
+  ],
+  "license": "lppl1.3",
+  "desc": "Monthly Notices of the Royal Astronomical Society",
+  "topics": [
+   "journalpub",
+   "class",
+   "doc-templ"
+  ],
+  "docs": [
+   "RELOC/doc/latex/mnras/mnras_guide.tex",
+   "RELOC/doc/latex/mnras/mnras_template.tex"
+  ]
+ },
+ {
+  "pkg": "nature",
+  "cls": [
+   "nature"
+  ],
+  "license": "lppl1",
+  "desc": "Prepare papers for the journal Nature",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/nature/nature-template.tex"
+  ]
+ },
+ {
+  "pkg": "newlfm",
+  "cls": [
+   "newlfm"
+  ],
+  "license": "gpl",
+  "desc": "Write letters, facsimiles, and memos",
+  "topics": [
+   "class",
+   "letter"
+  ],
+  "docs": [
+   "RELOC/doc/latex/newlfm/chk1.tex",
+   "RELOC/doc/latex/newlfm/demoa.tex",
+   "RELOC/doc/latex/newlfm/extracd.tex",
+   "RELOC/doc/latex/newlfm/hletrinf.tex",
+   "RELOC/doc/latex/newlfm/letrinfo.tex",
+   "RELOC/doc/latex/newlfm/problems.tex",
+   "RELOC/doc/latex/newlfm/sfaxpage.tex",
+   "RELOC/doc/latex/newlfm/smemosec.tex",
+   "RELOC/doc/latex/newlfm/sprsrls.tex",
+   "RELOC/doc/latex/newlfm/test1.tex",
+   "RELOC/doc/latex/newlfm/test10.tex",
+   "RELOC/doc/latex/newlfm/test11.tex",
+   "RELOC/doc/latex/newlfm/test12.tex",
+   "RELOC/doc/latex/newlfm/test1alt.tex",
+   "RELOC/doc/latex/newlfm/test2.tex",
+   "RELOC/doc/latex/newlfm/test2a.tex",
+   "RELOC/doc/latex/newlfm/test2alt.tex",
+   "RELOC/doc/latex/newlfm/test3.tex",
+   "RELOC/doc/latex/newlfm/test3alt.tex",
+   "RELOC/doc/latex/newlfm/test4.tex",
+   "RELOC/doc/latex/newlfm/test4alt.tex",
+   "RELOC/doc/latex/newlfm/test5.tex",
+   "RELOC/doc/latex/newlfm/test5alt.tex",
+   "RELOC/doc/latex/newlfm/test6.tex",
+   "RELOC/doc/latex/newlfm/test6alt.tex",
+   "RELOC/doc/latex/newlfm/test7.tex",
+   "RELOC/doc/latex/newlfm/test7alt.tex",
+   "RELOC/doc/latex/newlfm/test8.tex",
+   "RELOC/doc/latex/newlfm/test8alt.tex",
+   "RELOC/doc/latex/newlfm/test9.tex"
+  ]
+ },
+ {
+  "pkg": "nrc",
+  "cls": [
+   "nrc1",
+   "nrc2"
+  ],
+  "license": "lppl",
+  "desc": "Class for the NRC technical journals",
+  "topics": [
+   "journalpub",
+   "physics"
+  ],
+  "docs": [
+   "RELOC/doc/latex/nrc/userguide.tex"
+  ]
+ },
+ {
+  "pkg": "nwejm",
+  "cls": [
+   "nwejm-2024-02-08",
+   "nwejm",
+   "nwejmart"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Support for the journal \"North-Western European Journal of Mathematics\"",
+  "topics": [
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/nwejm/english/nwejm-en.tex",
+   "RELOC/doc/latex/nwejm/examples/article-in-dutch.tex",
+   "RELOC/doc/latex/nwejm/examples/article-in-english.tex",
+   "RELOC/doc/latex/nwejm/examples/article-in-french.tex",
+   "RELOC/doc/latex/nwejm/examples/article-in-german.tex",
+   "RELOC/doc/latex/nwejm/examples/issue.tex",
+   "RELOC/doc/latex/nwejm/examples/sample.tex",
+   "RELOC/doc/latex/nwejm/examples/template.tex",
+   "RELOC/doc/latex/nwejm/french/nwejm-fr.tex"
+  ]
+ },
+ {
+  "pkg": "onlinebrief24",
+  "cls": [
+   "onlinebrief24"
+  ],
+  "license": "lppl1.3c",
+  "desc": "LaTeX class for DIN 5008 type-B business letters for use with onlinebrief24.de",
+  "topics": [
+   "std-conform",
+   "letter"
+  ],
+  "docs": [
+   "RELOC/doc/latex/onlinebrief24/examples/example-onlinebrief24-infoblock.tex",
+   "RELOC/doc/latex/onlinebrief24/examples/example-onlinebrief24-modern.tex",
+   "RELOC/doc/latex/onlinebrief24/onlinebrief24-doc.tex"
+  ]
+ },
+ {
+  "pkg": "oup-authoring-template",
+  "cls": [
+   "oup-authoring-template"
+  ],
+  "license": "lppl1.3",
+  "desc": "A general template for journals published by Oxford University Press (OUP)",
+  "topics": [
+   "class",
+   "doc-templ",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/oup-authoring-template/doc/oup-authoring-template-doc.tex",
+   "RELOC/doc/latex/oup-authoring-template/oup-authoring-template.tex"
+  ]
+ },
+ {
+  "pkg": "paper",
+  "cls": [
+   "journal",
+   "paper"
+  ],
+  "license": "gpl",
+  "desc": "Versions of article class, tuned for scholarly publications",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/paper/journal1.tex",
+   "RELOC/doc/latex/paper/journal2.tex",
+   "RELOC/doc/latex/paper/local.tex",
+   "RELOC/doc/latex/paper/testj.tex",
+   "RELOC/doc/latex/paper/testp.tex"
+  ]
+ },
+ {
+  "pkg": "papertex",
+  "cls": [
+   "papertex"
+  ],
+  "license": "lppl1.2",
+  "desc": "Class for newspapers, etc.",
+  "topics": [
+   "magazine"
+  ],
+  "docs": [
+   "RELOC/doc/latex/papertex/example/example.tex"
+  ]
+ },
+ {
+  "pkg": "philosophersimprint",
+  "cls": [
+   "philosophersimprint"
+  ],
+  "license": "lppl1.3",
+  "desc": "Typesetting articles for \"Philosophers' Imprint\"",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/philosophersimprint/sample.tex"
+  ]
+ },
+ {
+  "pkg": "philphys",
+  "cls": [
+   "philphys"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Document class and bibliography style for the journal Philosophy of Physics",
+  "topics": [
+   "class",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/philphys/philphys-documentation.tex",
+   "RELOC/doc/latex/philphys/philphys-template.tex"
+  ]
+ },
+ {
+  "pkg": "phimisci",
+  "cls": [
+   "phimisci"
+  ],
+  "license": "lppl1.3c",
+  "desc": "A document class for the journal \"Philosophy and the Mind Sciences\"",
+  "topics": [
+   "journalpub",
+   "class",
+   "doc-templ"
+  ],
+  "docs": [
+   "RELOC/doc/latex/phimisci/phimisci-quick-reference-sheet.tex"
+  ]
+ },
+ {
+  "pkg": "prtec",
+  "cls": [
+   "prtec"
+  ],
+  "license": "mit",
+  "desc": "A template for PRTEC conference papers",
+  "topics": [
+   "class",
+   "doc-templ",
+   "bibtex-supp",
+   "confproc",
+   "engineering",
+   "scientific-docs"
+  ],
+  "docs": [
+   "RELOC/doc/latex/prtec/PRTEC24-template.tex"
+  ]
+ },
+ {
+  "pkg": "ptptex",
+  "cls": [
+   "ptptex"
+  ],
+  "license": "lppl",
+  "desc": "Macros for 'Progress of Theoretical Physics'",
+  "topics": [
+   "journalpub",
+   "physics"
+  ],
+  "docs": [
+   "RELOC/doc/latex/ptptex/manptp.tex",
+   "RELOC/doc/latex/ptptex/template.tex"
+  ]
+ },
+ {
+  "pkg": "q-and-a",
+  "cls": [
+   "Q-and-A"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Typesetting Q&A-style conversation made easier",
+  "topics": [
+   "class",
+   "article-like",
+   "multilingual"
+  ],
+  "docs": [
+   "RELOC/doc/latex/q-and-a/demo/lang-cn/Q-and-A-demo-cn-content.tex",
+   "RELOC/doc/latex/q-and-a/demo/lang-cn/Q-and-A-demo-cn.tex",
+   "RELOC/doc/latex/q-and-a/demo/lang-de/Q-and-A-demo-de-content.tex",
+   "RELOC/doc/latex/q-and-a/demo/lang-de/Q-and-A-demo-de.tex",
+   "RELOC/doc/latex/q-and-a/demo/lang-en/Q-and-A-demo-en-content.tex",
+   "RELOC/doc/latex/q-and-a/demo/lang-en/Q-and-A-demo-en.tex",
+   "RELOC/doc/latex/q-and-a/demo/lang-fr/Q-and-A-demo-fr-content.tex",
+   "RELOC/doc/latex/q-and-a/demo/lang-fr/Q-and-A-demo-fr.tex",
+   "RELOC/doc/latex/q-and-a/demo/mode-multiple/Q-and-A-demo-multiple-content.tex",
+   "RELOC/doc/latex/q-and-a/demo/mode-multiple/Q-and-A-demo-multiple.tex",
+   "RELOC/doc/latex/q-and-a/demo/theme-ChatGPT-classical/Q-and-A-demo-ChatGPT-classical-content.tex",
+   "RELOC/doc/latex/q-and-a/demo/theme-ChatGPT-classical/Q-and-A-demo-ChatGPT-classical.tex",
+   "RELOC/doc/latex/q-and-a/demo/theme-ChatGPT/Q-and-A-demo-ChatGPT-content.tex",
+   "RELOC/doc/latex/q-and-a/demo/theme-ChatGPT/Q-and-A-demo-ChatGPT.tex",
+   "RELOC/doc/latex/q-and-a/doc/Q-and-A-doc.tex",
+   "RELOC/doc/latex/q-and-a/doc/code/Q-and-A-doc-code-sample-content-result.tex",
+   "RELOC/doc/latex/q-and-a/doc/code/Q-and-A-doc-code-sample-content.tex",
+   "RELOC/doc/latex/q-and-a/doc/code/Q-and-A-doc-code-sample-document.tex"
+  ]
+ },
+ {
+  "pkg": "quantumarticle",
+  "cls": [
+   "quantumarticle",
+   "quantumview"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Document class for submissions to the Quantum journal",
+  "topics": [
+   "class",
+   "journalpub",
+   "physics"
+  ],
+  "docs": [
+   "RELOC/doc/latex/quantumarticle/quantum-bibliographystyle-demo.tex",
+   "RELOC/doc/latex/quantumarticle/quantum-template.tex",
+   "RELOC/doc/latex/quantumarticle/quantumarticle.tex",
+   "RELOC/doc/latex/quantumarticle/quantumview-template.tex"
+  ]
+ },
+ {
+  "pkg": "rasti-journal",
+  "cls": [
+   "rasti"
+  ],
+  "license": "lppl1.3",
+  "desc": "A template for the journal RAS Techniques and Instruments",
+  "topics": [
+   "class",
+   "doc-templ",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/rasti-journal/rasti_guide.tex",
+   "RELOC/doc/latex/rasti-journal/rasti_template.tex"
+  ]
+ },
+ {
+  "pkg": "rbt-mathnotes",
+  "cls": [
+   "rbt-mathnotes-formula-sheet",
+   "rbt-mathnotes-hw",
+   "rbt-mathnotes"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Rebecca Turner's personal macros and styles for typesetting mathematics notes",
+  "topics": [
+   "class",
+   "maths",
+   "misc-paper"
+  ],
+  "docs": [
+   "RELOC/doc/latex/rbt-mathnotes/examples/cheat-sheet.tex",
+   "RELOC/doc/latex/rbt-mathnotes/examples/multivar.tex",
+   "RELOC/doc/latex/rbt-mathnotes/examples/topology-hw-1.tex",
+   "RELOC/doc/latex/rbt-mathnotes/rbt-mathnotes.tex"
+  ]
+ },
+ {
+  "pkg": "resphilosophica",
+  "cls": [
+   "resphilosophica"
+  ],
+  "license": "lppl1.3",
+  "desc": "Typeset articles for the journal Res Philosophica",
+  "topics": [
+   "class",
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/resphilosophica/rpsample.tex"
+  ]
+ },
+ {
+  "pkg": "revtex",
+  "cls": [
+   "revtex4-2"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Styles for various Physics Journals",
+  "topics": [
+   "physics",
+   "journalpub",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/revtex/aip/aipguide4-2.tex",
+   "RELOC/doc/latex/revtex/aps/apsguide4-2.tex",
+   "RELOC/doc/latex/revtex/auguide/auguide4-2.tex",
+   "RELOC/doc/latex/revtex/auguide/summary4-2.tex",
+   "RELOC/doc/latex/revtex/sample/aapm/aapmsamp.tex",
+   "RELOC/doc/latex/revtex/sample/aapm/aapmtemplate.tex",
+   "RELOC/doc/latex/revtex/sample/aip/aipsamp.tex",
+   "RELOC/doc/latex/revtex/sample/aip/aiptemplate.tex",
+   "RELOC/doc/latex/revtex/sample/aps/apssamp.tex",
+   "RELOC/doc/latex/revtex/sample/aps/apstemplate.tex",
+   "RELOC/doc/latex/revtex/sample/sor/sorsamp.tex",
+   "RELOC/doc/latex/revtex/sample/sor/sortemplate.tex"
+  ]
+ },
+ {
+  "pkg": "revtex4",
+  "cls": [
+   "revtex4"
+  ],
+  "license": "lppl",
+  "desc": "Styles for various Physics Journals (old version)",
+  "topics": [
+   "physics",
+   "journalpub",
+   "obsolete"
+  ],
+  "docs": [
+   "RELOC/doc/latex/revtex4/apssamp.tex",
+   "RELOC/doc/latex/revtex4/auguide.tex",
+   "RELOC/doc/latex/revtex4/differ.tex",
+   "RELOC/doc/latex/revtex4/summary.tex"
+  ]
+ },
+ {
+  "pkg": "revtex4-1",
+  "cls": [
+   "revtex4-1"
+  ],
+  "license": "lppl1.3",
+  "desc": "Styles for various Physics Journals",
+  "topics": [
+   "physics",
+   "journalpub",
+   "obsolete"
+  ],
+  "docs": [
+   "RELOC/doc/latex/revtex4-1/00readme.tex",
+   "RELOC/doc/latex/revtex4-1/aip/aipguide4-1.tex",
+   "RELOC/doc/latex/revtex4-1/aps/apsguide4-1.tex",
+   "RELOC/doc/latex/revtex4-1/auguide/auguide4-1.tex",
+   "RELOC/doc/latex/revtex4-1/auguide/summary4-1.tex",
+   "RELOC/doc/latex/revtex4-1/auguide/whatsnew4-1.tex",
+   "RELOC/doc/latex/revtex4-1/sample/aip/aipsamp.tex",
+   "RELOC/doc/latex/revtex4-1/sample/aip/aiptemplate.tex",
+   "RELOC/doc/latex/revtex4-1/sample/aps/apssamp.tex",
+   "RELOC/doc/latex/revtex4-1/sample/aps/apstemplate.tex"
+  ]
+ },
+ {
+  "pkg": "sageep",
+  "cls": [
+   "sageep"
+  ],
+  "license": "lppl1.3",
+  "desc": "Format papers for the annual meeting of EEGS",
+  "topics": [
+   "journalpub"
+  ],
+  "docs": [
+   "RELOC/doc/latex/sageep/sample.tex"
+  ]
+ },
+ {
+  "pkg": "sblarticle",
+  "cls": [
+   "sblarticle"
+  ],
+  "license": "lppl1.3c",
+  "desc": "A LaTeX class for SBL style articles and papers",
+  "topics": [
+   "article-like",
+   "class",
+   "doc-templ",
+   "std-conform",
+   "theology"
+  ],
+  "docs": [
+   "RELOC/doc/latex/sblarticle/sbltex-termpaper.tex"
+  ]
+ },
+ {
+  "pkg": "seasonalletters",
+  "cls": [
+   "seasonalletter"
+  ],
+  "license": "mit",
+  "desc": "Configurable seasonal stationery for personal letters",
+  "topics": [
+   "background",
+   "decoration",
+   "letter"
+  ],
+  "docs": [
+   "RELOC/doc/latex/seasonalletters/seasonalletters-doc.tex",
+   "RELOC/doc/latex/seasonalletters/seasonalletters-example.tex",
+   "RELOC/doc/latex/seasonalletters/seasonalletters-gallery.tex",
+   "RELOC/doc/latex/seasonalletters/seasonalletters-print.tex",
+   "RELOC/doc/latex/seasonalletters/seasonalletters-standard.tex"
+  ]
+ },
+ {
+  "pkg": "semproc",
+  "cls": [
+   "semproc"
+  ],
+  "license": "lppl1.3",
+  "desc": "Seminar proceedings",
+  "topics": [
+   "semproc"
+  ],
+  "docs": [
+   "RELOC/doc/latex/semproc/example.tex"
+  ]
+ },
+ {
+  "pkg": "sesamanuel",
+  "cls": [
+   "sesamanuel"
+  ],
+  "license": "lppl1.3",
+  "desc": "Class and package for sesamath books or paper",
+  "topics": [
+   "maths"
+  ],
+  "docs": [
+   "RELOC/doc/latex/sesamanuel/sesamath-doc-fr.tex"
+  ]
+ },
+ {
+  "pkg": "sfee",
+  "cls": [
+   "SFEE"
+  ],
+  "license": "lppl1.3c",
+  "desc": "A LaTeX class for the Smart Factory and Energy Efficence magazine of the Tecnologico",
+  "topics": [
+   "journalpub",
+   "class",
+   "doc-templ"
+  ],
+  "docs": [
+   "RELOC/doc/latex/sfee/SFEE_author.tex"
+  ]
+ },
+ {
+  "pkg": "sffms",
+  "cls": [
+   "sffms"
+  ],
+  "license": "lppl1.2",
+  "desc": "Typesetting science fiction/fantasy manuscripts",
+  "topics": [
+   "class",
+   "publisher"
+  ],
+  "docs": [
+   "RELOC/doc/latex/sffms/blind.tex"
+  ]
+ },
+ {
+  "pkg": "smflatex",
+  "cls": [
+   "smfart",
+   "smfbook"
+  ],
+  "license": "lppl1.3c",
+  "desc": "Classes for Societe mathematique de France publications",
+  "topics": [
+   "journalpub",
+   "french"
+  ],
+  "docs": [
+   "RELOC/doc/latex/smflatex/smf-edoc.tex",
+   "RELOC/doc/latex/smflatex/smf-fdoc.tex",
+   "RELOC/doc/latex/smflatex/smfdoc.tex"
+  ]
+ },
+ {
+  "pkg": "spie",
+  "cls": [
+   "spie"
+  ],
+  "license": "lppl",
+  "desc": "Support for formatting SPIE Proceedings manuscripts",
+  "topics": [
+   "confproc"
+  ],
+  "docs": [
+   "RELOC/doc/latex/spie/article.tex"
+  ]
+ },
+ {
+  "pkg": "sugconf",
+  "cls": [
+   "sugconf"
+  ],
+  "license": "lppl",
+  "desc": "SAS(R) user group conference proceedings document class",
+  "topics": [
+   "class",
+   "journalpub",
+   "doc-templ",
+   "std-conform"
+  ],
+  "docs": [
+   "RELOC/doc/latex/sugconf/sugconf-skeleton.tex",
+   "RELOC/doc/latex/sugconf/sugconf-template.tex"
+  ]
+ },
+ {
+  "pkg": "tiet-question-paper",
+  "cls": [
+   "tiet-question-paper"
+  ],
+  "license": "mit",
+  "desc": "A LaTeX question paper class for the TIET",
+  "topics": [
+   "class",
+   "exam"
+  ],
+  "docs": [
+   "RELOC/doc/latex/tiet-question-paper/tiet-question-paper-sample-org.tex",
+   "RELOC/doc/latex/tiet-question-paper/tiet-question-paper-sample.tex"
+  ]
+ },
+ {
+  "pkg": "tlc-article",
+  "cls": [
+   "tlc-article"
+  ],
+  "license": "bsd3",
+  "desc": "LaTeX document class for consistently formatted formal documents",
+  "topics": [
+   "article-like",
+   "class"
+  ],
+  "docs": [
+   "RELOC/doc/latex/tlc-article/data/additional-layout.tex",
+   "RELOC/doc/latex/tlc-article/tlc-article.tex"
+  ]
+ },
+ {
+  "pkg": "ugentdocs",
+  "cls": [
+   "ugentarticle",
+   "ugentbama",
+   "ugentbookcover",
+   "ugentcourse",
+   "ugentexam",
+   "ugentletter",
+   "ugentphd",
+   "ugentreport"
+  ],
+  "license": "lppl1.3c",
+  "desc": "House style document classes for Ghent University",
+  "topics": [
+   "article-like",
+   "class",
+   "course-material",
+   "dissertation",
+   "dutch",
+   "exam",
+   "letter",
+   "notes",
+   "presentation",
+   "report-like",
+   "std-conform"
+  ],
+  "docs": [
+   "RELOC/doc/latex/ugentdocs/beamerthemeugentuserguide.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentarticle.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentbama-1.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentbama-2.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentcourse.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentexam-1.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentexam-2.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentletter.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentphd-1.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentphd-2.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentreport-1.tex",
+   "RELOC/doc/latex/ugentdocs/example-ugentreport-2.tex"
+  ]
+ },
+ {
+  "pkg": "unigrazpub",
+  "cls": [
+   "unigrazpub"
+  ],
+  "license": "lppl1.3c",
+  "desc": "LaTeX templates for University of Graz Library Publishing Services",
+  "topics": [
+   "class",
+   "doc-templ",
+   "book-pub",
+   "std-conform"
+  ],
+  "docs": [
+   "RELOC/doc/latex/unigrazpub/examples/monografie/DEMO-monografie.tex",
+   "RELOC/doc/latex/unigrazpub/examples/monografie/impressum.tex",
+   "RELOC/doc/latex/unigrazpub/examples/monografie/kapitel1.tex",
+   "RELOC/doc/latex/unigrazpub/examples/sammelband/DEMO-sammelband.tex",
+   "RELOC/doc/latex/unigrazpub/examples/sammelband/beitrag1.tex",
+   "RELOC/doc/latex/unigrazpub/examples/sammelband/impressum.tex"
+  ]
+ },
+ {
+  "pkg": "univie-ling",
+  "cls": [
+   "univie-ling-expose",
+   "univie-ling-handout",
+   "univie-ling-paper",
+   "univie-ling-poster",
+   "univie-ling-thesis",
+   "univie-ling-wlg"
+  ],
+  "license": "lppl1.3",
+  "desc": "Papers, theses and research proposals in (Applied) Linguistics at Vienna University",
+  "topics": [
+   "article-like",
+   "class",
+   "dissertation",
+   "linguistic",
+   "misc-paper",
+   "std-conform"
+  ],
+  "docs": [
+   "RELOC/doc/latex/univie-ling/templates/template-expose-deutsch.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-expose-english.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-handout-deutsch.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-handout-english.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-paper-deutsch.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-paper-english.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-poster-deutsch.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-poster-english.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-thesis-deutsch.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-thesis-english.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-wlg-article.tex",
+   "RELOC/doc/latex/univie-ling/templates/template-wlg-review.tex",
+   "RELOC/doc/latex/univie-ling/univie-ling-bbx.tex",
+   "RELOC/doc/latex/univie-ling/univie-ling-expose.tex",
+   "RELOC/doc/latex/univie-ling/univie-ling-handout.tex",
+   "RELOC/doc/latex/univie-ling/univie-ling-paper.tex",
+   "RELOC/doc/latex/univie-ling/univie-ling-poster.tex",
+   "RELOC/doc/latex/univie-ling/univie-ling-thesis.tex",
+   "RELOC/doc/latex/univie-ling/univie-ling-wlg.tex",
+   "RELOC/doc/latex/univie-ling/univie-ling.tex"
+  ]
+ },
+ {
+  "pkg": "wsemclassic",
+  "cls": [
+   "wsemclassic"
+  ],
+  "license": "bsd",
+  "desc": "LaTeX class for Bavarian school w-seminar papers",
+  "topics": [
+   "dissertation"
+  ],
+  "docs": [
+   "RELOC/doc/latex/wsemclassic/user-doc.tex",
+   "RELOC/doc/latex/wsemclassic/wsemclassic-test.tex"
+  ]
+ }
+]

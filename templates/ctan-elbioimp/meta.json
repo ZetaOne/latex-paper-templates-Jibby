@@ -1,0 +1,18 @@
+{
+ "id": "ctan-elbioimp",
+ "title": "A LaTeX document class for the Journal of Electrical Bioimpedance",
+ "package": "elbioimp",
+ "classes": [
+  "elbioimp"
+ ],
+ "main": "test1.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/elbioimp",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class"
+ ],
+ "compiles": true
+}

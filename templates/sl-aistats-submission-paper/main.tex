@@ -1,0 +1,51 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[
+  \begin{center}
+    \fcolorbox{MerlotAccent}{PaperCream}{%
+      \begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+        \small\centering\color{MerlotAccent}
+        \textbf{UNOFFICIAL TEMPLATE:} This document is an independently produced formatting template and is \textbf{not affiliated with, endorsed by, or sponsored by AISTATS} or the Society for Artificial Intelligence and Statistics. Authors must consult the official AISTATS call for papers and the current year's style files before submission.
+      \end{minipage}%
+    }
+    \vspace{1.4em}
+    {\LARGE\bfseries\color{DeepIndigo} Calibrated Thompson Sampling for Contextual Bandits with Heavy-Tailed Rewards \par}
+    \vspace{1.3em}
+    {\large
+      \begin{tabular}{ccc}
+        \textbf{Sofia Bergstrom}$^{1}$ & \textbf{Daniel Osei}$^{2}$ & \textbf{Priya Anand}$^{1}$ \\[2pt]
+        $^{1}$Nexa Institute & $^{2}$Vertex University & $^{1}$Nexa Institute \\
+        \texttt{\small s.bergstrom@nexainstitute.org} & \texttt{\small d.osei@vertexu.edu} & \texttt{\small p.anand@nexainstitute.org}
+      \end{tabular}
+    \par}
+    \vspace{1.0em}
+    {\large
+      \begin{tabular}{c}
+        \textbf{Marcus Lindqvist}$^{3}$ \\[2pt]
+        $^{3}$Synapse AI Lab, Meridian Research \\
+        \texttt{\small m.lindqvist@meridianlab.ai}
+      \end{tabular}
+    \par}
+    \vspace{1.8em}
+  \end{center}
+]
+
+\begin{abstract}
+We study contextual bandit learning when rewards follow heavy-tailed distributions with only $(1+\epsilon)$ finite moments, a setting where standard sub-Gaussian assumptions used by UCB- and Thompson-sampling-style algorithms no longer hold. We propose \textbf{Calibrated Thompson Sampling for Heavy Tails} (\textbf{HT-CTS}), which replaces the Gaussian posterior update with a truncated-mean surrogate likelihood whose variance is calibrated online via a robust moment estimator, preserving the exploration behavior of Thompson sampling while controlling the influence of extreme observations. We derive a high-probability regret bound of order $\widetilde{O}\!\left(d\,T^{1/(1+\epsilon)}\right)$ and show it matches known lower bounds up to logarithmic factors. Across four synthetic environments with tail indices ranging from $\epsilon = 0.3$ to $\epsilon = 1.0$, HT-CTS reduces cumulative regret by 18--41\% relative to Gaussian Thompson sampling, LinUCB, and $\epsilon$-greedy baselines, with the largest gains observed under the heaviest tails. We further show that HT-CTS's calibration step adds negligible per-round overhead, making it practical for large-scale deployment.
+\end{abstract}
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\end{document}

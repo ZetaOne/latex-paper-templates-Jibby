@@ -1,0 +1,26 @@
+{
+ "id": "ctan-cjs-rcs-article",
+ "title": "Article class for The Canadian Journal of Statistics",
+ "package": "cjs-rcs-article",
+ "classes": [
+  "cjs-rcs-article"
+ ],
+ "main": "cjs-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c cc-by-sa-4",
+ "source": "https://ctan.org/pkg/cjs-rcs-article",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "article-like",
+  "bibtex-supp",
+  "class",
+  "doc-templ",
+  "journalpub"
+ ],
+ "compiles": true,
+ "vendored": [
+  "babel-french",
+  "stix2-type1",
+  "fira"
+ ]
+}

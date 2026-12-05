@@ -1,0 +1,11 @@
+{
+ "id": "kit-bmc",
+ "title": "BMC / SpringerOpen article (bmcart)",
+ "category": "Journal article (official class)",
+ "main": "bmc_article.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/ashcroftp/latexJournalTemplates",
+ "origin": "ashcroftp/latexJournalTemplates",
+ "compiles": true
+}

@@ -1,0 +1,25 @@
+{
+ "id": "ctan-unigrazpub",
+ "title": "LaTeX templates for University of Graz Library Publishing Services",
+ "package": "unigrazpub",
+ "classes": [
+  "unigrazpub"
+ ],
+ "main": "DEMO-sammelband.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/unigrazpub",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "doc-templ",
+  "book-pub",
+  "std-conform"
+ ],
+ "compiles": false,
+ "compileError": "Error: page.evaluate: Target page, context or browser has been closed",
+ "vendored": [
+  "roboto",
+  "sourceserif"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "kit-pnas",
+ "title": "PNAS research article (pnas-new)",
+ "category": "Journal article (official class)",
+ "main": "pnas-template.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/ashcroftp/latexJournalTemplates",
+ "origin": "ashcroftp/latexJournalTemplates",
+ "vendored": [
+  "algorithms",
+  "algorithmicx"
+ ],
+ "compiles": true
+}

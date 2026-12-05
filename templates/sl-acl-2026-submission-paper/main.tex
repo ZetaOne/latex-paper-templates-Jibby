@@ -1,0 +1,51 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[
+  \begin{center}
+    \fcolorbox{AlertRed}{LightRed}{%
+      \begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+        \small\centering\color{AlertRed}
+        \textbf{UNOFFICIAL TEMPLATE:} This document is not affiliated with, endorsed by, or sponsored by the Association for Computational Linguistics (ACL) or the ACL 2026 conference. Authors must consult the official ACL website and current year's style guide for camera-ready submission.
+      \end{minipage}%
+    }
+    \vspace{1.5em}
+    {\huge\bfseries\color{NavyBlue} Cross-Lingual Knowledge Transfer in Ultra-Low Resource Scenarios via Synaptic Latent Mapping \par}
+    \vspace{1.5em}
+    {\large
+      \begin{tabular}{ccc}
+        \textbf{Sarah Chen}$^{1}$ & \textbf{Elena Rostova}$^{2}$ & \textbf{Marcus Vance}$^{3}$ \\
+        $^{1}$Synapse Technologies & $^{2}$Vertex Research & $^{3}$Apex Systems \\
+        \texttt{s.chen@synapse.ai} & \texttt{rostova@vertex.org} & \texttt{vance@apex.tech}
+      \end{tabular}
+    \par}
+    \vspace{1.0em}
+    {\large
+      \begin{tabular}{c}
+        \textbf{Arthur Pendelton}$^{4}$ \\
+        $^{4}$Nimbus AI Laboratory \\
+        \texttt{pendelton@nimbus.com}
+      \end{tabular}
+    \par}
+    \vspace{2.0em}
+  \end{center}
+]
+
+\begin{abstract}
+We present a novel approach to cross-lingual transfer learning under extreme resource constraints (fewer than 1,000 parallel sentences). Our method, \textbf{Synaptic Latent Mapping} (\textbf{SLM}), projects representations from a resource-rich source language into a target language's space by aligning low-dimensional topological manifolds. Unlike traditional mapping techniques that assume linear translation spaces, SLM leverages structural characteristics of deep neural networks to perform non-linear alignment. Experiments on five low-resource dialects from the Meridian language family show that SLM outperforms standard multilingual models by up to 4.2 BLEU points. Furthermore, we demonstrate that the aligned spaces can be transferred with minimal fine-tuning, paving the way for more equitable language technology.
+\end{abstract}
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experimental-setup}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\end{document}

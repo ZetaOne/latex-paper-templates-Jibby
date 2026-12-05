@@ -1,0 +1,18 @@
+{
+ "id": "ctan-spie",
+ "title": "Support for formatting SPIE Proceedings manuscripts",
+ "package": "spie",
+ "classes": [
+  "spie"
+ ],
+ "main": "article.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/spie",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "confproc"
+ ],
+ "compiles": false,
+ "compileError": "article.bbl:3 LaTeX Error: Something's wrong--perhaps a missing \\item. See the LaTeX manual or LaTeX Companion for explanation."
+}

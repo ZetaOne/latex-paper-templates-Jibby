@@ -1,0 +1,18 @@
+{
+ "id": "ctan-cje",
+ "title": "LaTeX document class for CJE articles",
+ "package": "cje",
+ "classes": [
+  "cje"
+ ],
+ "main": "cjetemplate.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/cje",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": false,
+ "compileError": "cjetemplate.tex:146 LaTeX Error: File `' not found. See the LaTeX manual or LaTeX Companion for explanation."
+}

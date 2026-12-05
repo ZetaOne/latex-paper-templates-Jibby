@@ -1,0 +1,18 @@
+{
+ "id": "ctan-lps",
+ "title": "Class for \"Logic and Philosophy of Science\"",
+ "package": "lps",
+ "classes": [
+  "lps"
+ ],
+ "main": "lpstemplate.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/lps",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class"
+ ],
+ "compiles": true
+}

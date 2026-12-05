@@ -1,0 +1,45 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\papertitle{Adaptive Gradient Pruning for\\Energy-Efficient Neural Inference}
+\paperauthors{%
+  Elena Vasquez$^{1}$\quad Dmitri Orlov$^{2}$\quad Jun-Yi Chen$^{1,3}$%
+}
+\paperaffil{%
+  $^{1}$Department of Electrical Engineering, ETH Zurich, Switzerland\quad
+  $^{2}$Hansol AI Center, Cambridge, UK\quad
+  $^{3}$MIT CSAIL, Cambridge, MA, USA%
+}
+\paperemail{vasquez@ee.ethz.ch}
+
+\maketitleblock
+
+% ─── Abstract ────────────────────────────────────────────────────────────────
+\begin{abstract}
+We present \textit{AdaGrad-Prune}, a training-time method that co-optimises
+sparsity and gradient flow in deep neural networks, targeting sub-milliwatt
+inference on microcontroller-class hardware. By coupling a differentiable
+threshold gate with a magnitude-sensitive gradient rescaling rule, our method
+achieves up to 87\% weight sparsity while matching dense-model accuracy within
+0.6\% top-1 on ImageNet. Across five edge platforms, AdaGrad-Prune reduces
+arithmetic operations by a factor of $5.2\times$ and energy consumption by
+$4.7\times$ versus the uncompressed baseline with no custom silicon required.
+\end{abstract}
+
+\keywords{neural network pruning, edge inference, energy efficiency,
+          gradient-based optimisation, model compression}
+
+% ─── 1. Introduction ─────────────────────────────────────────────────────────
+
+\input{sections/01-introduction}
+\input{sections/02-method-approach}
+\input{sections/03-results}
+\input{sections/04-conclusion}
+\input{sections/05-references}
+\end{document}

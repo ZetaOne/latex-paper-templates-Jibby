@@ -1,0 +1,56 @@
+\documentclass[10pt,letterpaper,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[
+  \begin{@twocolumnfalse}
+    \maketitle
+
+% --- Unofficial-template notice (required: this is not an official UAI file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by UAI or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+
+    \vspace{-1.5em}
+    \begin{abstract}
+      Predictive systems are commonly trained and validated on one population but
+      deployed on another.  Importance weighting corrects the resulting covariate
+      shift asymptotically, yet a point estimate of target risk is not a deployment
+      certificate.  We study finite-sample upper certificates for bounded loss when
+      the target-to-source density ratio is bounded and may be estimated from
+      unlabeled data.  A single held-out sample yields a simultaneous certificate
+      for a finite family of predictors, allowing a practitioner to choose the most
+      useful model whose target risk is certified below a prescribed tolerance.
+      The guarantee separates three costs: observed weighted loss, statistical
+      uncertainty, and density-ratio error.  We also give an empirical-Bernstein
+      refinement, a selection rule, and a deterministic stress test that makes the
+      dependence on sample size, shift severity, and model multiplicity explicit.
+      The result is intentionally simple: every assumption is auditable, the proof
+      fits on one page, and failure modes are visible in the certificate itself.
+    \end{abstract}
+    \vspace{0.7em}
+  \end{@twocolumnfalse}
+]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-problem-setup}
+\input{sections/04-simultaneous-certificates}
+\input{sections/05-deterministic-stress-tests}
+\input{sections/06-practical-diagnostics}
+\input{sections/07-limitations-and-broader-impact}
+\input{sections/08-conclusion}
+\input{sections/09-acknowledgments}
+\input{sections/10-additional-derivations}
+\input{sections/11-reproducibility-checklist}
+\input{sections/12-notation-reference}
+\end{document}

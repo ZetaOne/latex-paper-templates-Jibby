@@ -1,0 +1,59 @@
+\documentclass[sigconf,nonacm]{acmart}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+% Replace the title and author metadata with the manuscript's actual values.
+% PVLDB is single-blind: author names and affiliations must remain visible.
+\title{A Reproducible Blueprint for Robust Database-System Research}
+
+\author{Ayesha Rahman}
+\affiliation{%
+  \institution{Independent Researcher}
+  \city{Dhaka}
+  \country{Bangladesh}
+}
+
+\begin{abstract}
+This document is a self-contained starting point for a PVLDB research paper.
+It demonstrates a reviewable narrative, explicit research questions, a
+system-oriented evaluation plan, accessible figures, and reproducibility
+reporting without asserting experimental results that have not been supplied.
+The structure separates claims, mechanisms, and evidence so that authors can
+replace the illustrative material with their own contribution while preserving
+the official two-column format.  It also includes the PVLDB reference,
+copyright, and artifact blocks required by the current template.
+\end{abstract}
+
+\keywords{database systems, experimental methodology, reproducibility}
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official VLDB file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by VLDB or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+
+
+%%% do not modify the following VLDB block %%%
+%%% VLDB block start %%%
+\vldbtopmatter
+%%% VLDB block end %%%
+
+\input{sections/01-introduction}
+\input{sections/02-problem-formulation}
+\input{sections/03-system-design}
+\input{sections/04-experimental-methodology}
+\input{sections/05-reproducibility-and-artifact}
+\input{sections/06-related-work}
+\input{sections/07-limitations-and-responsible-use}
+\input{sections/08-conclusion}
+\end{document}

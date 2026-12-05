@@ -1,0 +1,29 @@
+{
+ "id": "ctan-einfart",
+ "title": "Write your articles in a simple and clear way",
+ "package": "einfart",
+ "classes": [
+  "einfart"
+ ],
+ "main": "einfart-demo-style-default.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/einfart",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "article-like",
+  "multilingual"
+ ],
+ "compiles": false,
+ "compileError": "einfart.cls: ==> Fatal error occurred, no output PDF file produced!",
+ "vendored": [
+  "babel-japanese",
+  "babel-russian",
+  "babel-italian",
+  "babel-portuges",
+  "babel-spanish",
+  "babel-german",
+  "babel-french"
+ ]
+}

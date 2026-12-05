@@ -1,0 +1,14 @@
+{
+ "id": "sl-prisma-systematic-review",
+ "title": "PRISMA Systematic Review",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "xelatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/prisma-systematic-review",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "sourcesans"
+ ],
+ "compiles": true
+}

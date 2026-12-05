@@ -1,0 +1,28 @@
+{
+ "id": "ctan-asmejour",
+ "title": "A template for ASME journal papers",
+ "package": "asmejour",
+ "classes": [
+  "asmejour"
+ ],
+ "main": "asmejour-template.tex",
+ "engine": "pdflatex",
+ "license": "mit",
+ "source": "https://ctan.org/pkg/asmejour",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "bibtex-supp",
+  "class",
+  "engineering",
+  "journalpub",
+  "scientific-docs",
+  "tagged-pdf"
+ ],
+ "vendored": [
+  "babel-german",
+  "newtx",
+  "kastrup",
+  "inconsolata"
+ ],
+ "compiles": true
+}

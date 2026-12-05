@@ -1,0 +1,17 @@
+{
+ "id": "ctan-cascadilla",
+ "title": "Typeset papers conforming to the stylesheet of the Cascadilla Proceedings Project",
+ "package": "cascadilla",
+ "classes": [
+  "cascadilla"
+ ],
+ "main": "example.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/cascadilla",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": true
+}

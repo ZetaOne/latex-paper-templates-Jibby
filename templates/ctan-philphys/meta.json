@@ -1,0 +1,21 @@
+{
+ "id": "ctan-philphys",
+ "title": "Document class and bibliography style for the journal Philosophy of Physics",
+ "package": "philphys",
+ "classes": [
+  "philphys"
+ ],
+ "main": "philphys-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/philphys",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "journalpub"
+ ],
+ "compiles": true,
+ "vendored": [
+  "stix2-type1"
+ ]
+}

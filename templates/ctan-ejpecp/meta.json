@@ -1,0 +1,22 @@
+{
+ "id": "ctan-ejpecp",
+ "title": "Class for EJP and ECP",
+ "package": "ejpecp",
+ "classes": [
+  "ejpecp"
+ ],
+ "main": "sample.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.2",
+ "source": "https://ctan.org/pkg/ejpecp",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class"
+ ],
+ "compiles": true,
+ "vendored": [
+  "doublestroke",
+  "bera"
+ ]
+}

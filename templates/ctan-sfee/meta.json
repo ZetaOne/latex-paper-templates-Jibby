@@ -1,0 +1,24 @@
+{
+ "id": "ctan-sfee",
+ "title": "A LaTeX class for the Smart Factory and Energy Efficence magazine of the Tecnologico",
+ "package": "sfee",
+ "classes": [
+  "SFEE"
+ ],
+ "main": "SFEE_author.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/sfee",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class",
+  "doc-templ"
+ ],
+ "compiles": false,
+ "compileError": "SFEE_author.tex:37 Package luatex.def Error: File `logo_sfee.png' not found: using draft setting",
+ "vendored": [
+  "yfonts",
+  "ccicons"
+ ]
+}

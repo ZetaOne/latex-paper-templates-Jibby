@@ -1,0 +1,55 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[
+  \begin{center}
+    % Unofficial Template Disclaimer Box
+    \noindent\fcolorbox{academicred}{academicred!5}{%
+      \parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{%
+        \vspace{0.4em}
+        \centering\small\sffamily
+        \textcolor{academicred}{\textbf{UNOFFICIAL TEMPLATE:}} This LaTeX document is an unofficial template and is \textbf{not} affiliated with, endorsed by, or sponsored by the International Committee on Computational Linguistics (ICCL) or the COLING conference. Authors are strictly advised to consult the official COLING conference call for papers and utilize the official style files provided for the current publication year.
+        \vspace{0.4em}
+      }%
+    }
+    \vspace{1.5em}
+
+    % Paper Title
+    {\LARGE\bfseries Deep Synaptic Routing: Dynamic Information Flow \\ in Multi-Agent Neural Networks \par}
+    \vspace{1.5em}
+    
+    % Authors and Affiliations
+    {\large\bfseries Sarah Jenkins\textsuperscript{1}, Marcus Vance\textsuperscript{2}, and Clara H. Dupont\textsuperscript{1} \par}
+    \vspace{1.5em}
+    
+    {\small
+    \textsuperscript{1}Synapse Research Institute, Portland, USA \\
+    \textsuperscript{2}Vertex AI Laboratories, Geneva, Switzerland \\
+    \texttt{\{s.jenkins, c.dupont\}@synapse-institute.org}, \texttt{m.vance@vertex-labs.ch}
+    }
+    \vspace{2em}
+
+    % Abstract
+    \begin{minipage}{0.85\textwidth}
+      \small
+      \textbf{Abstract} \\
+      This paper introduces a novel framework for dynamic information routing in multi-agent neural networks, termed Deep Synaptic Routing (DSR). In computational linguistics, managing the interaction between multiple specialized language agents remains a challenge. We propose a routing mechanism that dynamically allocates task-specific sub-networks based on contextual signals from the input text. Our experiments on complex multilingual reasoning tasks demonstrate that DSR outperforms static routing methods by 4.2\% in accuracy while reducing overall computational latency. We analyze the routing dynamics and show that the agents organize into functional clusters resembling semantic taxonomies.
+    \end{minipage}
+  \end{center}
+  \vspace{2.5em}
+]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\end{document}

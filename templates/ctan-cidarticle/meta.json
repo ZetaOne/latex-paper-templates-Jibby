@@ -1,0 +1,23 @@
+{
+ "id": "ctan-cidarticle",
+ "title": "A class for submissions to the \"Commentarii informaticae didacticae\" (CID)",
+ "package": "cidarticle",
+ "classes": [
+  "cidarticle"
+ ],
+ "main": "cidarticle-author-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/cidarticle",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "journalpub",
+  "article-like"
+ ],
+ "compiles": false,
+ "compileError": "cidarticle.cls:93 Package fontspec Error: ",
+ "vendored": [
+  "babel-german"
+ ]
+}

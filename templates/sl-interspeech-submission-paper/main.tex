@@ -1,0 +1,45 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{fancy}
+
+\begin{tcolorbox}[colback=islight,colframe=isblue,boxrule=0.6pt,arc=2pt,left=6pt,right=6pt,top=4pt,bottom=4pt]
+\footnotesize\color{isgray}
+\textbf{Unofficial template.} This document is an independently produced \LaTeX{} template inspired by
+the general look of speech-processing conference papers. It is \textbf{not affiliated with, endorsed by,
+or produced by ISCA or the INTERSPEECH organizing committee}. Author names, institutions, results, and
+citations below are entirely fictional and included only to demonstrate typesetting. Always download the
+current year's official style files and consult the official Call for Papers before submitting.
+\end{tcolorbox}
+
+\begin{abstract}
+\noindent
+Streaming automatic speech recognition (ASR) systems must trade off latency against recognition
+accuracy, since causal encoders cannot exploit future acoustic context that is available to offline
+models. We propose \textbf{Chunked Bidirectional Context Injection} (CBCI), a training and inference
+scheme that lets a streaming Conformer encoder borrow a small, bounded window of look-ahead context
+from adjacent chunks without abandoning frame-synchronous decoding. CBCI restructures self-attention
+inside each chunk so that keys and values from a fixed-size future buffer are visible to queries in the
+current chunk, while gradients are masked to preserve causal training dynamics for the majority of
+parameters. On a simulated multi-accent conversational benchmark, CBCI reduces word error rate (WER)
+by a relative 9.8\% over a causal Conformer baseline at an added algorithmic latency of only 160\,ms,
+and closes 61\% of the gap to a fully offline bidirectional model. We further show that CBCI is robust
+to reverberant noise conditions and that its latency-accuracy trade-off can be tuned at inference time
+by adjusting the look-ahead buffer size without retraining.
+\end{abstract}
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experimental-setup}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\input{sections/08-acknowledgements}
+\end{document}

@@ -1,0 +1,15 @@
+{
+ "id": "sl-icml-stylized-paper",
+ "title": "ICML Paper (Stylized)",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/icml-stylized-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "lato",
+  "algorithm2e"
+ ],
+ "compiles": true
+}

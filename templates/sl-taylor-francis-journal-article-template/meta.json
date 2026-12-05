@@ -1,0 +1,15 @@
+{
+ "id": "sl-taylor-francis-journal-article-template",
+ "title": "Taylor & Francis Journal Article Template",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/taylor-francis-journal-article-template",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "newtx",
+  "kastrup"
+ ],
+ "compiles": true
+}

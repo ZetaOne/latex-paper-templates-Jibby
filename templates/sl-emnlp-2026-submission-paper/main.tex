@@ -1,0 +1,79 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+% ---------------------------------------------------------------------------
+% Title block
+% ---------------------------------------------------------------------------
+\newcommand{\PaperTitleBlock}{%
+\begin{center}
+{\LARGE\bfseries\color{emnlpblue} Discourse-Aware Retrieval Reranking for Low-Resource Neural Machine Translation}\\
+\vspace{0.9em}
+{\large Mireille Alvarez$^{1}$ \quad Daniel Okonkwo$^{1}$ \quad Soo-Yun Park$^{2}$ \quad Ren Tanaka$^{3}$}\\
+\vspace{0.4em}
+{\small
+$^{1}$Nexa Language Technologies \quad
+$^{2}$Vertex Institute for Computational Linguistics \quad
+$^{3}$Meridian University, Department of Computer Science}\\
+\vspace{0.2em}
+{\small\ttfamily\{m.alvarez, d.okonkwo\}@nexa-lt.example}
+\end{center}
+
+\vspace{0.6em}
+\begin{tcolorbox}[
+  colback=emnlplight, colframe=emnlpred!70!black, boxrule=0.6pt,
+  arc=2pt, left=8pt, right=8pt, top=5pt, bottom=5pt, breakable
+]
+\footnotesize\color{black}
+\textbf{Unofficial template.} This document is an independently produced LaTeX
+template styled after common EMNLP submission formatting conventions. It is
+\textbf{not affiliated with, endorsed by, or produced by} the Association for
+Computational Linguistics (ACL) or the EMNLP organizing committee. Style
+files, page limits, and formatting requirements change from year to year --
+\textbf{always download the official style package and consult the current
+year's Call for Papers} before preparing a submission.
+\end{tcolorbox}
+\vspace{0.8em}
+
+\begin{center}
+\begin{minipage}{0.92\textwidth}
+\small
+\textbf{Abstract.} Neural machine translation for low-resource language pairs
+suffers disproportionately from discourse-level incoherence: pronouns lose
+their antecedents, tense agreement drifts across sentence boundaries, and
+document-level terminology becomes inconsistent. We introduce
+\textsc{DiscoRerank}, a lightweight reranking module that scores beam
+candidates using retrieved discourse contexts from a bitext memory, without
+modifying the underlying translation model. \textsc{DiscoRerank} retrieves the
+$k$ most discourse-similar sentence pairs already translated within the same
+document, encodes them with a frozen bi-encoder, and reranks beam hypotheses
+by a weighted combination of translation likelihood and discourse
+consistency. On three low-resource pairs (Bengali--English, Swahili--English,
+Quechua--Spanish) drawn from a simulated FLORES-style benchmark,
+\textsc{DiscoRerank} improves document-level coherence (+3.8 discourse
+agreement points) and chrF (+1.6 average) over a strong beam-search baseline,
+with negligible latency overhead. We release ablations isolating the
+contribution of retrieval depth, encoder choice, and reranking weight.
+\end{minipage}
+\end{center}
+\vspace{1.1em}
+}
+
+\twocolumn[\PaperTitleBlock]
+
+% ---------------------------------------------------------------------------
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-method}
+\input{sections/04-experiments}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\input{sections/08-acknowledgments}
+\end{document}

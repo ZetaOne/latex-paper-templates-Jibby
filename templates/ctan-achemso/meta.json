@@ -1,0 +1,24 @@
+{
+ "id": "ctan-achemso",
+ "title": "Support for American Chemical Society journal submissions",
+ "package": "achemso",
+ "classes": [
+  "achemso"
+ ],
+ "main": "achemso-demo.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c other-free",
+ "source": "https://ctan.org/pkg/achemso",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "bibtex-supp",
+  "chemistry",
+  "class",
+  "journalpub",
+  "tagged-pdf-partially"
+ ],
+ "vendored": [
+  "chemformula"
+ ],
+ "compiles": true
+}

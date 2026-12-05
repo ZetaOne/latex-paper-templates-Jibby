@@ -1,0 +1,20 @@
+{
+ "id": "ctan-quantumarticle",
+ "title": "Document class for submissions to the Quantum journal",
+ "package": "quantumarticle",
+ "classes": [
+  "quantumarticle",
+  "quantumview"
+ ],
+ "main": "quantumview-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/quantumarticle",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "journalpub",
+  "physics"
+ ],
+ "compiles": true
+}

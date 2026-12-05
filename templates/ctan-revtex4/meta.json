@@ -1,0 +1,20 @@
+{
+ "id": "ctan-revtex4",
+ "title": "Styles for various Physics Journals (old version)",
+ "package": "revtex4",
+ "classes": [
+  "revtex4"
+ ],
+ "main": "summary.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/revtex4",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "physics",
+  "journalpub",
+  "obsolete"
+ ],
+ "compiles": false,
+ "compileError": "summary.tex: Incomplete \\iffalse; all text was ignored after line 47."
+}

@@ -1,0 +1,26 @@
+{
+ "id": "ctan-prtec",
+ "title": "A template for PRTEC conference papers",
+ "package": "prtec",
+ "classes": [
+  "prtec"
+ ],
+ "main": "PRTEC24-template.tex",
+ "engine": "pdflatex",
+ "license": "mit",
+ "source": "https://ctan.org/pkg/prtec",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "doc-templ",
+  "bibtex-supp",
+  "confproc",
+  "engineering",
+  "scientific-docs"
+ ],
+ "compiles": true,
+ "vendored": [
+  "newtx",
+  "kastrup"
+ ]
+}

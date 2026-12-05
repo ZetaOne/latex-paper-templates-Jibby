@@ -1,0 +1,43 @@
+\documentclass[sigconf,anonymous,review]{acmart}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official SIGMOD file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by SIGMOD or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+
+
+\begin{center}
+\begin{minipage}{0.96\columnwidth}
+\small
+\textbf{Template notice.} This is an independent educational example, not an
+official ACM or SIGMOD artifact.  The system, workloads, and numeric results
+used in the worked example are illustrative.  Always use the current official
+ACM files and venue instructions for a real submission.
+\end{minipage}
+\end{center}
+
+\input{sections/01-introduction}
+\input{sections/02-background-and-motivation}
+\input{sections/03-system-overview}
+\input{sections/04-adaptive-join-design}
+\input{sections/05-correctness-and-cost-bounds}
+\input{sections/06-implementation}
+\input{sections/07-evaluation-methodology}
+\input{sections/08-discussion-and-limitations}
+\input{sections/09-related-work}
+\input{sections/10-reproducibility-and-ethics}
+\input{sections/11-conclusion}
+\end{document}

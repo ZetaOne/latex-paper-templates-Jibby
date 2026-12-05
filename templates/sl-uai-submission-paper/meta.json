@@ -1,0 +1,15 @@
+{
+ "id": "sl-uai-submission-paper",
+ "title": "UAI Submission Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/uai-submission-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "newtx",
+  "kastrup"
+ ],
+ "compiles": true
+}

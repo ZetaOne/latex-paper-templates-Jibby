@@ -1,0 +1,31 @@
+# REVTeX 4.2 Physics Paper LaTeX Template
+
+[![Open in LetX](https://letx.app/badges/open-in-letx.svg)](https://letx.app/open?template=revtex-aps-paper)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+REVTeX 4.2 physics paper template (APS / Physical Review), two-column, author affiliations, displayed equations, a pgfplots figure, a results table, and a bibliography. Compile-tested.
+
+Edit and compile it in your browser at **[letx.app](https://letx.app/templates/journal-articles/revtex-aps-paper/)**, with no LaTeX install and real-time collaboration. A compile takes a few seconds.
+
+![REVTeX 4.2 Physics Paper preview](preview.png)
+
+## What is in it
+- Document class: `revtex4-2` with `aps, prd, twocolumn, superscriptaddress, nofootinbib`
+- Compiler: pdflatex
+- Files: `main.tex`, `mainNotes.bib`, `preamble.tex`, and 5 section files under `sections/`
+
+## Use it online
+**[Open REVTeX 4.2 Physics Paper in LetX](https://letx.app/open?template=revtex-aps-paper)**: it becomes a new project you can edit and compile in the browser. It is free. Its page in the gallery is [here](https://letx.app/templates/journal-articles/revtex-aps-paper/).
+
+## <a name="compile"></a>Compile locally
+```bash
+git clone https://github.com/Shahriar-Labs/latex-templates.git
+cd latex-templates/journal-articles/revtex-aps-paper
+latexmk -pdf main.tex
+```
+
+## About
+Part of the free, open-source [LetX template library](https://letx.app/templates/): journal article templates for students, researchers and professionals. Built by [Shahriar Labs](https://shahriarlabs.com).
+
+## License
+MIT. See [LICENSE](LICENSE).

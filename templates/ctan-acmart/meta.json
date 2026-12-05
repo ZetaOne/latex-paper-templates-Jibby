@@ -1,0 +1,23 @@
+{
+ "id": "ctan-acmart",
+ "title": "Class for typesetting publications of ACM",
+ "package": "acmart",
+ "classes": [
+  "acmart"
+ ],
+ "main": "acmcp.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/acmart",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "comp-sci",
+  "comp-theory",
+  "engineering",
+  "journalpub",
+  "tagged-pdf-partially"
+ ],
+ "compiles": false,
+ "compileError": "acmcp.tex:210 LaTeX Error: File `acm-jdslogo' not found. See the LaTeX manual or LaTeX Companion for explanation."
+}

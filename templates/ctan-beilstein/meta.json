@@ -1,0 +1,22 @@
+{
+ "id": "ctan-beilstein",
+ "title": "Support for submissions to the \"Beilstein Journal of Nanotechnology\"",
+ "package": "beilstein",
+ "classes": [
+  "beilstein"
+ ],
+ "main": "beilstein-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/beilstein",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "vendored": [
+  "newtx",
+  "kastrup",
+  "newtxtt"
+ ],
+ "compiles": true
+}

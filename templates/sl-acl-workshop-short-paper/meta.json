@@ -1,0 +1,11 @@
+{
+ "id": "sl-acl-workshop-short-paper",
+ "title": "ACL Workshop Short Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/acl-workshop-short-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "compiles": true
+}

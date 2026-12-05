@@ -1,0 +1,23 @@
+{
+ "id": "ctan-apa",
+ "title": "American Psychological Association format",
+ "package": "apa",
+ "classes": [
+  "apa"
+ ],
+ "main": "apaexample.tex",
+ "engine": "pdflatex",
+ "license": "lppl",
+ "source": "https://ctan.org/pkg/apa",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "apa",
+  "psychology",
+  "journalpub"
+ ],
+ "vendored": [
+  "apacite"
+ ],
+ "compiles": true
+}

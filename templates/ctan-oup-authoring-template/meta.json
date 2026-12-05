@@ -1,0 +1,23 @@
+{
+ "id": "ctan-oup-authoring-template",
+ "title": "A general template for journals published by Oxford University Press (OUP)",
+ "package": "oup-authoring-template",
+ "classes": [
+  "oup-authoring-template"
+ ],
+ "main": "oup-authoring-template.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/oup-authoring-template",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "class",
+  "doc-templ",
+  "journalpub"
+ ],
+ "compiles": true,
+ "vendored": [
+  "algorithms",
+  "algorithmicx"
+ ]
+}

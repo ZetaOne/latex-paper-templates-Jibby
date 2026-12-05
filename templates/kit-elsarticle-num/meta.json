@@ -1,0 +1,11 @@
+{
+ "id": "kit-elsarticle-num",
+ "title": "Elsevier journals (elsarticle, numbered refs)",
+ "category": "Journal article (official class)",
+ "main": "elsarticle-template-num.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compiles": true
+}

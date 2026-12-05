@@ -1,0 +1,16 @@
+{
+ "id": "sl-rsc-physical-chemistry-chemical-physics-template",
+ "title": "RSC Physical Chemistry Chemical Physics (PCCP) Template",
+ "category": "Journal article (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/journal-articles/rsc-physical-chemistry-chemical-physics-template",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "mhchem",
+  "chemgreek",
+  "simplekv"
+ ],
+ "compiles": true
+}

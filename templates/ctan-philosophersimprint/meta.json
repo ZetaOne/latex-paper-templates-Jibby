@@ -1,0 +1,17 @@
+{
+ "id": "ctan-philosophersimprint",
+ "title": "Typesetting articles for \"Philosophers' Imprint\"",
+ "package": "philosophersimprint",
+ "classes": [
+  "philosophersimprint"
+ ],
+ "main": "sample.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3",
+ "source": "https://ctan.org/pkg/philosophersimprint",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub"
+ ],
+ "compiles": true
+}

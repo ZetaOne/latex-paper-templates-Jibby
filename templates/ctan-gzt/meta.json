@@ -1,0 +1,21 @@
+{
+ "id": "ctan-gzt",
+ "title": "Bundle of classes for \"La Gazette des Mathematiciens\"",
+ "package": "gzt",
+ "classes": [
+  "gzt",
+  "gztarticle"
+ ],
+ "main": "gztarticle.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/gzt",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "journalpub",
+  "class",
+  "french"
+ ],
+ "compiles": false,
+ "compileError": "gztarticle.tex:1 Undefined control sequence."
+}

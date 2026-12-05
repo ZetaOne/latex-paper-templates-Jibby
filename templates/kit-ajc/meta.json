@@ -1,0 +1,11 @@
+{
+ "id": "kit-ajc",
+ "title": "Australasian Journal of Combinatorics",
+ "category": "Journal article (math / CS)",
+ "main": "skeletonAJC.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "compiles": true
+}

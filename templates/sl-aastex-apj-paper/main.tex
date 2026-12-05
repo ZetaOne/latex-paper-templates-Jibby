@@ -1,0 +1,84 @@
+\documentclass[twocolumn]{aastex701}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\title{Transit Photometry of the Warm Sub-Neptune TOI-4521\,b:
+       Atmospheric Characterization Prospects and a
+       Revised Planetary Radius}
+
+\author{Elena V. Sorokina}
+\affiliation{Department of Astrophysics, University of Cambridge,
+             Madingley Road, Cambridge CB3 0HA, UK}
+
+\author{Marcus J. Hendricks}
+\affiliation{Department of Astrophysics, University of Cambridge,
+             Madingley Road, Cambridge CB3 0HA, UK}
+\affiliation{Center for Astrophysics \textbar{} Harvard \& Smithsonian,
+             60 Garden Street, Cambridge, MA 02138, USA}
+
+\author{Yuki Tanaka}
+\affiliation{Subaru Telescope, National Astronomical Observatory of Japan,
+             650 North A'ohoku Place, Hilo, HI 96720, USA}
+
+\author{Priya R. Desai}
+\affiliation{NASA Exoplanet Science Institute, California Institute of Technology,
+             770 South Wilson Avenue, Pasadena, CA 91125, USA}
+
+\author{Thomas W. Blunt}
+\affiliation{Instituto de Astrof\'isica de Canarias,
+             E-38205 La Laguna, Tenerife, Spain}
+
+\correspondingauthor{Elena V. Sorokina}
+\email{evs42@cam.ac.uk}
+
+%% -------------------------------------------------------
+%%  Abstract
+%% -------------------------------------------------------
+\begin{abstract}
+We present high-precision transit photometry of TOI-4521\,b, a warm
+sub-Neptune ($R_p = 2.71 \pm 0.09\,R_\oplus$, $T_\mathrm{eq} \approx
+680\,\mathrm{K}$) orbiting a solar-type star with an orbital period of
+$P = 14.37\,\mathrm{days}$.  Using 47 transit events observed with the
+Transiting Exoplanet Survey Satellite (\textit{TESS}) across Sectors 14,
+40, and 67, supplemented by two ground-based light curves from the
+Las Cumbres Observatory Global Telescope (LCOGT) network, we refine the
+planetary radius to $R_p = 2.71 \pm 0.09\,R_\oplus$ and the orbital
+inclination to $i = 88.63 \pm 0.15\,\mathrm{deg}$.  A joint
+Mandel--Agol transit model simultaneously fit to all datasets yields a
+transit-depth precision of $\sigma_\delta = 35\,\mathrm{ppm}$, enabling
+meaningful Transmission Spectroscopy Metric (TSM) constraints.  We
+compute $\mathrm{TSM} = 94 \pm 12$, placing TOI-4521\,b among the most
+favorable targets for atmospheric characterization with the
+\textit{James Webb Space Telescope} (\textit{JWST}) in the sub-Neptune
+regime.  Atmospheric retrieval simulations predict that a $20\,\mathrm{hr}$
+NIRSpec/G395H program would distinguish a hydrogen-dominated from a
+high-mean-molecular-weight atmosphere at $>5\sigma$ confidence.
+Stellar contamination from a candidate K4\,V companion resolved at
+$\rho = 1\farcs3$ introduces a dilution correction of
+$\Delta R_p/R_p = +1.4\%$, which we propagate fully into our reported
+uncertainties.
+\end{abstract}
+
+\keywords{planets and satellites: atmospheres ---
+          planets and satellites: detection ---
+          techniques: photometric ---
+          stars: individual (TOI-4521)}
+
+%% -------------------------------------------------------
+%%  1. Introduction
+%% -------------------------------------------------------
+
+\input{sections/01-introduction}
+\input{sections/02-observations}
+\input{sections/03-stellar-parameters}
+\input{sections/04-transit-model-and-fitting}
+\input{sections/05-results}
+\input{sections/06-system-parameters}
+\input{sections/07-discussion}
+\input{sections/08-conclusions}
+\end{document}

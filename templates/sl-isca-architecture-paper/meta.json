@@ -1,0 +1,14 @@
+{
+ "id": "sl-isca-architecture-paper",
+ "title": "ISCA Architecture Paper",
+ "category": "Conference paper (look-alike)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "MIT",
+ "source": "https://github.com/shahriar-labs/latex-templates/tree/main/conferences/isca-architecture-paper",
+ "origin": "shahriar-labs (LetX), MIT",
+ "vendored": [
+  "ieeetran"
+ ],
+ "compiles": true
+}

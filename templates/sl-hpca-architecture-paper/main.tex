@@ -1,0 +1,64 @@
+\documentclass[conference]{IEEEtran}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\title{Your Paper Title}
+
+\author{
+\IEEEauthorblockN{Author One}
+\IEEEauthorblockA{Department of Computer Science\\
+University of Example\\
+City, Country\\
+author.one@example.edu}
+\and
+\IEEEauthorblockN{Author Two}
+\IEEEauthorblockA{School of Engineering\\
+Example Institute\\
+City, Country\\
+author.two@example.edu}
+\and
+\IEEEauthorblockN{Author Three}
+\IEEEauthorblockA{Industry Research Lab\\
+Company Name\\
+City, Country\\
+author.three@example.com}
+}
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official HPCA file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by HPCA or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+
+
+% ── Abstract ────────────────────────────────────────────────
+\begin{abstract}
+Your abstract goes here.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Computer architecture; high-performance computing; memory hierarchy;
+parallel processing; performance evaluation.
+\end{IEEEkeywords}
+
+% ── 1. Introduction ─────────────────────────────────────────
+
+\input{sections/01-introduction}
+\input{sections/02-background-and-motivation}
+\input{sections/03-proposed-architecture}
+\input{sections/04-experimental-methodology}
+\input{sections/05-results-and-analysis}
+\input{sections/06-discussion}
+\input{sections/07-conclusion}
+\input{sections/08-acknowledgments}
+\end{document}

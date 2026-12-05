@@ -1,0 +1,11 @@
+{
+ "id": "kit-esa",
+ "title": "Ecological Society of America journals (Ecology, Ecosphere)",
+ "category": "Journal article (official class)",
+ "main": "main.tex",
+ "engine": "pdflatex",
+ "license": "see repository",
+ "source": "https://github.com/YunyiShen/ecology-journals-latex",
+ "origin": "YunyiShen/ecology-journals-latex",
+ "compiles": true
+}

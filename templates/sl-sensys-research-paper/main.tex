@@ -1,0 +1,80 @@
+\documentclass[sigconf,review,anonymous]{acmart}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\begin{abstract}
+Battery-powered sensing systems are commonly configured around a fixed sampling
+period, even though the value of a measurement varies sharply over time.  A
+short period captures transitions but wastes energy during steady state; a long
+period extends lifetime but misses brief events.  We present \system, an
+uncertainty-aware scheduler that turns sensing into an explicit, online energy
+allocation problem.  Each node maintains a compact predictor, converts model
+uncertainty, recent surprise, and sample age into an event-risk score, and uses
+a token-bucket governor to select the next sensing time while respecting a
+multi-month energy budget.  A sparse neighbor digest lets nodes suppress
+redundant samples without exchanging raw measurements.
+
+We evaluate the design in a reproducible trace-driven simulator across five
+environmental and infrastructure workloads, including abrupt, periodic, and
+slow-drift signals.  At matched event recall, \system reduces simulated daily
+energy by 47--63\% relative to periodic sampling and by 18--31\% relative to
+single-signal adaptive baselines.  Under a 2.4\,kJ/day budget it preserves
+96.1\% event recall, bounds the 99th-percentile detection delay to 18.4\,s, and
+reduces radio traffic by 39\%.  Ablations show that uncertainty and budget
+feedback are complementary: either one alone fails under distribution shift.
+These results identify a small, interpretable control surface for making
+long-lived sensing responsive without placing a neural model or a continuous
+radio link on every node.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+ <concept>
+  <concept_id>10003033.10003079.10003082</concept_id>
+  <concept_desc>Networks~Sensor networks</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10010520.10010553.10010562</concept_id>
+  <concept_desc>Computer systems organization~Embedded systems</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10010520.10010575.10010755</concept_id>
+  <concept_desc>Computer systems organization~Redundancy</concept_desc>
+  <concept_significance>300</concept_significance>
+ </concept>
+</ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Networks~Sensor networks}
+\ccsdesc[500]{Computer systems organization~Embedded systems}
+\ccsdesc[300]{Computer systems organization~Redundancy}
+
+\keywords{adaptive sampling, energy harvesting, embedded sensing, edge intelligence, uncertainty estimation}
+
+\maketitle
+
+% --- Unofficial-template notice (required: this is not an official SenSys file) ---
+\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{%
+  \footnotesize\textbf{Unofficial template.} This layout is provided for convenience and is
+  \textbf{not} affiliated with, endorsed by, or sponsored by SenSys or its organisers.
+  Always check the official call for papers and use the current year's official style files
+  for a real submission.}}
+\vspace{0.8em}
+
+\input{sections/01-introduction}
+\input{sections/02-motivation-and-problem}
+\input{sections/03-design}
+\input{sections/04-implementation}
+\input{sections/05-evaluation}
+\input{sections/06-discussion-and-limitations}
+\input{sections/07-related-work}
+\input{sections/08-reproducibility-and-ethics}
+\input{sections/09-conclusion}
+\end{document}

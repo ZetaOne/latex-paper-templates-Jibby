@@ -1,0 +1,72 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib]{revtex4-2}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\title{Constraints on Dark-Matter Self-Interaction Cross Section\\
+       from Milky Way Dwarf-Spheroidal Rotation Curves}
+
+\author{Elena V.~Sorokina}
+\affiliation{%
+  Department of Astrophysics, University of Cambridge,
+  Madingley Road, Cambridge CB3 0HA, United Kingdom}
+
+\author{Marcus T.~Herrera}
+\affiliation{%
+  Institute for Particle Physics and Astrophysics,
+  ETH Z\"{u}rich, CH-8093 Z\"{u}rich, Switzerland}
+
+\author{Priya R.~Nair}
+\affiliation{%
+  Department of Astrophysics, University of Cambridge,
+  Madingley Road, Cambridge CB3 0HA, United Kingdom}
+\affiliation{%
+  Kavli Institute for Cosmology, Madingley Road, Cambridge CB3 0HA,
+  United Kingdom}
+
+\author{James W.~Okafor}
+\affiliation{%
+  Center for Cosmology and Astro-Particle Physics (CCAPP),
+  The Ohio State University, Columbus, OH 43210, USA}
+
+\date{\today}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\begin{abstract}
+Self-interacting dark matter (SIDM) has been proposed as a solution to the
+core-cusp and too-big-to-fail problems that plague cold-dark-matter simulations
+on sub-galactic scales.
+We derive new upper limits on the velocity-independent self-interaction cross
+section $\sigma/m$ by fitting isothermal Jeans-equation models to the
+line-of-sight velocity dispersions of eight classical Milky Way
+dwarf-spheroidal galaxies (dSphs) drawn from the fifth data release of the
+Dark Energy Spectroscopic Instrument (DESI-DR5) survey.
+Combining a Bayesian Markov-Chain Monte Carlo analysis with thermophoretic
+SIDM core-growth models, we obtain the joint 95\% credible upper limit
+$\sigma/m < 1.7\cmg$ at $v_{\rm rel}\sim 10\kms$,
+consistent with but tighter than previous stellar-kinematic constraints.
+We further demonstrate that the observed scatter in dSph central densities
+at fixed halo mass is well reproduced by SIDM models with
+$0.1\cmg < \sigma/m < 1.0\cmg$,
+and cannot be explained by variations in the stellar feedback alone.
+These results provide complementary, independent constraints to those obtained
+from galaxy-cluster mergers and gravitational-lensing observations.
+\end{abstract}
+
+\keywords{dark matter -- self-interacting dark matter -- dwarf galaxies --
+          rotation curves -- Jeans equation -- Bayesian analysis}
+
+\maketitle
+
+% ─────────────────────────────────────────────────────────────────────────────
+
+\input{sections/01-introduction}
+\input{sections/02-model}
+\input{sections/03-methods}
+\input{sections/04-results}
+\input{sections/05-conclusions}
+\end{document}

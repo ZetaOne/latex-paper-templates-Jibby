@@ -1,0 +1,14 @@
+{
+ "id": "kit-lipics",
+ "title": "LIPIcs proceedings (Dagstuhl)",
+ "category": "Conference paper (official style)",
+ "main": "lipics-v2021-sample-article.tex",
+ "engine": "pdflatex",
+ "license": "unspecified (publisher files)",
+ "source": "https://github.com/hoanganhduc/TeX-Templates",
+ "origin": "hoanganhduc/TeX-Templates",
+ "vendored": [
+  "thmtools"
+ ],
+ "compiles": true
+}

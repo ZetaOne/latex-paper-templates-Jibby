@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\maketitle
+\thispagestyle{plain} % Ensure first page has page number but no running header
+
+\begin{abstractbox}
+\noindent\textbf{Abstract}
+
+\smallskip
+\noindent With the advent of next-generation time-domain surveys such as the Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST), the volume of transient alerts is projected to reach millions per night. Prompt classification of these events is critical for scheduling rapid spectroscopic follow-up. In this work, we present \texttt{DeepTransient}, a novel multi-modal deep learning pipeline designed to classify astronomical transients directly from sparse, multi-band photometrical light curves. Our architecture combines a bidirectional recurrent neural network with a convolutional neural network to ingest both metadata and photometric time-series. On a simulated LSST dataset, \texttt{DeepTransient} achieves a classification F1-score of 0.95 for core-collapse supernovae and Type Ia supernovae, outperforming traditional feature-engineered models by 8\%. We discuss the pipeline's latency and its readiness for integration into broker systems.
+
+\medskip
+\noindent\textbf{Keywords:} methods: data analysis --- techniques: image processing --- supernovae: general --- stars: variables: general
+\end{abstractbox}
+
+\input{sections/01-introduction}
+\input{sections/02-methodology}
+\input{sections/03-results}
+\input{sections/04-discussion-and-future-work}
+\end{document}

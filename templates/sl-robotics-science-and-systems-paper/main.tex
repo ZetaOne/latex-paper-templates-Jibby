@@ -1,0 +1,69 @@
+\documentclass[10pt,twocolumn]{article}
+
+% Packages and styling live in preamble.tex; each section has its own file under
+% sections/. Edit those directly — this file is the outline of the document.
+\input{preamble}
+
+\begin{document}
+
+
+\twocolumn[
+\begin{minipage}{\textwidth}
+  \noindent
+  \colorbox{rsslight}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+      \centering\scriptsize\color{rssgray}
+      \textbf{Unofficial example.} This self-contained manuscript is not an official
+      Robotics: Science and Systems template and is not endorsed by the RSS Foundation.
+      Use the current official author kit, policies, and page limits for a real submission.}}
+  \vspace{12pt}
+
+  \begin{center}
+    {\fontsize{20}{23}\selectfont\bfseries\color{rssnavy}
+      MOSAIC: Risk-Calibrated Terrain Memory for Legged Navigation under Perceptual Dropout\par}
+    \vspace{9pt}
+    {\large Elena Varga$^{1}$, Noah Kim$^{2}$, and Priya Raman$^{1}$\par}
+    \vspace{5pt}
+    {\small
+      $^{1}$Field Robotics Laboratory, Northbridge Institute of Technology \quad
+      $^{2}$Embodied Intelligence Group, Atlas Research\\[-1pt]
+      \texttt{\{elena.varga, priya.raman\}@northbridge.edu} \quad
+      \texttt{noah.kim@atlas-research.org}\par}
+  \end{center}
+  \vspace{7pt}
+
+  \noindent\colorbox{rssmint}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+      \small\textbf{Abstract---}
+      Perceptive legged robots often fail after a camera is occluded, a depth return is
+      missing, or a moving obstacle invalidates the local elevation map. We introduce
+      \method{}, a compact terrain memory that separates geometric state from calibrated
+      epistemic risk and exposes both to a constrained foothold controller. A recurrent
+      fusion module updates a robot-centric map from asynchronous depth and proprioceptive
+      observations; a risk head predicts whether each cell is stale, unobserved, or
+      inconsistent with recent contact. The controller then trades progress against
+      collision probability rather than treating every reconstructed height as equally
+      trustworthy. In an illustrative benchmark spanning 1,200 simulated courses and 48
+      hardware trials, \method{} reduces intervention rate from 21.7\% to 7.9\% under
+      structured sensor dropout while retaining 92\% of nominal traversal speed. Ablations
+      show that calibrated risk, contact-driven correction, and temporal memory each account
+      for distinct gains. These results support uncertainty as a first-class planning signal
+      for reliable mobility beyond continuously visible terrain.
+
+      \vspace{3pt}
+      \textbf{Keywords---}legged robots, terrain mapping, uncertainty calibration,
+      model-predictive control, sensor dropout.}}
+  \vspace{12pt}
+\end{minipage}
+]
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-problem-formulation}
+\input{sections/04-mosaic}
+\input{sections/05-experimental-design}
+\input{sections/06-results}
+\input{sections/07-discussion}
+\input{sections/08-conclusion}
+\input{sections/09-acknowledgments}
+\end{document}

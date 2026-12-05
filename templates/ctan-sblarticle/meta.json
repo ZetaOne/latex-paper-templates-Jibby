@@ -1,0 +1,25 @@
+{
+ "id": "ctan-sblarticle",
+ "title": "A LaTeX class for SBL style articles and papers",
+ "package": "sblarticle",
+ "classes": [
+  "sblarticle"
+ ],
+ "main": "sbltex-termpaper.tex",
+ "engine": "pdflatex",
+ "license": "lppl1.3c",
+ "source": "https://ctan.org/pkg/sblarticle",
+ "origin": "CTAN / TeX Live",
+ "topics": [
+  "article-like",
+  "class",
+  "doc-templ",
+  "std-conform",
+  "theology"
+ ],
+ "compiles": false,
+ "compileError": "sblfonts.sty: ==> Fatal error occurred, no output PDF file produced!",
+ "vendored": [
+  "sblfonts"
+ ]
+}
