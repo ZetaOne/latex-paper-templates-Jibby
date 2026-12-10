@@ -3,6 +3,22 @@
  "generated": "2026-12-06",
  "templates": [
   {
+   "id": "dp-screenplay",
+   "title": "Screenplay (DP movie)",
+   "category": "Screenplay",
+   "engine": "typst",
+   "main": "main.typ",
+   "license": "MIT",
+   "source": "DP project",
+   "origin": "Made with Claude",
+   "compiles": true,
+   "files": [
+    "main.typ",
+    "screenplay.typ"
+   ],
+   "preview": "previews/dp-screenplay.png"
+  },
+  {
    "id": "ctan-aastex",
    "title": "Macros for Manuscript Preparation for AAS Journals",
    "category": "Journal / conference class (CTAN)",
@@ -5379,22 +5395,6 @@
     "acmart"
    ],
    "preview": "previews/sl-www-conference-paper.png"
-  },
-  {
-   "id": "dp-screenplay",
-   "title": "Screenplay (DP movie)",
-   "category": "Screenplay",
-   "engine": "typst",
-   "main": "main.typ",
-   "license": "MIT",
-   "source": "DP project",
-   "origin": "Made with Claude",
-   "compiles": true,
-   "files": [
-    "main.typ",
-    "screenplay.typ"
-   ],
-   "preview": "previews/dp-screenplay.png"
   }
  ]
 }
