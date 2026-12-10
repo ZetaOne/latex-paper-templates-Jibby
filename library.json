@@ -5379,6 +5379,22 @@
     "acmart"
    ],
    "preview": "previews/sl-www-conference-paper.png"
+  },
+  {
+   "id": "dp-screenplay",
+   "title": "Screenplay (DP movie)",
+   "category": "Screenplay",
+   "engine": "typst",
+   "main": "main.typ",
+   "license": "MIT",
+   "source": "DP project",
+   "origin": "Made with Claude",
+   "compiles": true,
+   "files": [
+    "main.typ",
+    "screenplay.typ"
+   ],
+   "preview": "previews/dp-screenplay.png"
   }
  ]
 }
